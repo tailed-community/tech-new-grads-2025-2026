@@ -396414,16 +396414,29 @@
         "category": "AI/ML/Data",
         "company_name": "Genentech",
         "id": "f2e42b05-e4fb-470d-8603-248ae56f24a2",
-        "title": "Senior ML Scientist - Scientific Reasoning Models - AI for Drug Discovery",
-        "active": false,
-        "date_updated": 1770851815,
-        "date_posted": 1770851815,
-        "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/New-York-City/Senior---Principal-Machine-Learning-Scientist--Scientific-Reasoning-Models_202602-103618",
+        "title": "Senior / Principal Machine Learning Scientist - Scientific Reasoning Models - AI for Drug Discovery",
+        "active": true,
+        "date_updated": 1795908428,
+        "date_posted": 1783167556,
+        "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/Senior---Principal-Machine-Learning-Scientist--Scientific-Reasoning-Models_202602-103618",
         "locations": [
-            "NYC",
-            "San Bruno, CA"
+            "South SF",
+            "NYC"
         ],
         "normalized_locations": [
+            {
+                "raw": "South SF",
+                "normalized": {
+                    "city": "South Sf",
+                    "region": null,
+                    "region_code": null,
+                    "country": null,
+                    "country_code": null
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 0.7
+            },
             {
                 "raw": "NYC",
                 "normalized": {
@@ -396436,19 +396449,6 @@
                 "type": "onsite",
                 "unresolved": false,
                 "confidence": 0.7
-            },
-            {
-                "raw": "San Bruno, CA",
-                "normalized": {
-                    "city": "San Bruno",
-                    "region": "California",
-                    "region_code": "CA",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
             }
         ],
         "degrees": [
@@ -680771,7 +680771,7 @@
         "company_name": "Pennsylvania State University",
         "id": "f3ff741f-77be-4b2a-b009-89ebdaa0cbec",
         "title": "Embedded Software Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1779963040,
         "date_posted": 1778946351,
         "url": "https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Embedded-Software-Engineer_REQ_0000078042-1",
@@ -790116,7 +790116,7 @@
         "company_name": "Hudson River Trading",
         "id": "053e56c0-3d9e-4d1c-83c7-b891671a652c",
         "title": "Algorithm Developer New Grad - Quant Researcher",
-        "active": true,
+        "active": false,
         "date_updated": 1783982607,
         "date_posted": 1783981845,
         "url": "https://www.hudsonrivertrading.com/careers/job/?gh_jid=8052050",
@@ -790253,7 +790253,7 @@
         "company_name": "Hudson River Trading",
         "id": "33d712fe-87e1-49e6-ba71-1dd17d118d63",
         "title": "Algorithm Developer - Quant Researcher",
-        "active": true,
+        "active": false,
         "date_updated": 1783982164,
         "date_posted": 1783981844,
         "url": "https://www.hudsonrivertrading.com/careers/job/?gh_jid=8059845",
@@ -1011421,7 +1011421,7 @@
         "company_name": "Trane Technologies",
         "id": "35b9ab4b-1941-46cc-a853-d424973939ea",
         "title": "Accelerated Development Program New Grad",
-        "active": true,
+        "active": false,
         "date_updated": 1788907978,
         "date_posted": 1788906765,
         "url": "https://careers.tranetechnologies.com/global/en/job/JR-7611",
@@ -1095254,7 +1095254,7 @@
         "company_name": "Hewlett Packard Enterprise",
         "id": "82c3e17d-b1b7-4c37-9aa1-e64089e53038",
         "title": "Software Engineer - Block Storage",
-        "active": true,
+        "active": false,
         "date_updated": 1792154703,
         "date_posted": 1792108800,
         "url": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Bristol-Avon-United-Kingdom/Software-Engineer---Block-Storage-UK_1214489-3",
@@ -1109467,7 +1109467,7 @@
         "company_name": "Intel",
         "id": "881822dc-3ace-47a7-9373-3217b977a5c8",
         "title": "IP Design Verification Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1792718143,
         "date_posted": 1792627200,
         "url": "https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-California-Santa-Clara/IP-Design-Verification-Engineer_JR0288395",
@@ -1121935,7 +1121935,7 @@
         "company_name": "Barclays",
         "id": "999c4ce7-c078-4671-af20-af4781f19526",
         "title": "Technology Developer Apprentice",
-        "active": true,
+        "active": false,
         "date_updated": 1792759402,
         "date_posted": 1788912000,
         "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Northampton-Barclays-Campus-Pavilion-Drive/XMLNAME-2027-Technology-Developer-Degree-Apprenticeship-Programme-Northampton_JR-0000129431",
@@ -1124565,7 +1124565,7 @@
         "company_name": "Sony",
         "id": "8b4dde72-d76e-44fb-ae3b-880b0760daf7",
         "title": "BI Specialist",
-        "active": true,
+        "active": false,
         "date_updated": 1792770482,
         "date_posted": 1791849600,
         "url": "https://sonyglobal.wd1.myworkdayjobs.com/SonyGlobalCareers/job/Weybridge/BI-Specialist_JR-119725-1",
@@ -1128050,7 +1128050,7 @@
         "company_name": "L3Harris Technologies",
         "id": "c6a9be94-d5f8-4644-9170-cd986afc5557",
         "title": "Associate Software Engineering",
-        "active": true,
+        "active": false,
         "date_updated": 1793023875,
         "date_posted": 1793023624,
         "url": "https://jobs.l3harris.com/job/Rochester-Associate,-Software-Engineering-NY-14610/1443517100/?ats=successfactors",
@@ -1164405,7 +1164405,7 @@
         "company_name": "Kyndryl",
         "id": "7e76f4ab-d701-446b-b1ee-ec844bfc91eb",
         "title": "Associate Data Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1794266299,
         "date_posted": 1794266124,
         "url": "https://kyndryl.wd5.myworkdayjobs.com/KyndrylEarlyCareers/job/Dallas-USDALFRI-Frisco-AI-HUB/Data-Engineer_R-66870-1",
@@ -1177320,7 +1177320,7 @@
         "company_name": "Boeing",
         "id": "e269fc40-0943-4e09-bb96-e5d7ecdffddc",
         "title": "Design and Analysis Engineer Entry Level or Associate",
-        "active": true,
+        "active": false,
         "date_updated": 1794611281,
         "date_posted": 1794528000,
         "url": "https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Oklahoma-City-OK/C-17-Design-and-Analysis-Engineer--Entry-Level-or-Associate-_JR2026525656-1",
@@ -1177383,7 +1177383,7 @@
         "company_name": "Booz Allen",
         "id": "86dc48c7-e0e6-4e9c-ae41-b5cfea3fc7d1",
         "title": "Data Scientist",
-        "active": true,
+        "active": false,
         "date_updated": 1794610991,
         "date_posted": 1794528000,
         "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Honolulu-HI/Data-Scientist_R0253537",
@@ -1178040,7 +1178040,7 @@
         "company_name": "Boeing",
         "id": "a68d9640-eba9-4a1c-9640-a29472220108",
         "title": "Design and Analysis Engineer Entry Level or Associate",
-        "active": true,
+        "active": false,
         "date_updated": 1794612797,
         "date_posted": 1794528000,
         "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Oklahoma-City-OK/C-17-Design-and-Analysis-Engineer--Entry-Level-or-Associate-_JR2026525656-2",
@@ -1185553,7 +1185553,7 @@
         "company_name": "American Express",
         "id": "976fab88-afe9-480e-a47e-a7c75c416b28",
         "title": "Analyst – Product Management",
-        "active": true,
+        "active": false,
         "date_updated": 1795101309,
         "date_posted": 1795101204,
         "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016885",
@@ -1190333,7 +1190333,7 @@
         "company_name": "EisnerAmper",
         "id": "91e04d19-b6ad-443f-8742-2cf4fd1eb19c",
         "title": "Outsourcing IT Staff 1",
-        "active": true,
+        "active": false,
         "date_updated": 1795228235,
         "date_posted": 1795132800,
         "url": "https://eisneramper.wd1.myworkdayjobs.com/EisnerAmperEarlyCareers/job/Iselin/XMLNAME-2026-Outsourcing-IT-Staff-I_Req-9694",
@@ -1191894,7 +1191894,7 @@
         "company_name": "Sanofi",
         "id": "87a9cd09-aa80-4a38-b349-50fc6e8c491c",
         "title": "Product Analyst New Grad",
-        "active": true,
+        "active": false,
         "date_updated": 1795401216,
         "date_posted": 1795132800,
         "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Toronto-ON/XMLNAME-2027-Digital-Graduate-Program--Product-Analyst-_R2879279-1",
@@ -1195213,7 +1195213,7 @@
         "company_name": "Renesas Electronics",
         "id": "7990a8db-9d3d-4423-a393-04b9f03abc66",
         "title": "Digital Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1795622406,
         "date_posted": 1795619056,
         "url": "https://jobs.smartrecruiters.com/RenesasElectronics/744000163707500",
@@ -1201710,6 +1201710,95 @@
         ],
         "degrees": [
             "Master's"
+        ]
+    },
+    {
+        "category": "Hardware",
+        "company_name": "Teledyne",
+        "id": "d3a0c876-3fe1-4013-b6bd-6208bd10aa06",
+        "title": "Electronics Development Technician",
+        "active": true,
+        "date_updated": 1795865405,
+        "date_posted": 1791763200,
+        "url": "https://flir.wd1.myworkdayjobs.com/flircareers/job/UK---Lincoln/Development-Technican_REQ36526",
+        "locations": [
+            "Lincoln, UK"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Lincoln, UK",
+                "normalized": {
+                    "city": "Lincoln",
+                    "region": null,
+                    "region_code": null,
+                    "country": "United Kingdom",
+                    "country_code": "GB"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": []
+    },
+    {
+        "category": "Software",
+        "company_name": "American Express Global Business Travel",
+        "id": "83a7d2f8-a424-4128-a111-85fe46f531b8",
+        "title": "Solutions Engineer",
+        "active": true,
+        "date_updated": 1795919411,
+        "date_posted": 1794873600,
+        "url": "https://travelhrportal.wd1.myworkdayjobs.com/jobs/job/Manchester-United-Kingdom/Solutions-Engineer_J-83663",
+        "locations": [
+            "Manchester, UK"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Manchester, UK",
+                "normalized": {
+                    "city": "Manchester",
+                    "region": null,
+                    "region_code": null,
+                    "country": "United Kingdom",
+                    "country_code": "GB"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": []
+    },
+    {
+        "category": "Hardware",
+        "company_name": "TTM Technologies",
+        "id": "25d815fb-7852-422c-9aa1-51f65c1a673e",
+        "title": "Electrical Design Engineer 1",
+        "active": true,
+        "date_updated": 1795921437,
+        "date_posted": 1794182400,
+        "url": "https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Farmingdale-NY/Electrical-Design-Engineer-I_R18517",
+        "locations": [
+            "Farmingdale, NY"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Farmingdale, NY",
+                "normalized": {
+                    "city": "Farmingdale",
+                    "region": "New York",
+                    "region_code": "NY",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's"
         ]
     }
 ]

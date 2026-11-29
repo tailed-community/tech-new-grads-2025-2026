@@ -2047,38 +2047,6 @@
         "degrees": []
     },
     {
-        "category": "Hardware",
-        "company_name": "Renesas Electronics",
-        "id": "7990a8db-9d3d-4423-a393-04b9f03abc66",
-        "title": "Digital Engineer",
-        "active": true,
-        "date_updated": 1795622406,
-        "date_posted": 1795619056,
-        "url": "https://jobs.smartrecruiters.com/RenesasElectronics/744000163707500",
-        "locations": [
-            "Duluth, GA"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Duluth, GA",
-                "normalized": {
-                    "city": "Duluth",
-                    "region": "Georgia",
-                    "region_code": "GA",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "Master's",
-            "PhD"
-        ]
-    },
-    {
         "category": "AI/ML/Data",
         "company_name": "Weekday AI",
         "id": "640d60ae-93db-4f49-b271-4fcade3a7d7a",
@@ -9935,71 +9903,6 @@
         ]
     },
     {
-        "category": "Product",
-        "company_name": "Sanofi",
-        "id": "87a9cd09-aa80-4a38-b349-50fc6e8c491c",
-        "title": "Product Analyst New Grad",
-        "active": true,
-        "date_updated": 1795401216,
-        "date_posted": 1795132800,
-        "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Toronto-ON/XMLNAME-2027-Digital-Graduate-Program--Product-Analyst-_R2879279-1",
-        "locations": [
-            "Toronto, ON, Canada"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Toronto, ON, Canada",
-                "normalized": {
-                    "city": "Toronto",
-                    "region": "Ontario",
-                    "region_code": "ON",
-                    "country": "Canada",
-                    "country_code": "CA"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "Bachelor's",
-            "Master's",
-            "PhD"
-        ]
-    },
-    {
-        "category": "Software",
-        "company_name": "EisnerAmper",
-        "id": "91e04d19-b6ad-443f-8742-2cf4fd1eb19c",
-        "title": "Outsourcing IT Staff 1",
-        "active": true,
-        "date_updated": 1795228235,
-        "date_posted": 1795132800,
-        "url": "https://eisneramper.wd1.myworkdayjobs.com/EisnerAmperEarlyCareers/job/Iselin/XMLNAME-2026-Outsourcing-IT-Staff-I_Req-9694",
-        "locations": [
-            "Iselin, Woodbridge Township, NJ"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Iselin, Woodbridge Township, NJ",
-                "normalized": {
-                    "city": "Iselin",
-                    "region": "Woodbridge Township",
-                    "region_code": null,
-                    "country": null,
-                    "country_code": null
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 0.7
-            }
-        ],
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
         "category": "Quant",
         "company_name": "Ercot",
         "id": "ffda4fd6-2852-46a5-8a35-2cb01c7e3d8a",
@@ -10740,35 +10643,6 @@
             "Bachelor's",
             "Associate's"
         ]
-    },
-    {
-        "category": "Product",
-        "company_name": "American Express",
-        "id": "976fab88-afe9-480e-a47e-a7c75c416b28",
-        "title": "Analyst – Product Management",
-        "active": true,
-        "date_updated": 1795101309,
-        "date_posted": 1795101204,
-        "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016885",
-        "locations": [
-            "NYC"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "NYC",
-                "normalized": {
-                    "city": "New York",
-                    "region": null,
-                    "region_code": null,
-                    "country": null,
-                    "country_code": null
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 0.7
-            }
-        ],
-        "degrees": []
     },
     {
         "category": "AI/ML/Data",
@@ -15765,6 +15639,35 @@
     },
     {
         "category": "Software",
+        "company_name": "American Express Global Business Travel",
+        "id": "83a7d2f8-a424-4128-a111-85fe46f531b8",
+        "title": "Solutions Engineer",
+        "active": true,
+        "date_updated": 1795919411,
+        "date_posted": 1794873600,
+        "url": "https://travelhrportal.wd1.myworkdayjobs.com/jobs/job/Manchester-United-Kingdom/Solutions-Engineer_J-83663",
+        "locations": [
+            "Manchester, UK"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Manchester, UK",
+                "normalized": {
+                    "city": "Manchester",
+                    "region": null,
+                    "region_code": null,
+                    "country": "United Kingdom",
+                    "country_code": "GB"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": []
+    },
+    {
+        "category": "Software",
         "company_name": "AVEVA",
         "id": "33793173-a059-4e1f-9a86-655c9b134751",
         "title": "Software Developer Graduate",
@@ -18318,68 +18221,6 @@
         ]
     },
     {
-        "category": "Software",
-        "company_name": "Boeing",
-        "id": "e269fc40-0943-4e09-bb96-e5d7ecdffddc",
-        "title": "Design and Analysis Engineer Entry Level or Associate",
-        "active": true,
-        "date_updated": 1794611281,
-        "date_posted": 1794528000,
-        "url": "https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Oklahoma-City-OK/C-17-Design-and-Analysis-Engineer--Entry-Level-or-Associate-_JR2026525656-1",
-        "locations": [
-            "Oklahoma City, OK"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Oklahoma City, OK",
-                "normalized": {
-                    "city": "Oklahoma City",
-                    "region": "Oklahoma",
-                    "region_code": "OK",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "category": "Software",
-        "company_name": "Boeing",
-        "id": "a68d9640-eba9-4a1c-9640-a29472220108",
-        "title": "Design and Analysis Engineer Entry Level or Associate",
-        "active": true,
-        "date_updated": 1794612797,
-        "date_posted": 1794528000,
-        "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Oklahoma-City-OK/C-17-Design-and-Analysis-Engineer--Entry-Level-or-Associate-_JR2026525656-2",
-        "locations": [
-            "Oklahoma City, OK"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Oklahoma City, OK",
-                "normalized": {
-                    "city": "Oklahoma City",
-                    "region": "Oklahoma",
-                    "region_code": "OK",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
         "category": "Hardware",
         "company_name": "Analog Devices",
         "id": "17d69283-da63-4dd6-9a25-7b0b38a6a7f5",
@@ -18408,37 +18249,6 @@
         ],
         "degrees": [
             "Master's"
-        ]
-    },
-    {
-        "category": "AI/ML/Data",
-        "company_name": "Booz Allen",
-        "id": "86dc48c7-e0e6-4e9c-ae41-b5cfea3fc7d1",
-        "title": "Data Scientist",
-        "active": true,
-        "date_updated": 1794610991,
-        "date_posted": 1794528000,
-        "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Honolulu-HI/Data-Scientist_R0253537",
-        "locations": [
-            "Honolulu, HI"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Honolulu, HI",
-                "normalized": {
-                    "city": "Honolulu",
-                    "region": "Hawaii",
-                    "region_code": "HI",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "Bachelor's"
         ]
     },
     {
@@ -23393,37 +23203,6 @@
     },
     {
         "category": "AI/ML/Data",
-        "company_name": "Kyndryl",
-        "id": "7e76f4ab-d701-446b-b1ee-ec844bfc91eb",
-        "title": "Associate Data Engineer",
-        "active": true,
-        "date_updated": 1794266299,
-        "date_posted": 1794266124,
-        "url": "https://kyndryl.wd5.myworkdayjobs.com/KyndrylEarlyCareers/job/Dallas-USDALFRI-Frisco-AI-HUB/Data-Engineer_R-66870-1",
-        "locations": [
-            "Frisco, TX"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Frisco, TX",
-                "normalized": {
-                    "city": "Frisco",
-                    "region": "Texas",
-                    "region_code": "TX",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "category": "AI/ML/Data",
         "company_name": "Circuit Clinical",
         "id": "4320012a-f2bc-451f-8831-7f2d241541c9",
         "title": "Clinical Informatics Analyst",
@@ -24031,6 +23810,37 @@
             }
         ],
         "degrees": []
+    },
+    {
+        "category": "Hardware",
+        "company_name": "TTM Technologies",
+        "id": "25d815fb-7852-422c-9aa1-51f65c1a673e",
+        "title": "Electrical Design Engineer 1",
+        "active": true,
+        "date_updated": 1795921437,
+        "date_posted": 1794182400,
+        "url": "https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Farmingdale-NY/Electrical-Design-Engineer-I_R18517",
+        "locations": [
+            "Farmingdale, NY"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Farmingdale, NY",
+                "normalized": {
+                    "city": "Farmingdale",
+                    "region": "New York",
+                    "region_code": "NY",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's"
+        ]
     },
     {
         "category": "Hardware",
@@ -37102,37 +36912,6 @@
         "degrees": []
     },
     {
-        "category": "Hardware",
-        "company_name": "L3Harris Technologies",
-        "id": "c6a9be94-d5f8-4644-9170-cd986afc5557",
-        "title": "Associate Software Engineering",
-        "active": true,
-        "date_updated": 1793023875,
-        "date_posted": 1793023624,
-        "url": "https://jobs.l3harris.com/job/Rochester-Associate,-Software-Engineering-NY-14610/1443517100/?ats=successfactors",
-        "locations": [
-            "Rochester, NY"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Rochester, NY",
-                "normalized": {
-                    "city": "Rochester",
-                    "region": "New York",
-                    "region_code": "NY",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
         "category": "AI/ML/Data",
         "company_name": "xAI",
         "id": "02ac8a2d-f366-4013-9348-467a4d1a5e6a",
@@ -39968,51 +39747,6 @@
         "degrees": [
             "Bachelor's",
             "Master's"
-        ]
-    },
-    {
-        "category": "Hardware",
-        "company_name": "Intel",
-        "id": "881822dc-3ace-47a7-9373-3217b977a5c8",
-        "title": "IP Design Verification Engineer",
-        "active": true,
-        "date_updated": 1792718143,
-        "date_posted": 1792627200,
-        "url": "https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-California-Santa-Clara/IP-Design-Verification-Engineer_JR0288395",
-        "locations": [
-            "Santa Clara, CA",
-            "Worcester, MA"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Santa Clara, CA",
-                "normalized": {
-                    "city": "Santa Clara",
-                    "region": "California",
-                    "region_code": "CA",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            },
-            {
-                "raw": "Worcester, MA",
-                "normalized": {
-                    "city": "Worcester",
-                    "region": "Massachusetts",
-                    "region_code": "MA",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "Bachelor's"
         ]
     },
     {
@@ -44536,38 +44270,6 @@
     },
     {
         "category": "Software",
-        "company_name": "Hewlett Packard Enterprise",
-        "id": "82c3e17d-b1b7-4c37-9aa1-e64089e53038",
-        "title": "Software Engineer - Block Storage",
-        "active": true,
-        "date_updated": 1792154703,
-        "date_posted": 1792108800,
-        "url": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Bristol-Avon-United-Kingdom/Software-Engineer---Block-Storage-UK_1214489-3",
-        "locations": [
-            "Bristol, UK"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Bristol, UK",
-                "normalized": {
-                    "city": "Bristol",
-                    "region": null,
-                    "region_code": null,
-                    "country": "United Kingdom",
-                    "country_code": "GB"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "category": "Software",
         "company_name": "Brown & Brown Insurance",
         "id": "0a264790-fc03-4d54-97bd-6403679d2ff3",
         "title": "Software Engineer",
@@ -47600,35 +47302,6 @@
         ]
     },
     {
-        "category": "AI/ML/Data",
-        "company_name": "Sony",
-        "id": "8b4dde72-d76e-44fb-ae3b-880b0760daf7",
-        "title": "BI Specialist",
-        "active": true,
-        "date_updated": 1792770482,
-        "date_posted": 1791849600,
-        "url": "https://sonyglobal.wd1.myworkdayjobs.com/SonyGlobalCareers/job/Weybridge/BI-Specialist_JR-119725-1",
-        "locations": [
-            "Weybridge, UK"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Weybridge, UK",
-                "normalized": {
-                    "city": "Weybridge",
-                    "region": null,
-                    "region_code": null,
-                    "country": "United Kingdom",
-                    "country_code": "GB"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": []
-    },
-    {
         "category": "Hardware",
         "company_name": "Analog Devices",
         "id": "0445156a-9385-408e-b304-e789f27cd106",
@@ -48395,6 +48068,35 @@
             "Bachelor's",
             "Master's"
         ]
+    },
+    {
+        "category": "Hardware",
+        "company_name": "Teledyne",
+        "id": "d3a0c876-3fe1-4013-b6bd-6208bd10aa06",
+        "title": "Electronics Development Technician",
+        "active": true,
+        "date_updated": 1795865405,
+        "date_posted": 1791763200,
+        "url": "https://flir.wd1.myworkdayjobs.com/flircareers/job/UK---Lincoln/Development-Technican_REQ36526",
+        "locations": [
+            "Lincoln, UK"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Lincoln, UK",
+                "normalized": {
+                    "city": "Lincoln",
+                    "region": null,
+                    "region_code": null,
+                    "country": "United Kingdom",
+                    "country_code": "GB"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": []
     },
     {
         "category": "Hardware",
@@ -66990,35 +66692,6 @@
         ]
     },
     {
-        "category": "Software",
-        "company_name": "Barclays",
-        "id": "999c4ce7-c078-4671-af20-af4781f19526",
-        "title": "Technology Developer Apprentice",
-        "active": true,
-        "date_updated": 1792759402,
-        "date_posted": 1788912000,
-        "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Northampton-Barclays-Campus-Pavilion-Drive/XMLNAME-2027-Technology-Developer-Degree-Apprenticeship-Programme-Northampton_JR-0000129431",
-        "locations": [
-            "Northampton, UK"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Northampton, UK",
-                "normalized": {
-                    "city": "Northampton",
-                    "region": null,
-                    "region_code": null,
-                    "country": "United Kingdom",
-                    "country_code": "GB"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": []
-    },
-    {
         "category": "Hardware",
         "company_name": "RTX",
         "id": "3fe242be-2b6f-42eb-8096-61ad3ec489e7",
@@ -67349,65 +67022,6 @@
                     "region_code": "BC",
                     "country": "Canada",
                     "country_code": "CA"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "category": "AI/ML/Data",
-        "company_name": "Trane Technologies",
-        "id": "35b9ab4b-1941-46cc-a853-d424973939ea",
-        "title": "Accelerated Development Program New Grad",
-        "active": true,
-        "date_updated": 1788907978,
-        "date_posted": 1788906765,
-        "url": "https://careers.tranetechnologies.com/global/en/job/JR-7611",
-        "locations": [
-            "Montreal, QC, Canada",
-            "Minneapolis, MN",
-            "Davidson, NC"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Montreal, QC, Canada",
-                "normalized": {
-                    "city": "Montréal",
-                    "region": "Quebec",
-                    "region_code": "QC",
-                    "country": "Canada",
-                    "country_code": "CA"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            },
-            {
-                "raw": "Minneapolis, MN",
-                "normalized": {
-                    "city": "Minneapolis",
-                    "region": "Minnesota",
-                    "region_code": "MN",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            },
-            {
-                "raw": "Davidson, NC",
-                "normalized": {
-                    "city": "Davidson",
-                    "region": "North Carolina",
-                    "region_code": "NC",
-                    "country": "United States",
-                    "country_code": "US"
                 },
                 "type": "onsite",
                 "unresolved": false,
@@ -102722,69 +102336,6 @@
     },
     {
         "category": "Quant",
-        "company_name": "Hudson River Trading",
-        "id": "053e56c0-3d9e-4d1c-83c7-b891671a652c",
-        "title": "Algorithm Developer New Grad - Quant Researcher",
-        "active": true,
-        "date_updated": 1783982607,
-        "date_posted": 1783981845,
-        "url": "https://www.hudsonrivertrading.com/careers/job/?gh_jid=8052050",
-        "locations": [
-            "NYC"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "NYC",
-                "normalized": {
-                    "city": "New York",
-                    "region": null,
-                    "region_code": null,
-                    "country": null,
-                    "country_code": null
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 0.7
-            }
-        ],
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "category": "Quant",
-        "company_name": "Hudson River Trading",
-        "id": "33d712fe-87e1-49e6-ba71-1dd17d118d63",
-        "title": "Algorithm Developer - Quant Researcher",
-        "active": true,
-        "date_updated": 1783982164,
-        "date_posted": 1783981844,
-        "url": "https://www.hudsonrivertrading.com/careers/job/?gh_jid=8059845",
-        "locations": [
-            "NYC"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "NYC",
-                "normalized": {
-                    "city": "New York",
-                    "region": null,
-                    "region_code": null,
-                    "country": null,
-                    "country_code": null
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 0.7
-            }
-        ],
-        "degrees": [
-            "PhD"
-        ]
-    },
-    {
-        "category": "Quant",
         "company_name": "DRW",
         "id": "f23af277-4d3f-4466-bf58-2551a4eff09a",
         "title": "Quantitative Researcher",
@@ -104884,6 +104435,51 @@
         ],
         "degrees": [
             "Master's"
+        ]
+    },
+    {
+        "category": "AI/ML/Data",
+        "company_name": "Genentech",
+        "id": "f2e42b05-e4fb-470d-8603-248ae56f24a2",
+        "title": "Senior / Principal Machine Learning Scientist - Scientific Reasoning Models - AI for Drug Discovery",
+        "active": true,
+        "date_updated": 1795908428,
+        "date_posted": 1783167556,
+        "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/Senior---Principal-Machine-Learning-Scientist--Scientific-Reasoning-Models_202602-103618",
+        "locations": [
+            "South SF",
+            "NYC"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "South SF",
+                "normalized": {
+                    "city": "South Sf",
+                    "region": null,
+                    "region_code": null,
+                    "country": null,
+                    "country_code": null
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 0.7
+            },
+            {
+                "raw": "NYC",
+                "normalized": {
+                    "city": "New York",
+                    "region": null,
+                    "region_code": null,
+                    "country": null,
+                    "country_code": null
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 0.7
+            }
+        ],
+        "degrees": [
+            "PhD"
         ]
     },
     {
@@ -113214,37 +112810,6 @@
         ]
     },
     {
-        "category": "Hardware",
-        "company_name": "Pennsylvania State University",
-        "id": "f3ff741f-77be-4b2a-b009-89ebdaa0cbec",
-        "title": "Embedded Software Engineer",
-        "active": true,
-        "date_updated": 1779963040,
-        "date_posted": 1778946351,
-        "url": "https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Embedded-Software-Engineer_REQ_0000078042-1",
-        "locations": [
-            "State College, PA"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "State College, PA",
-                "normalized": {
-                    "city": "State College",
-                    "region": "Pennsylvania",
-                    "region_code": "PA",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
         "category": "AI/ML/Data",
         "company_name": "RTX",
         "id": "f036e879-3bbc-4d88-9833-494cf9452f96",
@@ -119072,37 +118637,6 @@
                     "country_code": "US"
                 },
                 "type": "remote",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "category": "Software",
-        "company_name": "FlexAI",
-        "id": "af8ee11b-8ecb-4e0d-a573-663d2b202291",
-        "title": "Software Engineer – New Grad",
-        "active": true,
-        "date_updated": 1775179747,
-        "date_posted": 1775178556,
-        "url": "https://ats.rippling.com/flexai/jobs/93ada67c-8527-427c-b2f6-4a5557b00674",
-        "locations": [
-            "San Jose, CA"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "San Jose, CA",
-                "normalized": {
-                    "city": "San Jose",
-                    "region": "California",
-                    "region_code": "CA",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
                 "unresolved": false,
                 "confidence": 1.0
             }
