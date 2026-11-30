@@ -1085311,7 +1085311,7 @@
         "company_name": "General Motors",
         "id": "6dcf5b4f-e623-427e-b9a1-746534431b01",
         "title": "Semiconductors and Compute Platforms Researcher - Compute Platforms & SoC/MCU Semiconductor Systems Researcher",
-        "active": true,
+        "active": false,
         "date_updated": 1791844392,
         "date_posted": 1791763200,
         "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/Entry-Level---Compute-Platforms---SoC-MCU-Semiconductor-Systems-Researcher_JR-202621829",
@@ -1096696,7 +1096696,7 @@
         "company_name": "Northrop Grumman",
         "id": "b5a395ae-42f1-46ba-a288-7d34298231bc",
         "title": "Associate Software Engineer - Pathways",
-        "active": true,
+        "active": false,
         "date_updated": 1792190280,
         "date_posted": 1792108800,
         "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Virginia-Dulles/XMLNAME-2027-Associate-Software-Engineer-Pathways-Dulles-VA_R10256499",
@@ -1192355,7 +1192355,7 @@
         "company_name": "L3Harris Technologies",
         "id": "3574f73e-f7bb-48db-9405-472749c30a29",
         "title": "Associate – Software Engineering",
-        "active": true,
+        "active": false,
         "date_updated": 1795447987,
         "date_posted": 1795447811,
         "url": "https://jobs.l3harris.com/job/Yorba-Linda-Associate,-Software-Engineering-CA-92887/1452910400/?ats=successfactors",
@@ -1198952,7 +1198952,7 @@
         "company_name": "Bank of Montreal",
         "id": "e7a56e11-48f5-48b2-bcd3-6df311579665",
         "title": "Software Developer New Grad",
-        "active": true,
+        "active": false,
         "date_updated": 1795828712,
         "date_posted": 1795828601,
         "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Berkeley-Heights-NJ-USA/Software-Developer_R260023733",
@@ -1201799,6 +1201799,84 @@
         ],
         "degrees": [
             "Bachelor's"
+        ]
+    },
+    {
+        "category": "AI/ML/Data",
+        "company_name": "Blackhall & Powis",
+        "id": "109de3bd-9aef-4044-ad42-35fe6dec74ac",
+        "title": "Graduate GIS Analyst",
+        "active": true,
+        "date_updated": 1795993563,
+        "date_posted": 1795993464,
+        "url": "https://blackhallpowis.bamboohr.com/careers/61/",
+        "locations": [
+            "Inverness, UK"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Inverness, UK",
+                "normalized": {
+                    "city": "Inverness",
+                    "region": null,
+                    "region_code": null,
+                    "country": "United Kingdom",
+                    "country_code": "GB"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "category": "Hardware",
+        "company_name": "Micron Technology",
+        "id": "0b3c7e5c-00d8-4c0c-97f8-20e5c46b19a7",
+        "title": "Product Applications Engineer New Grad",
+        "active": true,
+        "date_updated": 1796005105,
+        "date_posted": 1795910400,
+        "url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/New-College-Grad---Product-Applications-Engineer_JR118104-1",
+        "locations": [
+            "San Jose, CA",
+            "Boise, ID"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "San Jose, CA",
+                "normalized": {
+                    "city": "San Jose",
+                    "region": "California",
+                    "region_code": "CA",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            },
+            {
+                "raw": "Boise, ID",
+                "normalized": {
+                    "city": "Boise",
+                    "region": "Idaho",
+                    "region_code": "ID",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
         ]
     }
 ]
