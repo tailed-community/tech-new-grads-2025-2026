@@ -581189,7 +581189,7 @@
         "company_name": "TikTok",
         "id": "22b973b8-0ce2-4916-b454-35d5e02a38da",
         "title": "Applied Scientist - Multiple Teams",
-        "active": true,
+        "active": false,
         "date_updated": 1776325321,
         "date_posted": 1776325173,
         "url": "https://lifeattiktok.com/search/7629188203299735813",
@@ -584848,7 +584848,7 @@
         "company_name": "TikTok",
         "id": "d7f1b24a-b651-4239-81a5-05805190a745",
         "title": "Research Scientist - Multiple Teams",
-        "active": true,
+        "active": false,
         "date_updated": 1776406321,
         "date_posted": 1776406269,
         "url": "https://lifeattiktok.com/search/7629243930022267189",
@@ -584940,7 +584940,7 @@
         "company_name": "TikTok",
         "id": "cd59c8ab-bb78-4dc8-bd88-7203bb950533",
         "title": "Research Scientist - LLM Applications on Search/Ads/Recommendation",
-        "active": true,
+        "active": false,
         "date_updated": 1776406321,
         "date_posted": 1776406269,
         "url": "https://lifeattiktok.com/search/7629235064786127109",
@@ -584971,7 +584971,7 @@
         "company_name": "TikTok",
         "id": "ac4a0664-7251-4c89-828b-5bf31a2ce87d",
         "title": "Research Scientist - E-commerce Recommendation - LLM Applications",
-        "active": true,
+        "active": false,
         "date_updated": 1776406321,
         "date_posted": 1776406270,
         "url": "https://lifeattiktok.com/search/7629184028664563973",
@@ -585376,7 +585376,7 @@
         "company_name": "TikTok",
         "id": "2f5e3043-4e80-4c4f-88db-94701307ff67",
         "title": "Research Scientist - Generative AI - Tiktok Search",
-        "active": true,
+        "active": false,
         "date_updated": 1776406321,
         "date_posted": 1776406270,
         "url": "https://lifeattiktok.com/search/7628321017978767621",
@@ -602077,7 +602077,7 @@
         "company_name": "TikTok",
         "id": "7f7df86f-b755-44f7-b66d-492960736e29",
         "title": "Research Scientist - Multimodal Generative AI - Intelligent Creation",
-        "active": true,
+        "active": false,
         "date_updated": 1776906721,
         "date_posted": 1776906607,
         "url": "https://lifeattiktok.com/search/7631001669631789365",
@@ -617192,7 +617192,7 @@
         "company_name": "TikTok",
         "id": "ce48ddb5-e8b7-4b5f-a82f-62cc7945f2b7",
         "title": "Research Scientist - Tiktok Recommendation - Nextgen LLM",
-        "active": true,
+        "active": false,
         "date_updated": 1777622221,
         "date_posted": 1777425028,
         "url": "https://lifeattiktok.com/search/7633605978976520453",
@@ -778258,7 +778258,7 @@
         "company_name": "Western Digital",
         "id": "8fd1ca89-f47b-40e1-9bb8-ada39c40be9f",
         "title": "Drive Failure Analysis and Reliability Integration Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1783548712,
         "date_posted": 1783548305,
         "url": "https://jobs.smartrecruiters.com/WesternDigital/744000136546820",
@@ -781861,7 +781861,7 @@
         "company_name": "Regeneron Pharmaceuticals",
         "id": "326c806c-b963-4965-966a-eab3c03c37fe",
         "title": "Process Development Engineer 1 - Purification Data Analysis",
-        "active": true,
+        "active": false,
         "date_updated": 1783607569,
         "date_posted": 1783555200,
         "url": "https://regeneron.wd1.myworkdayjobs.com/en-US/Careers/job/TARRYTOWN/Process-Development-Engineer-I---Purification-Data-Analysis_R48653",
@@ -799029,7 +799029,7 @@
         "company_name": "Microsoft",
         "id": "3aa50c82-9381-4d06-bbd0-5f063ed38312",
         "title": "Software Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1784190873,
         "date_posted": 1784106196,
         "url": "https://apply.careers.microsoft.com/careers/job/1970393556932425",
@@ -868374,7 +868374,7 @@
         "company_name": "TikTok",
         "id": "492953a8-9863-41ff-b149-9e8fa3081af9",
         "title": "Software Engineer/Mobile Engineer New Grad - Ads Core Demonstration",
-        "active": true,
+        "active": false,
         "date_updated": 1785739209,
         "date_posted": 1785737699,
         "url": "https://lifeattiktok.com/search/7668701834807101749",
@@ -868437,7 +868437,7 @@
         "company_name": "TikTok",
         "id": "f9add744-8aa3-4ddc-ac2b-b7469ddaf7d5",
         "title": "Backend Software Engineer Graduate - Risk & Response",
-        "active": true,
+        "active": false,
         "date_updated": 1785738601,
         "date_posted": 1785737712,
         "url": "https://lifeattiktok.com/search/7663032057264244997",
@@ -868468,7 +868468,7 @@
         "company_name": "TikTok",
         "id": "e4f90f60-0ef3-4d02-97a2-ee3aa0c21d26",
         "title": "Machine Learning Engineer Graduate",
-        "active": true,
+        "active": false,
         "date_updated": 1785738601,
         "date_posted": 1785737710,
         "url": "https://lifeattiktok.com/search/7665797203155896581",
@@ -868500,7 +868500,7 @@
         "company_name": "TikTok",
         "id": "de1b7df6-c4f8-41ea-bdff-5598ed16df6d",
         "title": "Backend Software Engineer New Grad - Trust & Safety",
-        "active": true,
+        "active": false,
         "date_updated": 1785739185,
         "date_posted": 1785737710,
         "url": "https://lifeattiktok.com/search/7665994926887291189",
@@ -868533,7 +868533,7 @@
         "company_name": "TikTok",
         "id": "d8f41f3f-586c-4f20-8868-e9832e690e61",
         "title": "Machine Learning Engineer New Grad - Search Quality",
-        "active": true,
+        "active": false,
         "date_updated": 1785739173,
         "date_posted": 1785737709,
         "url": "https://lifeattiktok.com/search/7665793152026740997",
@@ -868564,7 +868564,7 @@
         "company_name": "TikTok",
         "id": "d6849abb-e865-4cce-a9b9-a23021fc49f7",
         "title": "Software Engineer New Grad - Ads Measurement Signal Technology",
-        "active": true,
+        "active": false,
         "date_updated": 1785739200,
         "date_posted": 1785737698,
         "url": "https://lifeattiktok.com/search/7668717356843977013",
@@ -868596,7 +868596,7 @@
         "company_name": "TikTok",
         "id": "bf2f405c-0408-4c38-9e0c-74452b23f46e",
         "title": "Machine Learning Engineer Graduate",
-        "active": true,
+        "active": false,
         "date_updated": 1785738601,
         "date_posted": 1785737709,
         "url": "https://lifeattiktok.com/search/7667344113001384197",
@@ -868628,7 +868628,7 @@
         "company_name": "TikTok",
         "id": "9fc08ecc-c555-4f84-aeef-984cfa3686f1",
         "title": "Backend Software Engineer - Machine Moderation Platform",
-        "active": true,
+        "active": false,
         "date_updated": 1785739179,
         "date_posted": 1785737711,
         "url": "https://lifeattiktok.com/search/7663036950303050037",
@@ -868659,7 +868659,7 @@
         "company_name": "TikTok",
         "id": "78f040d4-9950-46c8-93de-a0a189144450",
         "title": "Machine Learning Engineer New Grad - Data Search Visual Search",
-        "active": true,
+        "active": false,
         "date_updated": 1785739171,
         "date_posted": 1785737708,
         "url": "https://lifeattiktok.com/search/7667349591747758341",
@@ -868691,7 +868691,7 @@
         "company_name": "TikTok",
         "id": "5ae7b62f-063f-4d13-b197-9798beafa475",
         "title": "Backend Software Engineer New Grad - Emerging Products & AI Safety",
-        "active": true,
+        "active": false,
         "date_updated": 1785739176,
         "date_posted": 1785737710,
         "url": "https://lifeattiktok.com/search/7663036952090347829",
@@ -868723,7 +868723,7 @@
         "company_name": "TikTok",
         "id": "50d9a250-7c25-4fe5-861d-0c8ad7f9299a",
         "title": "Backend Software Engineer New Grad - Feed Safety",
-        "active": true,
+        "active": false,
         "date_updated": 1785739181,
         "date_posted": 1785737711,
         "url": "https://lifeattiktok.com/search/7663028952600807733",
@@ -868756,7 +868756,7 @@
         "company_name": "TikTok",
         "id": "3bf4faa5-c7e0-48ae-bb7e-3da108f4ae3d",
         "title": "Backend Software Engineer New Grad - Trust & Safety",
-        "active": true,
+        "active": false,
         "date_updated": 1785739175,
         "date_posted": 1785737710,
         "url": "https://lifeattiktok.com/search/7664533229944178949",
@@ -868789,7 +868789,7 @@
         "company_name": "TikTok",
         "id": "1d7d6985-791b-4b60-be34-7ca3806aacba",
         "title": "Backend Software Engineer Graduate - Business Governance",
-        "active": true,
+        "active": false,
         "date_updated": 1785738601,
         "date_posted": 1785737711,
         "url": "https://lifeattiktok.com/search/7663042453461600517",
@@ -868820,7 +868820,7 @@
         "company_name": "TikTok",
         "id": "14c4e2a5-5770-4049-a3a3-c771ff4b31f4",
         "title": "Product Owner Graduate - TikTok Local Services",
-        "active": true,
+        "active": false,
         "date_updated": 1785739171,
         "date_posted": 1785737707,
         "url": "https://lifeattiktok.com/search/7667573398700165429",
@@ -868852,7 +868852,7 @@
         "company_name": "TikTok",
         "id": "d0810d61-6cb0-4d20-af9e-d0029df899fa",
         "title": "Content Product New Grad - TikTok Local Services",
-        "active": true,
+        "active": false,
         "date_updated": 1785739170,
         "date_posted": 1785737707,
         "url": "https://lifeattiktok.com/search/7667573235673073925",
@@ -868884,7 +868884,7 @@
         "company_name": "TikTok",
         "id": "06426b56-1656-40d9-af47-7df0807a5b02",
         "title": "Machine Learning Engineer Graduate - Data Search Basic Ranking",
-        "active": true,
+        "active": false,
         "date_updated": 1785738601,
         "date_posted": 1785737708,
         "url": "https://lifeattiktok.com/search/7667344111675246901",
@@ -868915,7 +868915,7 @@
         "company_name": "TikTok",
         "id": "7e9606aa-9929-4fef-ac09-5b2a857dca9c",
         "title": "Machine Learning Engineer Graduate",
-        "active": true,
+        "active": false,
         "date_updated": 1785738601,
         "date_posted": 1785737707,
         "url": "https://lifeattiktok.com/search/7667346543553710389",
@@ -868947,7 +868947,7 @@
         "company_name": "TikTok",
         "id": "18aa6242-cd69-4aa2-999b-e8a7f5daa34f",
         "title": "Machine Learning Engineer New Grad - Data Search - Visual Search",
-        "active": true,
+        "active": false,
         "date_updated": 1785739163,
         "date_posted": 1785737707,
         "url": "https://lifeattiktok.com/search/7667346535273007413",
@@ -869041,7 +869041,7 @@
         "company_name": "TikTok",
         "id": "cdbfa910-357e-4c17-bf09-f7bb3cd80d34",
         "title": "Research Scientist/Engineer – Neural Graphics and World Models Graduate - Engine & Tools",
-        "active": true,
+        "active": false,
         "date_updated": 1785738601,
         "date_posted": 1785737698,
         "url": "https://lifeattiktok.com/search/7668831188103481605",
@@ -869072,7 +869072,7 @@
         "company_name": "TikTok",
         "id": "b027e384-ef72-4db9-8ff3-c63ea36f4583",
         "title": "Machine Learning Engineer New Grad",
-        "active": true,
+        "active": false,
         "date_updated": 1785739136,
         "date_posted": 1785737702,
         "url": "https://lifeattiktok.com/search/7668376903708281141",
@@ -869104,7 +869104,7 @@
         "company_name": "TikTok",
         "id": "74e63cee-7e63-4b47-9dcd-f6b3b72a68f7",
         "title": "Machine Learning Engineer Graduate - Ads Delivery",
-        "active": true,
+        "active": false,
         "date_updated": 1785738601,
         "date_posted": 1785737700,
         "url": "https://lifeattiktok.com/search/7668660365135808821",
@@ -869136,7 +869136,7 @@
         "company_name": "TikTok",
         "id": "972a395a-4b76-444b-8f8a-9ce1e1a55d22",
         "title": "Machine Learning Engineer Graduate - Monetization Technology - Ads Core Global",
-        "active": true,
+        "active": false,
         "date_updated": 1785738601,
         "date_posted": 1785737700,
         "url": "https://lifeattiktok.com/search/7668592348941273349",
@@ -869168,7 +869168,7 @@
         "company_name": "TikTok",
         "id": "93395aed-f45b-4289-ad27-7ae05d2558c0",
         "title": "Machine Learning Engineer Graduate - Monetization Technology - Ads Core Global",
-        "active": true,
+        "active": false,
         "date_updated": 1785738601,
         "date_posted": 1785737699,
         "url": "https://lifeattiktok.com/search/7668675484492597557",
@@ -869199,7 +869199,7 @@
         "company_name": "TikTok",
         "id": "7656aad8-a423-4e16-bb7e-5b487532457f",
         "title": "Software Engineer New Grad - Ads Signal & Measurement",
-        "active": true,
+        "active": false,
         "date_updated": 1785739129,
         "date_posted": 1785737698,
         "url": "https://lifeattiktok.com/search/7668724383120804149",
@@ -869231,7 +869231,7 @@
         "company_name": "TikTok",
         "id": "2e854092-b1ff-4691-a581-23d94da76a5b",
         "title": "Machine Learning Engineer Graduate - Brand Ads",
-        "active": true,
+        "active": false,
         "date_updated": 1785738601,
         "date_posted": 1785737699,
         "url": "https://lifeattiktok.com/search/7668698260232702261",
@@ -869262,7 +869262,7 @@
         "company_name": "TikTok",
         "id": "234d00c7-54f5-4ec4-b8c2-ad6ae52fd01e",
         "title": "Machine Learning Engineer Graduate - Ads Targeting",
-        "active": true,
+        "active": false,
         "date_updated": 1785738601,
         "date_posted": 1785737699,
         "url": "https://lifeattiktok.com/search/7668629846058223877",
@@ -869294,7 +869294,7 @@
         "company_name": "TikTok",
         "id": "0327292f-07c4-467b-83c8-867fbee19266",
         "title": "Software Engineer New Grad - Business Integrity",
-        "active": true,
+        "active": false,
         "date_updated": 1785739131,
         "date_posted": 1785737700,
         "url": "https://lifeattiktok.com/search/7668592494649690421",
@@ -869326,7 +869326,7 @@
         "company_name": "TikTok",
         "id": "6908222c-e936-4f53-9279-78f6f59e507d",
         "title": "Software Engineer Graduate - MLOps",
-        "active": true,
+        "active": false,
         "date_updated": 1785738601,
         "date_posted": 1785737699,
         "url": "https://lifeattiktok.com/search/7668700671828707589",
@@ -869358,7 +869358,7 @@
         "company_name": "TikTok",
         "id": "5ec4eb06-b685-4987-acef-eb1358008f6b",
         "title": "Software Engineer Graduate - Ads Delivery",
-        "active": true,
+        "active": false,
         "date_updated": 1785738601,
         "date_posted": 1785737699,
         "url": "https://lifeattiktok.com/search/7668662545059023157",
@@ -872461,7 +872461,7 @@
         "company_name": "TikTok",
         "id": "7f68f7a5-a5b3-40e6-bd0d-3fbf7b677c24",
         "title": "Research Engineer Graduate - Monetization Technology - Business Integrity",
-        "active": true,
+        "active": false,
         "date_updated": 1785767221,
         "date_posted": 1785766816,
         "url": "https://lifeattiktok.com/search/7667769079948347701",
@@ -872493,7 +872493,7 @@
         "company_name": "TikTok",
         "id": "e8282411-d4f1-48ee-a297-221c7660b61d",
         "title": "Research Scientist New Grad - Trust and Safety",
-        "active": true,
+        "active": false,
         "date_updated": 1785767591,
         "date_posted": 1785766820,
         "url": "https://lifeattiktok.com/search/7665973724622342453",
@@ -872569,7 +872569,7 @@
         "company_name": "TikTok",
         "id": "80a6fe19-0d74-4dcf-82d0-0833ae58fd78",
         "title": "Machine Learning Engineer Graduate - Trust and Safety",
-        "active": true,
+        "active": false,
         "date_updated": 1785767221,
         "date_posted": 1785766818,
         "url": "https://lifeattiktok.com/search/7665994926854555909",
@@ -872601,7 +872601,7 @@
         "company_name": "TikTok",
         "id": "3ff95d68-7985-49f9-9cd5-08275666f3d9",
         "title": "Machine Learning Scientist New Grad - Trust and Safety",
-        "active": true,
+        "active": false,
         "date_updated": 1785767577,
         "date_posted": 1785766820,
         "url": "https://lifeattiktok.com/search/7665989163791403269",
@@ -872632,7 +872632,7 @@
         "company_name": "TikTok",
         "id": "1e93d3f9-f99a-4fad-89d9-68c176cd5b89",
         "title": "Machine Learning Scientist New Grad - Recommendation",
-        "active": true,
+        "active": false,
         "date_updated": 1785767572,
         "date_posted": 1785766820,
         "url": "https://lifeattiktok.com/search/7663389363824773381",
@@ -872663,7 +872663,7 @@
         "company_name": "TikTok",
         "id": "ca05adf8-dbe1-4919-a408-6992779b1c0a",
         "title": "Research Scientist - Monetization Technology - Business Integrity",
-        "active": true,
+        "active": false,
         "date_updated": 1785767582,
         "date_posted": 1785766815,
         "url": "https://lifeattiktok.com/search/7667770207780194613",
@@ -872695,7 +872695,7 @@
         "company_name": "TikTok",
         "id": "a361534e-bae9-48ea-971f-acc6566fbb47",
         "title": "Research Engineer New Grad - Multiple Teams",
-        "active": true,
+        "active": false,
         "date_updated": 1785767583,
         "date_posted": 1785766816,
         "url": "https://lifeattiktok.com/search/7667767820142643461",
@@ -872726,7 +872726,7 @@
         "company_name": "TikTok",
         "id": "a7b87475-1141-4285-a578-2143729a4704",
         "title": "Research Scientist New Grad - Recommendation",
-        "active": true,
+        "active": false,
         "date_updated": 1785767586,
         "date_posted": 1785766820,
         "url": "https://lifeattiktok.com/search/7663388039600883973",
@@ -872801,7 +872801,7 @@
         "company_name": "TikTok",
         "id": "e5443b5b-331f-470e-b03e-f8cb378f467a",
         "title": "Machine Learning Engineer New Grad - Trust and Safety",
-        "active": true,
+        "active": false,
         "date_updated": 1785767582,
         "date_posted": 1785766819,
         "url": "https://lifeattiktok.com/search/7665991852209932597",
@@ -872833,7 +872833,7 @@
         "company_name": "TikTok",
         "id": "c6c812c9-3a93-463d-b69d-ca06233a2c82",
         "title": "Research Scientist New Grad - Trust and Safety",
-        "active": true,
+        "active": false,
         "date_updated": 1785767582,
         "date_posted": 1785766819,
         "url": "https://lifeattiktok.com/search/7665977123255896325",
@@ -872864,7 +872864,7 @@
         "company_name": "TikTok",
         "id": "6877141a-26a2-42c6-affa-8795287920b8",
         "title": "Machine Learning Engineer New Grad - Recommendation",
-        "active": true,
+        "active": false,
         "date_updated": 1785767571,
         "date_posted": 1785766821,
         "url": "https://lifeattiktok.com/search/7663389745178757429",
@@ -875374,7 +875374,7 @@
         "company_name": "TikTok",
         "id": "7cf90be5-721e-4501-ae56-97684360dd1c",
         "title": "Frontend Software Engineer Graduate - Global CRM",
-        "active": true,
+        "active": false,
         "date_updated": 1785825721,
         "date_posted": 1785824424,
         "url": "https://lifeattiktok.com/search/7668561079544154373",
@@ -875406,7 +875406,7 @@
         "company_name": "TikTok",
         "id": "fad00272-a1d3-4885-bcfb-53f41c9c8f7b",
         "title": "Research Scientist - Monetization Technology - Business Integrity",
-        "active": true,
+        "active": false,
         "date_updated": 1785826077,
         "date_posted": 1785824433,
         "url": "https://lifeattiktok.com/search/7667766028122048773",
@@ -875437,7 +875437,7 @@
         "company_name": "TikTok",
         "id": "c4828318-4268-4f55-b12e-3ffd6f7daa6b",
         "title": "Machine Learning Engineer Graduate - Data Search Recommendation Global E-Commerce",
-        "active": true,
+        "active": false,
         "date_updated": 1785825721,
         "date_posted": 1785824426,
         "url": "https://lifeattiktok.com/search/7668384123840514309",
@@ -875501,7 +875501,7 @@
         "company_name": "TikTok",
         "id": "89d6d565-8e62-4d80-8a57-4febe3548501",
         "title": "Machine Learning Engineer Graduate - Brand Ads",
-        "active": true,
+        "active": false,
         "date_updated": 1785825721,
         "date_posted": 1785824421,
         "url": "https://lifeattiktok.com/search/7668663594419374341",
@@ -875532,7 +875532,7 @@
         "company_name": "TikTok",
         "id": "674e67ef-7ad8-486e-9f4c-f82c982d003c",
         "title": "Graduate Software Engineer - Transaction Platform",
-        "active": true,
+        "active": false,
         "date_updated": 1785826063,
         "date_posted": 1785824424,
         "url": "https://lifeattiktok.com/search/7668557209047894325",
@@ -875564,7 +875564,7 @@
         "company_name": "TikTok",
         "id": "43cac478-76b4-4968-9ede-e3293fd02c28",
         "title": "Frontend Software Engineer New Grad - Ads Interface",
-        "active": true,
+        "active": false,
         "date_updated": 1785826039,
         "date_posted": 1785824422,
         "url": "https://lifeattiktok.com/search/7668569995571726597",
@@ -875596,7 +875596,7 @@
         "company_name": "TikTok",
         "id": "fa833b4d-22a1-41d9-b0cf-9ae746021d98",
         "title": "Graduate Software Engineer - Ads Interface",
-        "active": true,
+        "active": false,
         "date_updated": 1785826012,
         "date_posted": 1785824410,
         "url": "https://lifeattiktok.com/search/7668855346857019701",
@@ -875628,7 +875628,7 @@
         "company_name": "TikTok",
         "id": "bdc01603-d301-4eaa-9792-9a044f50c4a5",
         "title": "Machine Learning Engineer Graduate - Tiktok Content Ecology",
-        "active": true,
+        "active": false,
         "date_updated": 1785825721,
         "date_posted": 1785824412,
         "url": "https://lifeattiktok.com/search/7668838052657678597",
@@ -875659,7 +875659,7 @@
         "company_name": "TikTok",
         "id": "63b734f3-ef25-4f57-bf17-32b0036f8b43",
         "title": "Machine Learning Engineer Graduate - App Ads and Gaming",
-        "active": true,
+        "active": false,
         "date_updated": 1785825721,
         "date_posted": 1785824408,
         "url": "https://lifeattiktok.com/search/7669709290431236357",
@@ -875690,7 +875690,7 @@
         "company_name": "TikTok",
         "id": "0e9e78f5-653e-4e42-bda0-7183bbd7045a",
         "title": "Machine Learning Engineer New Grad - Search Ads",
-        "active": true,
+        "active": false,
         "date_updated": 1785826006,
         "date_posted": 1785824409,
         "url": "https://lifeattiktok.com/search/7669698543896054069",
@@ -875723,7 +875723,7 @@
         "company_name": "TikTok",
         "id": "46575741-75da-4faf-bcef-a1e47eb90fd2",
         "title": "Software Engineer New Grad - Ads Infrastructure",
-        "active": true,
+        "active": false,
         "date_updated": 1785826015,
         "date_posted": 1785824410,
         "url": "https://lifeattiktok.com/search/7668879883938203957",
@@ -875755,7 +875755,7 @@
         "company_name": "TikTok",
         "id": "1f3302b8-c4f2-4812-a925-b3495df2d104",
         "title": "Machine Learning Engineer Graduate - Lead Ads",
-        "active": true,
+        "active": false,
         "date_updated": 1785826004,
         "date_posted": 1785824407,
         "url": "https://lifeattiktok.com/search/7669707604717209861",
@@ -875788,7 +875788,7 @@
         "company_name": "TikTok",
         "id": "0e90651f-2008-4290-b336-a660bb4398af",
         "title": "Graduate Machine Learning Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1785825994,
         "date_posted": 1785824407,
         "url": "https://lifeattiktok.com/search/7669702699627661573",
@@ -875819,7 +875819,7 @@
         "company_name": "TikTok",
         "id": "a9413073-fe48-40e8-acab-c3106fc3d9a7",
         "title": "Data Engineer Graduate - Monetization Data",
-        "active": true,
+        "active": false,
         "date_updated": 1785835263,
         "date_posted": 1785835212,
         "url": "https://lifeattiktok.com/search/7668550561096665397",
@@ -875851,7 +875851,7 @@
         "company_name": "TikTok",
         "id": "e2a3239b-97ee-4566-ac2b-764e100bcfc7",
         "title": "Machine Learning Engineer Graduate - Performance Monetization",
-        "active": true,
+        "active": false,
         "date_updated": 1785835765,
         "date_posted": 1785835215,
         "url": "https://lifeattiktok.com/search/7669691057987520773",
@@ -875882,7 +875882,7 @@
         "company_name": "TikTok",
         "id": "d3193c86-c14a-4245-9de2-1aebb546e2b9",
         "title": "Machine Learning Scientist Graduate - Trust and Safety",
-        "active": true,
+        "active": false,
         "date_updated": 1785835263,
         "date_posted": 1785835215,
         "url": "https://lifeattiktok.com/search/7665985896410368261",
@@ -875913,7 +875913,7 @@
         "company_name": "TikTok",
         "id": "52fd78c7-1550-4616-9097-1c380e47fb86",
         "title": "Machine Learning Engineer Graduate - Monetization Technology-Ads Core Global",
-        "active": true,
+        "active": false,
         "date_updated": 1785835765,
         "date_posted": 1785835220,
         "url": "https://lifeattiktok.com/search/7668809845088504117",
@@ -875975,7 +875975,7 @@
         "company_name": "TikTok",
         "id": "c52bdd71-9fd3-4559-a3c5-d9a447bfb231",
         "title": "Backend Software Engineer Graduate - Global E-commerce",
-        "active": true,
+        "active": false,
         "date_updated": 1785835263,
         "date_posted": 1785835207,
         "url": "https://lifeattiktok.com/search/7668824169648097541",
@@ -876006,7 +876006,7 @@
         "company_name": "TikTok",
         "id": "ba85301e-4fd1-4208-89c0-186f4436a904",
         "title": "Research Engineer Graduate - Agentic Arch - PhD",
-        "active": true,
+        "active": false,
         "date_updated": 1785835263,
         "date_posted": 1785835207,
         "url": "https://lifeattiktok.com/search/7669824354636613941",
@@ -876131,7 +876131,7 @@
         "company_name": "TikTok",
         "id": "8d99b019-5c4f-4228-8e7f-9ce6934f3d7d",
         "title": "Backend Software Engineer Graduate - Digital Content Center",
-        "active": true,
+        "active": false,
         "date_updated": 1785835263,
         "date_posted": 1785835209,
         "url": "https://lifeattiktok.com/search/7668843238309824773",
@@ -876289,7 +876289,7 @@
         "company_name": "TikTok",
         "id": "026bd529-ffe1-45ee-8845-df907c700cdc",
         "title": "Machine Learning Engineer New Grad - Performance Monetization",
-        "active": true,
+        "active": false,
         "date_updated": 1785835691,
         "date_posted": 1785835209,
         "url": "https://lifeattiktok.com/search/7669691374918011141",
@@ -876320,7 +876320,7 @@
         "company_name": "TikTok",
         "id": "d8aa0e3f-a998-48c7-b248-b6ea6a47e63c",
         "title": "Backend Software Engineer Graduate - Global E-commerce",
-        "active": true,
+        "active": false,
         "date_updated": 1785835263,
         "date_posted": 1785835211,
         "url": "https://lifeattiktok.com/search/7668827379083823413",
@@ -876351,7 +876351,7 @@
         "company_name": "TikTok",
         "id": "a95e2aef-eedb-4dc4-8505-c965b1303c5a",
         "title": "Data Scientist Graduate - TikTok Product",
-        "active": true,
+        "active": false,
         "date_updated": 1785835263,
         "date_posted": 1785835211,
         "url": "https://lifeattiktok.com/search/7669654422861383941",
@@ -876415,7 +876415,7 @@
         "company_name": "TikTok",
         "id": "1bd6de3a-14ad-41a7-8735-bc978a982b66",
         "title": "Frontend Software Engineer Graduate - Global E-commerce",
-        "active": true,
+        "active": false,
         "date_updated": 1785835263,
         "date_posted": 1785835213,
         "url": "https://lifeattiktok.com/search/7668828193675036981",
@@ -876446,7 +876446,7 @@
         "company_name": "TikTok",
         "id": "d4bfc074-22eb-471a-bc81-5b615c25daed",
         "title": "Graduate Software Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1785835688,
         "date_posted": 1785835211,
         "url": "https://lifeattiktok.com/search/7668566347702569269",
@@ -876478,7 +876478,7 @@
         "company_name": "TikTok",
         "id": "88948b02-c1bf-4bae-9c14-71b2a3c59f81",
         "title": "Machine Learning Engineer Graduate - Commerce Ads - 2027 Start",
-        "active": true,
+        "active": false,
         "date_updated": 1785835263,
         "date_posted": 1785835211,
         "url": "https://lifeattiktok.com/search/7669711968024430853",
@@ -876509,7 +876509,7 @@
         "company_name": "TikTok",
         "id": "51df4d76-6a86-4427-8409-22db86bb6d45",
         "title": "Machine Learning Engineer Graduate - Ads Signal & Measurement",
-        "active": true,
+        "active": false,
         "date_updated": 1785835263,
         "date_posted": 1785835210,
         "url": "https://lifeattiktok.com/search/7669700358734170373",
@@ -883209,7 +883209,7 @@
         "company_name": "TikTok",
         "id": "bb606683-d0a7-4560-b7cd-e9d06048c78a",
         "title": "Software Engineer Graduate - Multiple Teams",
-        "active": true,
+        "active": false,
         "date_updated": 1785979261,
         "date_posted": 1785979109,
         "url": "https://lifeattiktok.com/search/7668582086900680965",
@@ -883241,7 +883241,7 @@
         "company_name": "TikTok",
         "id": "ea160ce8-8221-40f5-a5bb-ca66c1ca3e01",
         "title": "Software Engineer Graduate - Global E-commerce-Search - 2027 Start",
-        "active": true,
+        "active": false,
         "date_updated": 1785979261,
         "date_posted": 1785979105,
         "url": "https://lifeattiktok.com/search/7670558992960358661",
@@ -883273,7 +883273,7 @@
         "company_name": "TikTok",
         "id": "fa32f7e9-199a-4ce4-999a-6b08b2e3b8fb",
         "title": "Software Engineer Graduate - Data Arch - E-commerce",
-        "active": true,
+        "active": false,
         "date_updated": 1785979261,
         "date_posted": 1785979109,
         "url": "https://lifeattiktok.com/search/7668582542044072245",
@@ -883504,7 +883504,7 @@
         "company_name": "TikTok",
         "id": "bfd1c427-89d3-4f8c-bbf9-9989c11db135",
         "title": "Graduate Software Engineer - Global CRM",
-        "active": true,
+        "active": false,
         "date_updated": 1785979263,
         "date_posted": 1785979053,
         "url": "https://lifeattiktok.com/search/7668554579301124357",
@@ -883893,7 +883893,7 @@
         "company_name": "TikTok",
         "id": "ef652a5e-7a67-4ca7-befb-a5d65d0df79d",
         "title": "Machine Learning Engineer Graduate - E-Commerce Recommendation/Search Alliance",
-        "active": true,
+        "active": false,
         "date_updated": 1785981421,
         "date_posted": 1785981295,
         "url": "https://lifeattiktok.com/search/7669908897587824949",
@@ -883924,7 +883924,7 @@
         "company_name": "TikTok",
         "id": "d4f9343e-d33a-4784-9ce5-bd26b3b3bd28",
         "title": "Machine Learning Engineer Graduate - E-Commerce Recommendation/Search Alliance",
-        "active": true,
+        "active": false,
         "date_updated": 1785981421,
         "date_posted": 1785981291,
         "url": "https://lifeattiktok.com/search/7669910326745434421",
@@ -883955,7 +883955,7 @@
         "company_name": "TikTok",
         "id": "af52521c-5483-4db1-958c-7dd4c6f19cd8",
         "title": "Machine Learning Engineer Graduate - E-Commerce Recommendation Live",
-        "active": true,
+        "active": false,
         "date_updated": 1785981421,
         "date_posted": 1785981286,
         "url": "https://lifeattiktok.com/search/7670285949553707317",
@@ -883986,7 +883986,7 @@
         "company_name": "TikTok",
         "id": "84fc32d6-d50b-46b2-9fe0-77906705c6bf",
         "title": "Research Scientist Graduate - Intelligent Creation - Global Frontier Tech Recruitment Program",
-        "active": true,
+        "active": false,
         "date_updated": 1785981442,
         "date_posted": 1785981297,
         "url": "https://lifeattiktok.com/search/7668206301950642437",
@@ -884017,7 +884017,7 @@
         "company_name": "TikTok",
         "id": "81c1dd03-9747-4d9a-9a78-f0cc2bfea6fc",
         "title": "Machine Learning Engineer Graduate - E-Commerce Recommendation/Search Alliance",
-        "active": true,
+        "active": false,
         "date_updated": 1785981421,
         "date_posted": 1785981292,
         "url": "https://lifeattiktok.com/search/7669909088788138245",
@@ -884048,7 +884048,7 @@
         "company_name": "TikTok",
         "id": "4bc2293c-769e-4f73-8731-8af77dfbbea0",
         "title": "Machine Learning Engineer Graduate - E-Commerce Recommendation Live",
-        "active": true,
+        "active": false,
         "date_updated": 1785981421,
         "date_posted": 1785981289,
         "url": "https://lifeattiktok.com/search/7670285495593273605",
@@ -884079,7 +884079,7 @@
         "company_name": "TikTok",
         "id": "2141f545-fe59-4209-aed0-1daffb5bd686",
         "title": "Machine Learning Engineer Graduate - E-Commerce Recommendation Live",
-        "active": true,
+        "active": false,
         "date_updated": 1785981421,
         "date_posted": 1785981290,
         "url": "https://lifeattiktok.com/search/7670283981954746677",
@@ -884110,7 +884110,7 @@
         "company_name": "TikTok",
         "id": "0d2513a2-ea9b-4155-abcf-6cdc50cdb325",
         "title": "Machine Learning Engineer Graduate - E-Commerce Recommendation/Search Alliance",
-        "active": true,
+        "active": false,
         "date_updated": 1785981421,
         "date_posted": 1785981294,
         "url": "https://lifeattiktok.com/search/7669913085331409205",
@@ -887175,7 +887175,7 @@
         "company_name": "TikTok",
         "id": "f555debe-b0d3-424f-b231-329a6d2df96a",
         "title": "Backend Software Engineer Graduate - Data Lifecycle Management",
-        "active": true,
+        "active": false,
         "date_updated": 1786065661,
         "date_posted": 1786065503,
         "url": "https://lifeattiktok.com/search/7670391173613160757",
@@ -887207,7 +887207,7 @@
         "company_name": "TikTok",
         "id": "c3d0d3f7-cc27-4cc2-9950-e1a94f3abf4d",
         "title": "Multimodal Generative AI Research Scientist - Intelligent Creation",
-        "active": true,
+        "active": false,
         "date_updated": 1786065661,
         "date_posted": 1786065508,
         "url": "https://lifeattiktok.com/search/7668206857737455877",
@@ -887238,7 +887238,7 @@
         "company_name": "TikTok",
         "id": "65374907-a79c-4477-928a-78fd06e99828",
         "title": "Backend Software Engineer Graduate - Privacy and Security - Product",
-        "active": true,
+        "active": false,
         "date_updated": 1786065661,
         "date_posted": 1786065502,
         "url": "https://lifeattiktok.com/search/7670387719826786565",
@@ -894055,7 +894055,7 @@
         "company_name": "Enigma",
         "id": "ca0cd3ef-a95c-4dd7-9c4c-88869ed44814",
         "title": "Data Operations Associate",
-        "active": true,
+        "active": false,
         "date_updated": 1786314421,
         "date_posted": 1786314249,
         "url": "https://job-boards.greenhouse.io/enigmaio/jobs/6803803",
@@ -903718,7 +903718,7 @@
         "company_name": "TikTok",
         "id": "fd15571c-45e4-401e-a770-63dbf731403c",
         "title": "Machine Learning Engineer Graduate - E-Commerce Recommendation Mall - PhD",
-        "active": true,
+        "active": false,
         "date_updated": 1786498381,
         "date_posted": 1786498237,
         "url": "https://lifeattiktok.com/search/7672883737036654853",
@@ -903749,7 +903749,7 @@
         "company_name": "TikTok",
         "id": "d97157b9-8f0c-4cfb-be47-a801be8548ae",
         "title": "Machine Learning Engineer Graduate - E-Commerce Recommendation Foundation",
-        "active": true,
+        "active": false,
         "date_updated": 1786498381,
         "date_posted": 1786498238,
         "url": "https://lifeattiktok.com/search/7672882500030138629",
@@ -903780,7 +903780,7 @@
         "company_name": "TikTok",
         "id": "cde17d88-b571-4ece-be7c-9bd87c212bce",
         "title": "Machine Learning Engineer Graduate - E-Commerce Recommendation Foundation - PhD",
-        "active": true,
+        "active": false,
         "date_updated": 1786498381,
         "date_posted": 1786498243,
         "url": "https://lifeattiktok.com/search/7672877778696407301",
@@ -903811,7 +903811,7 @@
         "company_name": "TikTok",
         "id": "b22a26e1-15a6-4e32-89fb-f2378da11dd1",
         "title": "Machine Learning Engineer Graduate - E-Commerce Recommendation Foundation - PhD",
-        "active": true,
+        "active": false,
         "date_updated": 1786498381,
         "date_posted": 1786498240,
         "url": "https://lifeattiktok.com/search/7672879948538284341",
@@ -903842,7 +903842,7 @@
         "company_name": "TikTok",
         "id": "511e7c10-e092-4a5a-8187-fe5563536b99",
         "title": "AI Infrastructure Engineer Graduate - Recommendation & LLM",
-        "active": true,
+        "active": false,
         "date_updated": 1786498397,
         "date_posted": 1786498242,
         "url": "https://lifeattiktok.com/search/7672654026594093317",
@@ -903873,7 +903873,7 @@
         "company_name": "TikTok",
         "id": "408e20cf-c3dc-45af-b899-339fc8e2925a",
         "title": "Machine Learning Engineer Graduate - E-Commerce Recommendation Foundation",
-        "active": true,
+        "active": false,
         "date_updated": 1786498381,
         "date_posted": 1786498240,
         "url": "https://lifeattiktok.com/search/7672880386574338309",
@@ -903904,7 +903904,7 @@
         "company_name": "TikTok",
         "id": "07c10a29-94ab-4223-bb97-af5572d30bc6",
         "title": "AI Infrastructure Engineer Graduate - Recommendation & LLM",
-        "active": true,
+        "active": false,
         "date_updated": 1786498398,
         "date_posted": 1786498243,
         "url": "https://lifeattiktok.com/search/7672656091025066293",
@@ -904535,7 +904535,7 @@
         "company_name": "TikTok",
         "id": "1eec26e4-90a7-468f-9d99-e40cacb9badd",
         "title": "Data Knowledge System Research Scientist Graduate - Data Platform-Global Live",
-        "active": true,
+        "active": false,
         "date_updated": 1786526462,
         "date_posted": 1781503906,
         "url": "https://lifeattiktok.com/search/7628363726332102965",
@@ -904922,7 +904922,7 @@
         "company_name": "TikTok",
         "id": "cbc9cae5-131c-4da5-9664-90601d74f6de",
         "title": "Software Engineer Graduate - Recommendation",
-        "active": true,
+        "active": false,
         "date_updated": 1786545361,
         "date_posted": 1786545323,
         "url": "https://lifeattiktok.com/search/7672517471946000645",
@@ -904984,7 +904984,7 @@
         "company_name": "TikTok",
         "id": "d18e7a7d-54ff-4946-bca8-1bdb2a671a6f",
         "title": "Big Data Engineer Graduate - TikTok Recommendation Architecture",
-        "active": true,
+        "active": false,
         "date_updated": 1786545181,
         "date_posted": 1786545102,
         "url": "https://lifeattiktok.com/search/7672518398222387461",
@@ -905015,7 +905015,7 @@
         "company_name": "TikTok",
         "id": "4ec8e592-f297-479a-ab56-d80abf24fa27",
         "title": "Machine Learning Engineer Graduate - TikTok Vertical Recommendation",
-        "active": true,
+        "active": false,
         "date_updated": 1786545181,
         "date_posted": 1786545122,
         "url": "https://lifeattiktok.com/search/7672532275557583157",
@@ -905046,7 +905046,7 @@
         "company_name": "TikTok",
         "id": "b7fadd8a-1f88-4b03-9fa5-8befef1a3a26",
         "title": "Backend Engineer Graduate - TikTok Vertical Recommendation Architecture - 2027 Start",
-        "active": true,
+        "active": false,
         "date_updated": 1786545181,
         "date_posted": 1786545102,
         "url": "https://lifeattiktok.com/search/7672532801686571317",
@@ -905077,7 +905077,7 @@
         "company_name": "TikTok",
         "id": "a09f224d-f684-4fb4-915b-6dbc5f486570",
         "title": "Machine Learning Engineer Graduate - E-Commerce Recommendation Mall",
-        "active": true,
+        "active": false,
         "date_updated": 1786545181,
         "date_posted": 1786545121,
         "url": "https://lifeattiktok.com/search/7672911151560296709",
@@ -905108,7 +905108,7 @@
         "company_name": "TikTok",
         "id": "8676c704-b2ee-4643-8fbc-9ad19fa89fa4",
         "title": "Machine Learning Engineer Graduate - E-Commerce Recommendation Mall",
-        "active": true,
+        "active": false,
         "date_updated": 1786545181,
         "date_posted": 1786545123,
         "url": "https://lifeattiktok.com/search/7672915427278457141",
@@ -906199,7 +906199,7 @@
         "company_name": "TikTok",
         "id": "2fcdc059-c4b2-417a-a22c-e3d03670e0b1",
         "title": "AI Product Manager Graduate - Content Ecosystem",
-        "active": true,
+        "active": false,
         "date_updated": 1786572543,
         "date_posted": 1786572524,
         "url": "https://lifeattiktok.com/search/7667472978298767621",
@@ -906230,7 +906230,7 @@
         "company_name": "TikTok",
         "id": "fe0776af-83c2-4cf6-8991-f8436b19be7e",
         "title": "Graduate Software Engineer - Media Engine",
-        "active": true,
+        "active": false,
         "date_updated": 1786572900,
         "date_posted": 1786572513,
         "url": "https://lifeattiktok.com/search/7670367152357673221",
@@ -906261,7 +906261,7 @@
         "company_name": "TikTok",
         "id": "ac849011-1197-4917-aa7b-e4870ced33fa",
         "title": "Software Engineer Graduate - Foundation Platform",
-        "active": true,
+        "active": false,
         "date_updated": 1786572543,
         "date_posted": 1786572509,
         "url": "https://lifeattiktok.com/search/7670276769459456309",
@@ -906411,7 +906411,7 @@
         "company_name": "TikTok",
         "id": "b3b345f1-09df-4662-9599-550ea9653c34",
         "title": "Large Language Model Post-training Engineer Graduate - Research & Product",
-        "active": true,
+        "active": false,
         "date_updated": 1786572900,
         "date_posted": 1786572509,
         "url": "https://lifeattiktok.com/search/7670285949976201477",
@@ -906442,7 +906442,7 @@
         "company_name": "TikTok",
         "id": "7a4476c8-f02c-469b-8528-bfa3c98bfc8f",
         "title": "Machine Learning Engineer Graduate - E-Commerce Governance - PhD",
-        "active": true,
+        "active": false,
         "date_updated": 1786572543,
         "date_posted": 1786572503,
         "url": "https://lifeattiktok.com/search/7672928557537954053",
@@ -906473,7 +906473,7 @@
         "company_name": "TikTok",
         "id": "2841155f-a6b5-417e-850c-c1fc194c2d3c",
         "title": "Backend Software Engineer Graduate - Creation Platform",
-        "active": true,
+        "active": false,
         "date_updated": 1786572543,
         "date_posted": 1786572523,
         "url": "https://lifeattiktok.com/search/7670292836050422021",
@@ -906504,7 +906504,7 @@
         "company_name": "TikTok",
         "id": "51d49505-2900-4370-b8a9-df3e597de705",
         "title": "Machine Learning Engineer Graduate - E-Commerce Governance",
-        "active": true,
+        "active": false,
         "date_updated": 1786572543,
         "date_posted": 1786572509,
         "url": "https://lifeattiktok.com/search/7672928557539002629",
@@ -906567,7 +906567,7 @@
         "company_name": "TikTok",
         "id": "6eee6f4b-bc6f-4aab-87e5-c10dbbfed41a",
         "title": "Software Engineer Graduate - Video-on-Demand Algorithm",
-        "active": true,
+        "active": false,
         "date_updated": 1786572543,
         "date_posted": 1786572509,
         "url": "https://lifeattiktok.com/search/7670282906426476853",
@@ -907422,7 +907422,7 @@
         "company_name": "Northrop Grumman",
         "id": "47db7b74-b29c-4098-9e87-68af93ab3843",
         "title": "Associate Software Engineer/Software Engineer - Associate Engineer Software (T01) - Engineer Software (T02)",
-        "active": true,
+        "active": false,
         "date_updated": 1786575092,
         "date_posted": 1786492800,
         "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Florida-Melbourne/XMLNAME-2027-Associate-Software-Engineer-Software-Engineer_R10245233",
@@ -907913,7 +907913,7 @@
         "company_name": "TikTok",
         "id": "ae31bcf5-3524-4c9f-8b9e-361d60f9fa17",
         "title": "Backend Software Engineer New Grad - Creator Strategy",
-        "active": true,
+        "active": false,
         "date_updated": 1786583453,
         "date_posted": 1786583338,
         "url": "https://lifeattiktok.com/search/7672976491146004741",
@@ -907944,7 +907944,7 @@
         "company_name": "TikTok",
         "id": "82b0f083-f346-4f10-91bf-8d21a2b88675",
         "title": "Software Engineer Graduate - Recommendation Architecture - Feeds Infrastructure",
-        "active": true,
+        "active": false,
         "date_updated": 1786583341,
         "date_posted": 1786583315,
         "url": "https://lifeattiktok.com/search/7672530785573980421",
@@ -907975,7 +907975,7 @@
         "company_name": "TikTok",
         "id": "b1987375-88b8-4b60-991b-fd7c5a4c1481",
         "title": "Creative Product Manager Graduate - Creative and Brand Innovation",
-        "active": true,
+        "active": false,
         "date_updated": 1786583341,
         "date_posted": 1786583338,
         "url": "https://lifeattiktok.com/search/7673256057754290437",
@@ -909845,7 +909845,7 @@
         "company_name": "TikTok",
         "id": "fd2da7af-12c7-411b-8654-f9d2404b96af",
         "title": "Data Science Graduate - Advertisement Team",
-        "active": true,
+        "active": false,
         "date_updated": 1786613041,
         "date_posted": 1786613022,
         "url": "https://lifeattiktok.com/search/7673232905797880069",
@@ -909907,7 +909907,7 @@
         "company_name": "TikTok",
         "id": "823dc91a-f895-469a-b516-b3be2e1894e7",
         "title": "Software Engineer Graduate - Recommendation Infrastructure",
-        "active": true,
+        "active": false,
         "date_updated": 1786612321,
         "date_posted": 1786612220,
         "url": "https://lifeattiktok.com/search/7673284715407886597",
@@ -909970,7 +909970,7 @@
         "company_name": "TikTok",
         "id": "495ef837-6877-48bd-9606-a506661f9f5c",
         "title": "Data Scientist Graduate - Multimedia",
-        "active": true,
+        "active": false,
         "date_updated": 1786612321,
         "date_posted": 1786612218,
         "url": "https://lifeattiktok.com/search/7670288355678177589",
@@ -914895,7 +914895,7 @@
         "company_name": "TikTok",
         "id": "962d8f66-1978-47db-9552-864decc8befb",
         "title": "Product Manager Graduate - Ads Interface Platform - 2027 Start",
-        "active": true,
+        "active": false,
         "date_updated": 1786680001,
         "date_posted": 1786679841,
         "url": "https://lifeattiktok.com/search/7673198824630077701",
@@ -914926,7 +914926,7 @@
         "company_name": "TikTok",
         "id": "dcf74577-c488-4e1d-ae75-58a17b9f1a4e",
         "title": "Product Manager Graduate - Sales and Operations Management Platform",
-        "active": true,
+        "active": false,
         "date_updated": 1786680001,
         "date_posted": 1786679841,
         "url": "https://lifeattiktok.com/search/7673331530758228229",
@@ -914988,7 +914988,7 @@
         "company_name": "TikTok",
         "id": "b8de23af-ec1e-49cf-bea3-a0ed418060ad",
         "title": "Product Manager Graduate - Ads Interface Platform",
-        "active": true,
+        "active": false,
         "date_updated": 1786680001,
         "date_posted": 1786679842,
         "url": "https://lifeattiktok.com/search/7673194618236078341",
@@ -915019,7 +915019,7 @@
         "company_name": "TikTok",
         "id": "42854aa8-a81f-46b7-a2aa-051cf7e8d64b",
         "title": "Product Manager Graduate - Signal and Identity Product",
-        "active": true,
+        "active": false,
         "date_updated": 1786680001,
         "date_posted": 1786679842,
         "url": "https://lifeattiktok.com/search/7673330687380490501",
@@ -916439,7 +916439,7 @@
         "company_name": "TikTok",
         "id": "47a11f8e-c096-4cad-ba59-7807a675d2c7",
         "title": "Software Engineer Graduate - Media Engine",
-        "active": true,
+        "active": false,
         "date_updated": 1786698722,
         "date_posted": 1786698611,
         "url": "https://lifeattiktok.com/search/7673667938889009461",
@@ -916470,7 +916470,7 @@
         "company_name": "TikTok",
         "id": "99d4157b-10cb-42d0-88ff-db290cc271f9",
         "title": "Backend Software Engineer Graduate - Creation Platform",
-        "active": true,
+        "active": false,
         "date_updated": 1786698722,
         "date_posted": 1786698606,
         "url": "https://lifeattiktok.com/search/7673669198965278981",
@@ -918258,7 +918258,7 @@
         "company_name": "TikTok",
         "id": "44cfae05-3432-4ad6-9b3d-a72958d87695",
         "title": "Software Engineer Graduate - Foundation Platform",
-        "active": true,
+        "active": false,
         "date_updated": 1786745341,
         "date_posted": 1786745334,
         "url": "https://lifeattiktok.com/search/7673674252889246005",
@@ -918320,7 +918320,7 @@
         "company_name": "TikTok",
         "id": "f2855012-e2cd-499e-acf4-000f068e1489",
         "title": "LLM Post-Training Engineer Graduate - Research & Product",
-        "active": true,
+        "active": false,
         "date_updated": 1786745341,
         "date_posted": 1786745318,
         "url": "https://lifeattiktok.com/search/7673672141012093189",
@@ -918351,7 +918351,7 @@
         "company_name": "TikTok",
         "id": "d3390d67-7747-49e6-b8fd-35726e1b99a6",
         "title": "Product Solutions and Operations Graduate - Commerce Ads",
-        "active": true,
+        "active": false,
         "date_updated": 1786745341,
         "date_posted": 1786745318,
         "url": "https://lifeattiktok.com/search/7673200904214300933",
@@ -918382,7 +918382,7 @@
         "company_name": "TikTok",
         "id": "87d1b39d-5c83-431c-9e1f-bc13469fde4b",
         "title": "Software Engineer Graduate - Video-on-Demand Algorithm",
-        "active": true,
+        "active": false,
         "date_updated": 1786745341,
         "date_posted": 1786745320,
         "url": "https://lifeattiktok.com/search/7673674249270839557",
@@ -918413,7 +918413,7 @@
         "company_name": "TikTok",
         "id": "7378026f-0707-48bb-8570-ac926d5ca53f",
         "title": "Software Engineer Graduate - Ads Infra",
-        "active": true,
+        "active": false,
         "date_updated": 1786745341,
         "date_posted": 1786745320,
         "url": "https://lifeattiktok.com/search/7673409179353139461",
@@ -919291,7 +919291,7 @@
         "company_name": "TikTok",
         "id": "8b2ac290-4592-4349-9f0f-52381aae132f",
         "title": "Data Scientist Graduate - Multimedia",
-        "active": true,
+        "active": false,
         "date_updated": 1786754881,
         "date_posted": 1786754854,
         "url": "https://lifeattiktok.com/search/7673672141010815237",
@@ -920946,7 +920946,7 @@
         "company_name": "TikTok",
         "id": "a4647510-ce85-43c7-af8c-50d890fbd299",
         "title": "Machine Learning Engineer Graduate - E-Commerce Governance",
-        "active": true,
+        "active": false,
         "date_updated": 1786973042,
         "date_posted": 1786972915,
         "url": "https://lifeattiktok.com/search/7674025781001062709",
@@ -920978,7 +920978,7 @@
         "company_name": "TikTok",
         "id": "4d762004-fbe7-46b2-bdcf-3c4e02d54b87",
         "title": "Machine Learning Engineer Graduate - E-Commerce Governance",
-        "active": true,
+        "active": false,
         "date_updated": 1786973042,
         "date_posted": 1786972919,
         "url": "https://lifeattiktok.com/search/7674023327725373701",
@@ -929351,7 +929351,7 @@
         "company_name": "Astrion",
         "id": "9d9eb552-2b86-429d-875e-4c930c609200",
         "title": "Junior Software Developer - Datalinks Test Flight",
-        "active": true,
+        "active": false,
         "date_updated": 1787094270,
         "date_posted": 1787094059,
         "url": "https://careers.astrion.us/jobs/24705?icims=1",
@@ -929779,7 +929779,7 @@
         "company_name": "TikTok",
         "id": "aa4bbef5-7c2d-408f-ac85-631b5d94b82c",
         "title": "Creative Product Operations Graduate - International Advertising - Creative and Brand Innovation",
-        "active": true,
+        "active": false,
         "date_updated": 1787102102,
         "date_posted": 1787102091,
         "url": "https://lifeattiktok.com/search/7673910154845014325",
@@ -929841,7 +929841,7 @@
         "company_name": "TikTok",
         "id": "812dde3e-f5d8-4568-a880-22c4d06b394d",
         "title": "Product Manager Graduate - Scaled Growth",
-        "active": true,
+        "active": false,
         "date_updated": 1787102102,
         "date_posted": 1787102090,
         "url": "https://lifeattiktok.com/search/7675439423287314693",
@@ -929903,7 +929903,7 @@
         "company_name": "TikTok",
         "id": "20a58aca-229f-4e97-b6ae-6ffb0759e594",
         "title": "Data Engineer Graduate - Data Platform - Global Live",
-        "active": true,
+        "active": false,
         "date_updated": 1787102102,
         "date_posted": 1787102089,
         "url": "https://lifeattiktok.com/search/7675484418022181173",
@@ -934328,7 +934328,7 @@
         "company_name": "TikTok",
         "id": "f3bdb586-bbfb-45b8-95e7-a64529d56300",
         "title": "Machine Learning Engineer Graduate - E-Commerce Supply Chain & Logistics - LLM/Agent",
-        "active": true,
+        "active": false,
         "date_updated": 1787190481,
         "date_posted": 1787190346,
         "url": "https://lifeattiktok.com/search/7675842865566222597",
@@ -934359,7 +934359,7 @@
         "company_name": "TikTok",
         "id": "cbf7d7ce-dde5-4b9b-a5e3-9663654dbc2e",
         "title": "Graduate Software Engineer - TikTok Search Data Infra",
-        "active": true,
+        "active": false,
         "date_updated": 1787190497,
         "date_posted": 1787190346,
         "url": "https://lifeattiktok.com/search/7675829388634392837",
@@ -934487,7 +934487,7 @@
         "company_name": "TikTok",
         "id": "4d3acee9-3b15-433a-a4c9-4ca461058f7a",
         "title": "Research Scientist/Software Engineer - Neural Graphics and World Models",
-        "active": true,
+        "active": false,
         "date_updated": 1787190481,
         "date_posted": 1787190347,
         "url": "https://lifeattiktok.com/search/7668854153882011957",
@@ -946085,7 +946085,7 @@
         "company_name": "TikTok",
         "id": "c9509f6d-616f-4865-a883-0bb3b2fcba90",
         "title": "Machine Learning Engineer Graduate - E-Commerce Knowledge Graph - PhD",
-        "active": true,
+        "active": false,
         "date_updated": 1787614768,
         "date_posted": 1787614655,
         "url": "https://lifeattiktok.com/search/7676650760662157621",
@@ -946178,7 +946178,7 @@
         "company_name": "TikTok",
         "id": "31f44b7e-6d0d-463a-802d-ce894a00130f",
         "title": "Machine Learning Engineer - E-Commerce Knowledge Graph",
-        "active": true,
+        "active": false,
         "date_updated": 1787614794,
         "date_posted": 1787614655,
         "url": "https://lifeattiktok.com/search/7676647728043280645",
@@ -950608,7 +950608,7 @@
         "company_name": "TikTok",
         "id": "f3037d73-79f8-4a62-8699-7aa72f598e50",
         "title": "Data Engineer Graduate - Data Platform E-commerce",
-        "active": true,
+        "active": false,
         "date_updated": 1787704561,
         "date_posted": 1787704449,
         "url": "https://lifeattiktok.com/search/7676253726624024837",
@@ -950640,7 +950640,7 @@
         "company_name": "TikTok",
         "id": "014a66bd-015e-44a4-9b1a-32d3b69c73ca",
         "title": "Data Engineer Graduate - Data Platform Global Live",
-        "active": true,
+        "active": false,
         "date_updated": 1787704561,
         "date_posted": 1787704445,
         "url": "https://lifeattiktok.com/search/7678120538997098805",
@@ -954334,7 +954334,7 @@
         "company_name": "TikTok",
         "id": "6832fd60-4dd3-44e2-a1a5-1e80106a41a1",
         "title": "Machine Learning Engineer Graduate - E-Commerce Recommendation Video",
-        "active": true,
+        "active": false,
         "date_updated": 1787791141,
         "date_posted": 1787790979,
         "url": "https://lifeattiktok.com/search/7678145401619237173",
@@ -962363,7 +962363,7 @@
         "company_name": "TikTok",
         "id": "bf10a48d-c59f-4775-844e-c402c2ee86a7",
         "title": "Research Scientist Graduate - Conversational AI",
-        "active": true,
+        "active": false,
         "date_updated": 1787963581,
         "date_posted": 1787963510,
         "url": "https://lifeattiktok.com/search/7670681152383813893",
@@ -962394,7 +962394,7 @@
         "company_name": "TikTok",
         "id": "924a8e94-4f3a-475e-93ea-e8208d857766",
         "title": "Machine Learning Engineer Graduate - E-Commerce Knowledge Graph",
-        "active": true,
+        "active": false,
         "date_updated": 1787963581,
         "date_posted": 1787963507,
         "url": "https://lifeattiktok.com/search/7679156878833682693",
@@ -962426,7 +962426,7 @@
         "company_name": "TikTok",
         "id": "4376d807-2cde-46d3-be30-f77757fc9eed",
         "title": "AI Product Manager Graduate - Product Social",
-        "active": true,
+        "active": false,
         "date_updated": 1787963581,
         "date_posted": 1787963447,
         "url": "https://lifeattiktok.com/search/7675616322118584629",
@@ -989319,7 +989319,7 @@
         "company_name": "Anduril",
         "id": "eae3b99e-8a7e-4960-9ce5-b8afaa1e5fce",
         "title": "Early Career Electrical Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1787649398,
         "date_posted": 1777587051,
         "url": "https://boards.greenhouse.io/andurilindustries/jobs/4802172007",
@@ -992422,7 +992422,7 @@
         "company_name": "TikTok",
         "id": "034ef464-5bdc-4799-b9fc-48cc6418433b",
         "title": "Global Product Strategy & Operations Graduate - Scaled Growth",
-        "active": true,
+        "active": false,
         "date_updated": 1788450497,
         "date_posted": 1786745320,
         "url": "https://lifeattiktok.com/search/7673335985398106373",
@@ -998082,7 +998082,7 @@
         "company_name": "Boyne Resorts",
         "id": "8dabfbeb-9470-4bd5-a885-54da976acb82",
         "title": "Systems Integration and Test Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1788466161,
         "date_posted": 1785189914,
         "url": "https://careers.astrion.us/jobs/24513?icims=1",
@@ -999115,7 +999115,7 @@
         "company_name": "TikTok",
         "id": "d61930a1-1ecb-4cb4-960e-26321be4a0e2",
         "title": "AI Infrastructure Engineer Graduate - Algorithm Infrastructure - PhD",
-        "active": true,
+        "active": false,
         "date_updated": 1788471562,
         "date_posted": 1785737711,
         "url": "https://lifeattiktok.com/search/7664534268139571509",
@@ -999177,7 +999177,7 @@
         "company_name": "TikTok",
         "id": "37ec2ae1-5f91-4d92-a3e5-b68b4b00bfd3",
         "title": "Machine Learning Infrastructure Engineer New Grad - Ads Infra",
-        "active": true,
+        "active": false,
         "date_updated": 1788471562,
         "date_posted": 1785737699,
         "url": "https://lifeattiktok.com/search/7668693662561634613",
@@ -999662,7 +999662,7 @@
         "company_name": "TikTok",
         "id": "333aa74d-b39a-4bd9-9659-8f03d7a969fb",
         "title": "World Model Research Scientist - Intelligent Creation - Multiple Teams",
-        "active": true,
+        "active": false,
         "date_updated": 1788482362,
         "date_posted": 1786065457,
         "url": "https://lifeattiktok.com/search/7668207217544677685",
@@ -999837,7 +999837,7 @@
         "company_name": "GlobalFoundries",
         "id": "13cec194-ac74-4dc7-97bf-d335bf29135f",
         "title": "Packaging Design Integration Engineer - Advanced Packaging and Silicon Photonics",
-        "active": true,
+        "active": false,
         "date_updated": 1788483801,
         "date_posted": 1786060800,
         "url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/Essex-Junction/Packaging-Design-Integration-Engineer--2026-New-College-Graduate-_JR-2603919",
@@ -999870,7 +999870,7 @@
         "company_name": "TikTok",
         "id": "d2423d18-b85e-42bc-91ad-3e14d9570554",
         "title": "Recommendation Architecture AI/ML Infrastructure Engineer Graduate - Data-Arch-Tiktok Live",
-        "active": true,
+        "active": false,
         "date_updated": 1788483801,
         "date_posted": 1786112667,
         "url": "https://lifeattiktok.com/search/7670876337129425205",
@@ -1001893,7 +1001893,7 @@
         "company_name": "L3Harris Technologies",
         "id": "1eaa74d7-37e2-43bf-8dd7-2532b39fd848",
         "title": "Software Engineer Intern - Engineering Leadership Development Program",
-        "active": true,
+        "active": false,
         "date_updated": 1788490884,
         "date_posted": 1788476700,
         "url": "https://jobs.l3harris.com/job/Melbourne-Engineering-Leadership-Development-Program-Software-Engineer-(Various-Locations)-FL-32919/1426639500/?ats=successfactors",
@@ -1003810,7 +1003810,7 @@
         "company_name": "TikTok",
         "id": "e2920831-911e-43d4-93c9-baa6f17b9a71",
         "title": "Research Scientist Graduate - Intelligent Creation",
-        "active": true,
+        "active": false,
         "date_updated": 1788508261,
         "date_posted": 1781503914,
         "url": "https://lifeattiktok.com/search/7631001257579104565",
@@ -1003841,7 +1003841,7 @@
         "company_name": "TikTok",
         "id": "baafc75b-72b7-482d-83e0-8e160e58b927",
         "title": "Research Scientist - Video Generation - Intelligent Creation",
-        "active": true,
+        "active": false,
         "date_updated": 1788508261,
         "date_posted": 1781503957,
         "url": "https://lifeattiktok.com/search/7630999744861718837",
@@ -1003872,7 +1003872,7 @@
         "company_name": "TikTok",
         "id": "aa4cfe71-1c22-44d5-8f44-4ecc7795b9e0",
         "title": "Applied Scientist - Monetization Technology - Global Frontier Tech Recruitment Program",
-        "active": true,
+        "active": false,
         "date_updated": 1788508261,
         "date_posted": 1781503910,
         "url": "https://lifeattiktok.com/search/7631061681279797509",
@@ -1003903,7 +1003903,7 @@
         "company_name": "TikTok",
         "id": "bbe96f6d-50a4-4756-9cab-adf7273794e6",
         "title": "Applied Scientist - Trust and Safety - Multimodal Foundation Model",
-        "active": true,
+        "active": false,
         "date_updated": 1788508261,
         "date_posted": 1781503957,
         "url": "https://lifeattiktok.com/search/7633601975876880645",
@@ -1003934,7 +1003934,7 @@
         "company_name": "TikTok",
         "id": "2cf5c3ee-95a6-4c13-9648-416307c701e5",
         "title": "Applied Scientist - Trust and Safety - Multimodal Foundation Model",
-        "active": true,
+        "active": false,
         "date_updated": 1788508261,
         "date_posted": 1781503902,
         "url": "https://lifeattiktok.com/search/7633597487467776309",
@@ -1003997,7 +1003997,7 @@
         "company_name": "TikTok",
         "id": "b05bb4e7-9784-4156-8c6f-0516f1b27dc5",
         "title": "Research Scientist - Data and State Acceleration - Global Frontier Tech Recruitment Program",
-        "active": true,
+        "active": false,
         "date_updated": 1788507361,
         "date_posted": 1781503958,
         "url": "https://lifeattiktok.com/search/7629234781608724741",
@@ -1004121,7 +1004121,7 @@
         "company_name": "TikTok",
         "id": "024920d7-fddd-42bd-938a-7a1bb3622415",
         "title": "Research Scientist Graduate - Intelligent Editing and AI Agent - Multimodality",
-        "active": true,
+        "active": false,
         "date_updated": 1788508261,
         "date_posted": 1777338618,
         "url": "https://lifeattiktok.com/search/7631002754433665333",
@@ -1004152,7 +1004152,7 @@
         "company_name": "TikTok",
         "id": "1fc337ad-2c1c-42c4-8bf0-d05bbfee9998",
         "title": "Applied Scientist - Business Integrity - Global Frontier Tech Recruitment Program",
-        "active": true,
+        "active": false,
         "date_updated": 1788507361,
         "date_posted": 1776406269,
         "url": "https://lifeattiktok.com/search/7629209727155996981",
@@ -1008739,7 +1008739,7 @@
         "company_name": "TikTok",
         "id": "4c2c8e7d-cddf-48d9-b0cc-075ea6d1d6ff",
         "title": "Data Engineer Graduate",
-        "active": true,
+        "active": false,
         "date_updated": 1788769803,
         "date_posted": 1788769693,
         "url": "https://lifeattiktok.com/search/7681779180341709109",
@@ -1014027,7 +1014027,7 @@
         "company_name": "Tesla",
         "id": "43339d05-bf89-462e-9cbd-fb089126366b",
         "title": "Data Statistician",
-        "active": true,
+        "active": false,
         "date_updated": 1788994714,
         "date_posted": 1788993336,
         "url": "https://www.tesla.com/careers/search/job/282286",
@@ -1017744,7 +1017744,7 @@
         "company_name": "Johns Hopkins Applied Physics Laboratory",
         "id": "914e3741-1751-407f-8d52-bfa2a697f301",
         "title": "Robotics & Autonomous Systems Engineer - Tailored Autonomous Systems",
-        "active": true,
+        "active": false,
         "date_updated": 1789079891,
         "date_posted": 1789078931,
         "url": "https://careers.jhuapl.edu/jobs/59984?icims=1",
@@ -1019142,7 +1019142,7 @@
         "company_name": "Motorola",
         "id": "6c48d7cb-d59c-4c94-99b5-5a897366072a",
         "title": "Android Software Engineer",
-        "active": false,
+        "active": true,
         "date_updated": 1789165441,
         "date_posted": 1789084800,
         "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Android-Software-Engineer_R62561",
@@ -1022343,7 +1022343,7 @@
         "company_name": "LSEG",
         "id": "8c0a75e5-6d0a-483c-9075-3347c814e23f",
         "title": "Engineering Graduate Programme - New York",
-        "active": true,
+        "active": false,
         "date_updated": 1789409701,
         "date_posted": 1789344000,
         "url": "https://lseg.wd3.myworkdayjobs.com/Graduate_Careers/job/USA-New-York-28-Liberty-Street/Engineering-Graduate-Programme--New-York-_R0123409",
@@ -1023413,7 +1023413,7 @@
         "company_name": "Rolls-Royce",
         "id": "681af5bb-e758-454d-9a75-68bf2214cbeb",
         "title": "Electrical Systems Design Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1789416953,
         "date_posted": 1789344000,
         "url": "https://rollsroyce.wd3.myworkdayjobs.com/Intern_Graduate/job/Indianapolis/LibertyWorks-Electrical-Systems-Design-Engineer_JR6160143",
@@ -1027759,7 +1027759,7 @@
         "company_name": "TikTok",
         "id": "56368a2c-9796-41d6-a465-bfd0033f24dc",
         "title": "Machine Learning Engineer Graduate - E-Commerce Content Recommendation - Generative & Large Recommendation Model",
-        "active": true,
+        "active": false,
         "date_updated": 1789521661,
         "date_posted": 1789521542,
         "url": "https://lifeattiktok.com/search/7685552743586826549",
@@ -1027790,7 +1027790,7 @@
         "company_name": "TikTok",
         "id": "eb3949ab-fb05-47ea-ab59-163a7584d703",
         "title": "Machine Learning Engineer Graduate - E-Commerce Content Recommendation - Generative & Large Recommendation Model",
-        "active": true,
+        "active": false,
         "date_updated": 1789521661,
         "date_posted": 1789521542,
         "url": "https://lifeattiktok.com/search/7685552742819842357",
@@ -1034615,7 +1034615,7 @@
         "company_name": "TikTok",
         "id": "a339dae3-c079-4987-a6be-c0b863c83fb6",
         "title": "Machine Learning Engineer Graduate - E-Commerce Recommendation Video",
-        "active": true,
+        "active": false,
         "date_updated": 1789771339,
         "date_posted": 1789770552,
         "url": "https://lifeattiktok.com/search/7686999927260105013",
@@ -1035019,7 +1035019,7 @@
         "company_name": "DXC Technology",
         "id": "9313778e-db15-4858-9adb-e94f968f55c6",
         "title": "Analyst 1 Software Engineering",
-        "active": false,
+        "active": true,
         "date_updated": 1789771129,
         "date_posted": 1789689600,
         "url": "https://dxctechnology.wd1.myworkdayjobs.com/dxcjobs/job/USA---CT---ANY-CITY/Analyst-I-Software-Engineering_51586934",
@@ -1052462,7 +1052462,7 @@
         "company_name": "RTX",
         "id": "6162982e-4ddb-4316-b2dc-5ab2cb383340",
         "title": "Software Engineer 1",
-        "active": true,
+        "active": false,
         "date_updated": 1790807737,
         "date_posted": 1790726400,
         "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-105--400-Collins-Rd-NE--BLDG-105/Software-Engineer-I--Onsite-_01879214",
@@ -1059088,7 +1059088,7 @@
         "company_name": "Moog",
         "id": "b0ca25ea-e5fc-4b43-8de9-ced4572e1580",
         "title": "Associate Design Engineer - PWB Design",
-        "active": false,
+        "active": true,
         "date_updated": 1791114339,
         "date_posted": 1788134400,
         "url": "https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Buffalo-NY/Associate-Design-Engineer--PWB-Design_R-26-19750",
@@ -1073111,7 +1073111,7 @@
         "company_name": "Hewlett Packard Enterprise",
         "id": "4da6a748-d1fc-4dc3-b3f7-7aaf4533f1d7",
         "title": "Systems/Software Engineer 1",
-        "active": true,
+        "active": false,
         "date_updated": 1791353885,
         "date_posted": 1791244800,
         "url": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Houston-Texas-United-States-of-America/Systems-Software-Engineer-I---Graduate_1213648",
@@ -1077513,7 +1077513,7 @@
         "company_name": "TikTok",
         "id": "edc4278f-b222-4879-adc6-0a1a97a007a6",
         "title": "Machine Learning Engineer Graduate - E-Commerce Knowledge Graph",
-        "active": true,
+        "active": false,
         "date_updated": 1791422281,
         "date_posted": 1791422026,
         "url": "https://lifeattiktok.com/search/7694054165508557109",
@@ -1078248,7 +1078248,7 @@
         "company_name": "TikTok",
         "id": "e2182c1b-5804-476c-b3e7-fd9a76bfa949",
         "title": "Machine Learning Engineer New Grad - E-Commerce User Growth",
-        "active": true,
+        "active": false,
         "date_updated": 1791498589,
         "date_posted": 1791497917,
         "url": "https://lifeattiktok.com/search/7694352871949682997",
@@ -1078280,7 +1078280,7 @@
         "company_name": "TikTok",
         "id": "18a4d979-0dfb-4e04-b57b-34966be64717",
         "title": "Machine Learning Engineer Graduate - E-Commerce User Growth",
-        "active": true,
+        "active": false,
         "date_updated": 1791498062,
         "date_posted": 1791497917,
         "url": "https://lifeattiktok.com/search/7694351754099804469",
@@ -1078311,7 +1078311,7 @@
         "company_name": "TikTok",
         "id": "568e0356-3be1-4ed8-ae1a-58d223aff38b",
         "title": "Machine Learning Engineer Graduate - E-Commerce User Growth",
-        "active": true,
+        "active": false,
         "date_updated": 1791498062,
         "date_posted": 1791497917,
         "url": "https://lifeattiktok.com/search/7694346612567214389",
@@ -1078342,7 +1078342,7 @@
         "company_name": "TikTok",
         "id": "8dc8094b-3378-4b61-b2e0-e96ca5a69fc5",
         "title": "Machine Learning Engineer Graduate - E-Commerce User Growth",
-        "active": true,
+        "active": false,
         "date_updated": 1791498062,
         "date_posted": 1791497917,
         "url": "https://lifeattiktok.com/search/7694353236283935029",
@@ -1081029,7 +1081029,7 @@
         "company_name": "TikTok",
         "id": "1945c4fb-7c66-4e18-8f44-a04eebc1742f",
         "title": "Research Scientist New Grad - Conversational AI",
-        "active": true,
+        "active": false,
         "date_updated": 1791584960,
         "date_posted": 1791584202,
         "url": "https://lifeattiktok.com/search/7670685496821713205",
@@ -1081060,7 +1081060,7 @@
         "company_name": "TikTok",
         "id": "9f92b24f-ac56-4f00-9aa8-355eb21841bd",
         "title": "Machine Learning Engineer Graduate - Conversational AI",
-        "active": true,
+        "active": false,
         "date_updated": 1791584462,
         "date_posted": 1791584202,
         "url": "https://lifeattiktok.com/search/7670685495206857013",
@@ -1081091,7 +1081091,7 @@
         "company_name": "TikTok",
         "id": "40476e00-e6a1-484f-9b0e-f965b658d768",
         "title": "Machine Learning Engineer Graduate - Conversational AI",
-        "active": true,
+        "active": false,
         "date_updated": 1791584462,
         "date_posted": 1791584201,
         "url": "https://lifeattiktok.com/search/7670686314588801333",
@@ -1084878,7 +1084878,7 @@
         "company_name": "Northrop Grumman",
         "id": "9a5fdf00-5b5d-45a1-aeaa-9ed432c3ccc6",
         "title": "Associate Digital Engineer - Pathways Program",
-        "active": true,
+        "active": false,
         "date_updated": 1791844936,
         "date_posted": 1791763200,
         "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Maryland-Baltimore/XMLNAME-2027-Associate-Digital-Engineer---Pathways-Program---Baltimore-MD_R10255661",
@@ -1085496,7 +1085496,7 @@
         "company_name": "TikTok",
         "id": "22b439fe-1f57-4be3-b47f-046920ffad7a",
         "title": "Research Scientist Graduate",
-        "active": true,
+        "active": false,
         "date_updated": 1791854101,
         "date_posted": 1791854064,
         "url": "https://lifeattiktok.com/search/7695929967028750645",
@@ -1085658,7 +1085658,7 @@
         "company_name": "TikTok",
         "id": "c44348ab-171d-4478-a512-7114f6e00ca0",
         "title": "Research Scientist New Grad",
-        "active": true,
+        "active": false,
         "date_updated": 1791854172,
         "date_posted": 1791854064,
         "url": "https://lifeattiktok.com/search/7695927144126253317",
@@ -1087365,7 +1087365,7 @@
         "company_name": "Boeing",
         "id": "6fdafa9b-5cfa-42af-a06c-8507c8b2f10b",
         "title": "Entry-Level Software Engineer Developer",
-        "active": true,
+        "active": false,
         "date_updated": 1791930087,
         "date_posted": 1791849600,
         "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Richardson-TX/Entry-Level-Software-Engineer-Developer_JR2026523382-1",
@@ -1087545,7 +1087545,7 @@
         "company_name": "Boeing",
         "id": "650bf717-a770-4d9e-b59c-ffefc6f1e007",
         "title": "Entry-Level Software Engineer Developer",
-        "active": true,
+        "active": false,
         "date_updated": 1791930082,
         "date_posted": 1791849600,
         "url": "https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Richardson-TX/Entry-Level-Software-Engineer-Developer_JR2026523382",
@@ -1091217,7 +1091217,7 @@
         "company_name": "TikTok",
         "id": "c440c071-0612-4db0-b149-50dcb1876b45",
         "title": "Software Engineer Graduate - Data Ecosystem - 2027 Start",
-        "active": true,
+        "active": false,
         "date_updated": 1792017732,
         "date_posted": 1792017648,
         "url": "https://lifeattiktok.com/search/7685769994391832837",
@@ -1091249,7 +1091249,7 @@
         "company_name": "TikTok",
         "id": "be8360f1-7c95-458e-8ada-6f6d4a2a31b8",
         "title": "Research Engineer New Grad - Realtime Codec Optimizations-Video Codec",
-        "active": true,
+        "active": false,
         "date_updated": 1792017827,
         "date_posted": 1792017648,
         "url": "https://lifeattiktok.com/search/7670335888371927349",
@@ -1094357,7 +1094357,7 @@
         "company_name": "Oshkosh",
         "id": "8fc38d4b-5a17-434f-a6f1-b147edfeebee",
         "title": "Software Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1792102102,
         "date_posted": 1792022400,
         "url": "https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/Oshkosh-Wisconsin-United-States/Engineer---Software_R50694",
@@ -1096052,7 +1096052,7 @@
         "company_name": "Dexcom",
         "id": "1bc634d6-9cdf-426b-bcd4-73ff0d7389a7",
         "title": "Software Development Engineer 1",
-        "active": false,
+        "active": true,
         "date_updated": 1792190622,
         "date_posted": 1792108800,
         "url": "https://dexcom.wd1.myworkdayjobs.com/Dexcom/job/Remote-Oregon/SW-Development-Engineer-1_JR121399",
@@ -1103079,7 +1103079,7 @@
         "company_name": "Intel",
         "id": "ba94ebcb-0a90-49ae-a618-acf2b2c015b8",
         "title": "SoC Design Verification Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1792535098,
         "date_posted": 1792454400,
         "url": "https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-California-Santa-Clara/SoC-Design-Verification-Engineer_JR0288228",
@@ -1113047,7 +1113047,7 @@
         "company_name": "TikTok",
         "id": "5d7ae207-e8c4-4562-9e0d-5df316223461",
         "title": "Research Scientist New Grad - TikTok Recommendation",
-        "active": true,
+        "active": false,
         "date_updated": 1792746112,
         "date_posted": 1785979110,
         "url": "https://lifeattiktok.com/search/7663389956951918853",
@@ -1144156,7 +1144156,7 @@
         "company_name": "neurohire.ai",
         "id": "e9a3bdc4-ee68-432d-a3e3-c7172f37b90b",
         "title": "Business Data Analyst",
-        "active": true,
+        "active": false,
         "date_updated": 1793314082,
         "date_posted": 1793314036,
         "url": "https://apply.workable.com/neurohire-dot-a-i/j/516C3CF516/apply",
@@ -1144187,7 +1144187,7 @@
         "company_name": "neurohire.ai",
         "id": "c43fb91d-ea1e-4f4a-8ad9-b288107149ff",
         "title": "Business Data Analyst",
-        "active": true,
+        "active": false,
         "date_updated": 1793314082,
         "date_posted": 1793314037,
         "url": "https://apply.workable.com/neurohire-dot-a-i/j/DE75CD20B8/apply",
@@ -1147737,7 +1147737,7 @@
         "company_name": "TikTok",
         "id": "67829486-24cb-4a4d-bfa0-8fc4db5fadfe",
         "title": "Product Solutions and Operations New Grad - Global Monetization Product and Technology",
-        "active": true,
+        "active": false,
         "date_updated": 1793400346,
         "date_posted": 1793400181,
         "url": "https://lifeattiktok.com/search/7702517151362976053",
@@ -1148482,7 +1148482,7 @@
         "company_name": "Discernis",
         "id": "c7e4210b-fdb9-402c-8f8b-86db118cfd8b",
         "title": "Software Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1793411281,
         "date_posted": 1793145600,
         "url": "https://jobs.ashbyhq.com/discernis/53496201-b984-4e50-938e-19c21cf26667/application?embed=true",
@@ -1152198,7 +1152198,7 @@
         "company_name": "Brillio",
         "id": "eb83c731-b7fa-48a9-ae84-e2b8d4591878",
         "title": "Data Acquisition Analyst",
-        "active": true,
+        "active": false,
         "date_updated": 1793691181,
         "date_posted": 1793691064,
         "url": "https://jobs.lever.co/brillio-2/0663c1d8-d32a-4f52-a0ce-71fb6b5f0966/apply",
@@ -1161055,7 +1161055,7 @@
         "company_name": "TikTok",
         "id": "8d9f37dc-7e91-4b54-8583-f266af7d0c8a",
         "title": "Research Engineer - Agentic Video Editing",
-        "active": true,
+        "active": false,
         "date_updated": 1793950220,
         "date_posted": 1793950131,
         "url": "https://lifeattiktok.com/search/7704036750285867269",
@@ -1170449,7 +1170449,7 @@
         "company_name": "TikTok",
         "id": "e30ceec9-0aa2-49c0-a3d3-7740bea5fcaf",
         "title": "AI Data Operation Specialist New Grad - TikTok Live",
-        "active": true,
+        "active": false,
         "date_updated": 1794394291,
         "date_posted": 1794394208,
         "url": "https://lifeattiktok.com/search/7706554030788806965",
@@ -1171787,7 +1171787,7 @@
         "company_name": "Amazon",
         "id": "42c18703-03b0-4206-9280-c89c414cffec",
         "title": "Software Development Engineer 1 - Inference models optimization - AWS Neuron Inference",
-        "active": true,
+        "active": false,
         "date_updated": 1794438590,
         "date_posted": 1794438290,
         "url": "https://amazon.jobs/en/jobs/10598223/software-development-engineer-i-inference-models-optimization-aws-neuron-inference",
@@ -1174488,7 +1174488,7 @@
         "company_name": "RTX",
         "id": "d9b367f5-ba8e-486f-a533-0fa2ef0e7e07",
         "title": "Digital Design Engineer 1",
-        "active": true,
+        "active": false,
         "date_updated": 1794498520,
         "date_posted": 1794441600,
         "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-AZ-TUCSON-M02--1151-E-Hermans-Rd--BLDG-M02/Digital-Design-Engineer-I---onsite_01888918",
@@ -1179504,7 +1179504,7 @@
         "company_name": "Zuru",
         "id": "ef061f55-a0b2-4574-aa37-b937ababd312",
         "title": "Business Analyst",
-        "active": true,
+        "active": false,
         "date_updated": 1794794942,
         "date_posted": 1794794780,
         "url": "https://jobs.ashbyhq.com/zuru/35a4eeb0-bdf4-4e8a-94f3-955e214777e1/application?embed=true",
@@ -1180745,7 +1180745,7 @@
         "company_name": "TikTok",
         "id": "f8f9da4a-dbe9-4d1e-8954-a6cd4fae6a8b",
         "title": "Logistics Product Strategy & Operations Graduate",
-        "active": true,
+        "active": false,
         "date_updated": 1794883143,
         "date_posted": 1794883048,
         "url": "https://lifeattiktok.com/search/7706618594172881205",
@@ -1182163,7 +1182163,7 @@
         "company_name": "Waste Management",
         "id": "ea459d56-dfe3-4724-b223-3585d6921435",
         "title": "Analyst 1 – Business Intelligence",
-        "active": false,
+        "active": true,
         "date_updated": 1794957151,
         "date_posted": 1794957069,
         "url": "https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2355959",
@@ -1183609,7 +1183609,7 @@
         "company_name": "TikTok",
         "id": "304f32e2-fcf6-4a65-9220-0d88ea6a8440",
         "title": "Logistics Product Manager Graduate - Supply Chain and Logistics",
-        "active": true,
+        "active": false,
         "date_updated": 1794967921,
         "date_posted": 1794967873,
         "url": "https://lifeattiktok.com/search/7704910847553931573",
@@ -1187098,7 +1187098,7 @@
         "company_name": "Honeywell Aerospace",
         "id": "2c866a58-ed65-4b57-a267-8a7016c38c72",
         "title": "Embedded Software Engineer 1 - Flight Management System",
-        "active": true,
+        "active": false,
         "date_updated": 1795159839,
         "date_posted": 1795159655,
         "url": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/128476",
@@ -1188776,7 +1188776,7 @@
         "company_name": "Zscaler",
         "id": "bb4df03f-cdf9-493c-8743-3f139dc83df3",
         "title": "Software Development Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1795218665,
         "date_posted": 1795196320,
         "url": "https://job-boards.greenhouse.io/zscaler/jobs/5283494007",
@@ -1193187,7 +1193187,7 @@
         "company_name": "Duke University",
         "id": "69114fcd-d06a-428b-b407-6370b353d25a",
         "title": "Analytics Engineer - Department of Pharmacy",
-        "active": true,
+        "active": false,
         "date_updated": 1795478058,
         "date_posted": 1795477897,
         "url": "https://careers.duke.edu/job/Durham-Developer-Analytics-Engineer-Department-of-Pharmacy-NC-27710/1431149100/?ats=successfactors",
@@ -1194004,7 +1194004,7 @@
         "company_name": "Howmet Aerospace",
         "id": "abf26402-60f0-4129-a75c-24adec9f205b",
         "title": "AI Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1795535287,
         "date_posted": 1795535152,
         "url": "https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120703",
@@ -1194841,7 +1194841,7 @@
         "company_name": "TikTok",
         "id": "b4da1054-8bb0-4994-ab28-a7d8190f5116",
         "title": "Backend Software Engineer - Data Lifecycle Management",
-        "active": true,
+        "active": false,
         "date_updated": 1795590901,
         "date_posted": 1795590887,
         "url": "https://lifeattiktok.com/search/7710030288165996805",
@@ -1195652,7 +1195652,7 @@
         "company_name": "United Airlines",
         "id": "a0de80ad-4719-4c2a-90bf-e6fd089a57e9",
         "title": "Associate Analyst - Operations Performance & Analytics",
-        "active": true,
+        "active": false,
         "date_updated": 1795650846,
         "date_posted": 1795650739,
         "url": "https://careers.united.com/us/en/job/WHQ00027108",
@@ -1196177,7 +1196177,7 @@
         "company_name": "Ameren",
         "id": "b2b33833-35be-4be9-bfdf-ca8c663b18e3",
         "title": "Data Analyst - Business Analytics",
-        "active": true,
+        "active": false,
         "date_updated": 1795664701,
         "date_posted": 1795564800,
         "url": "https://ameren.wd1.myworkdayjobs.com/External/job/St-Louis-MO/Data-Analyst---Missouri-Business-Analytics-_034518",
@@ -1197756,7 +1197756,7 @@
         "company_name": "GSK",
         "id": "b1d2c06a-2fa2-4019-9a10-0f5175045ea4",
         "title": "AI/ML Engineer - AI for Portfolio Strategy",
-        "active": true,
+        "active": false,
         "date_updated": 1795827066,
         "date_posted": 1795046400,
         "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/London-The-Stanley-Building/AI-ML-Engineer---AI-for-Portfolio-Strategy_451935",
@@ -1197850,7 +1197850,7 @@
         "company_name": "The North Face",
         "id": "d91a94e0-9754-47f5-b330-551a47510ea8",
         "title": "Merchandising Coordinator - Collaborations, Energy & Speed",
-        "active": true,
+        "active": false,
         "date_updated": 1795827000,
         "date_posted": 1794960000,
         "url": "https://vfc.wd5.myworkdayjobs.com/northface_careers/job/USCA--USA--Colorado--Denver-HQ---VFC/The-North-Face--Merchandising-Coordinator--Collaborations--Energy---Speed_R-20261115-0006-1",
@@ -1198083,7 +1198083,7 @@
         "company_name": "Amentum",
         "id": "b5b9c097-778b-4a2f-a815-d98d4aeeb867",
         "title": "Vehicle Development Technician",
-        "active": true,
+        "active": false,
         "date_updated": 1795826528,
         "date_posted": 1795392000,
         "url": "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-MI-Detroit/Vehicle-Development-Technician_R0176143",
@@ -1198554,7 +1198554,7 @@
         "company_name": "VF",
         "id": "b90639c3-46e8-4e4c-8287-7be469b0f142",
         "title": "Merchandising Coordinator - Collaborations, Energy & Speed",
-        "active": true,
+        "active": false,
         "date_updated": 1795829070,
         "date_posted": 1794960000,
         "url": "https://vfc.wd5.myworkdayjobs.com/vfc_careers/job/USCA--USA--Colorado--Denver-HQ---VFC/The-North-Face--Merchandising-Coordinator--Collaborations--Energy---Speed_R-20261115-0006-2",
@@ -1200023,7 +1200023,7 @@
         "company_name": "KeyBank",
         "id": "85d359df-931b-4f07-9daa-ab48d86cb9d1",
         "title": "HR Analytics Rotational Analyst Program",
-        "active": true,
+        "active": false,
         "date_updated": 1795830673,
         "date_posted": 1795830616,
         "url": "https://keybank.wd5.myworkdayjobs.com/External_Career_Site/job/Brooklyn-OH/XMLNAME-2027-HR-Analytics-Rotational-Analyst-Program_R-41402",
@@ -1201746,7 +1201746,7 @@
         "company_name": "American Express Global Business Travel",
         "id": "83a7d2f8-a424-4128-a111-85fe46f531b8",
         "title": "Solutions Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1795919411,
         "date_posted": 1794873600,
         "url": "https://travelhrportal.wd1.myworkdayjobs.com/jobs/job/Manchester-United-Kingdom/Solutions-Engineer_J-83663",
@@ -1203244,7 +1203244,7 @@
         "company_name": "Applied Materials",
         "id": "28c9d6ac-521d-4567-8028-517a9fdd717a",
         "title": "Systems Engineer 3",
-        "active": true,
+        "active": false,
         "date_updated": 1796082512,
         "date_posted": 1795996800,
         "url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Systems-Engineer-III---E2-_R2634886",
@@ -1203577,7 +1203577,7 @@
         "company_name": "Tenaska",
         "id": "926eb7dd-2e96-43cb-ba4e-8098af3f4cc6",
         "title": "Settlement Reporting Analyst",
-        "active": true,
+        "active": false,
         "date_updated": 1796081948,
         "date_posted": 1796081842,
         "url": "https://recruiting.ultipro.com/TEN1001TEINC/JobBoard/52989607-07f5-4be5-b6f7-1878fa879db5/OpportunityDetail?opportunityId=24d0c5e7-1915-4583-a00f-18ff44456330",
@@ -1204570,7 +1204570,7 @@
         "company_name": "TikTok",
         "id": "2a4fc5cd-3165-402d-a00e-640f1d8031f4",
         "title": "Data Scientist Graduate - Product",
-        "active": true,
+        "active": false,
         "date_updated": 1796112546,
         "date_posted": 1796112510,
         "url": "https://lifeattiktok.com/search/7714180602812221701",
@@ -1206024,7 +1206024,7 @@
         "company_name": "Avnet",
         "id": "be118235-4a01-48da-8ddb-1bf4c1a32773",
         "title": "Computer Technician 1",
-        "active": true,
+        "active": false,
         "date_updated": 1796166536,
         "date_posted": 1796083200,
         "url": "https://wd1.myworkdaysite.com/recruiting/avnet/External/job/Chandler-Arizona-United-States-Of-America/Computer-Technician-I_JR-025109",
@@ -1206053,7 +1206053,7 @@
         "company_name": "Avnet",
         "id": "cf45e050-d44c-426f-9a49-e42f94e1a2c3",
         "title": "Computer Technician 1",
-        "active": true,
+        "active": false,
         "date_updated": 1796166518,
         "date_posted": 1796083200,
         "url": "https://wd1.myworkdaysite.com/recruiting/avnet/External/job/Chandler-Arizona-United-States-Of-America/Computer-Technician-I_JR-025141",
@@ -1206082,7 +1206082,7 @@
         "company_name": "Avnet",
         "id": "aa8366d2-0d8d-4fbf-bd5f-73df7af19577",
         "title": "Computer Technician 1",
-        "active": true,
+        "active": false,
         "date_updated": 1796166536,
         "date_posted": 1796083200,
         "url": "https://wd1.myworkdaysite.com/recruiting/avnet/External/job/Chandler-Arizona-United-States-Of-America/Computer-Technician-I_JR-025140",
@@ -1206361,7 +1206361,7 @@
         "company_name": "Citi",
         "id": "984b817e-b27f-4390-bc71-76ec217304aa",
         "title": "Product Manager - Responsible AI",
-        "active": true,
+        "active": false,
         "date_updated": 1796169064,
         "date_posted": 1796083200,
         "url": "https://citi.wd5.myworkdayjobs.com/2/job/Irving-Texas-United-States/Product-Manager--Responsible-AI_261011134",
@@ -1207091,7 +1207091,7 @@
         "company_name": "Post Holdings",
         "id": "e0a54868-af9b-4c9c-aeea-8f6c4cc4e2b0",
         "title": "Business Intelligence Analyst",
-        "active": true,
+        "active": false,
         "date_updated": 1796169618,
         "date_posted": 1796148360,
         "url": "https://jobs.postholdings.com/jobs/34729?icims=1&lang=en-us",
@@ -1207970,7 +1207970,7 @@
         "company_name": "Riverside Research",
         "id": "b1a19e54-e96c-4e29-95ee-dc7e81fe9592",
         "title": "Junior Software Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1796227042,
         "date_posted": 1796169600,
         "url": "https://careers-riversideresearch.icims.com/jobs/4727/job?mobile=true&needsRedirect=false",
@@ -1208657,7 +1208657,7 @@
         "company_name": "Capital One",
         "id": "9fc9a6e2-aa16-4565-82e0-41e03d0a7fdd",
         "title": "Software Engineer New Grad - Card Expansion",
-        "active": true,
+        "active": false,
         "date_updated": 1796253558,
         "date_posted": 1796169600,
         "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Associate--Software-Engineer--New-Grad-Card-Expansion_R1006041",
@@ -1209686,7 +1209686,7 @@
         "company_name": "L3Harris Technologies",
         "id": "92040cfe-51cd-4caf-b2e1-6b213a134123",
         "title": "Associate Integration / Test Engineer 1",
-        "active": true,
+        "active": false,
         "date_updated": 1796254601,
         "date_posted": 1796254525,
         "url": "https://jobs.l3harris.com/job/Colorado-Springs-Associate,-Integration-Test-Engineer-1-CO-80916/1455240700/?ats=successfactors",
@@ -1209717,7 +1209717,7 @@
         "company_name": "Cencora",
         "id": "d95a71cc-3a7d-4868-a7fa-65cbe84087fb",
         "title": "AI Engineer 1 - Applied/GenAI",
-        "active": true,
+        "active": false,
         "date_updated": 1796254452,
         "date_posted": 1796169600,
         "url": "https://myhrabc.wd5.myworkdayjobs.com/Global/job/Remote-Pennsylvania/Engineer-I--AI-Engineering--Applied-GenAI-_R2613668",
@@ -1209779,7 +1209779,7 @@
         "company_name": "TikTok",
         "id": "86b0406b-d6a9-463d-91b1-26f51cfb8bf9",
         "title": "AI Data Strategy Program Manager Graduate - AI Data Service and Operations",
-        "active": true,
+        "active": false,
         "date_updated": 1796254416,
         "date_posted": 1796254216,
         "url": "https://lifeattiktok.com/search/7714311398222809397",
@@ -1209994,7 +1209994,7 @@
         "company_name": "Microsoft",
         "id": "dbb07a3f-5d8e-4780-a9d1-5ba224ebc7de",
         "title": "Software Engineer - Red Team",
-        "active": true,
+        "active": false,
         "date_updated": 1796265739,
         "date_posted": 1796265600,
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557045558",
@@ -1210668,7 +1210668,7 @@
         "company_name": "Medtronic",
         "id": "24cfa7c4-b0c8-4f6a-97cb-b770c8fcc68e",
         "title": "Data Annotator",
-        "active": true,
+        "active": false,
         "date_updated": 1796313069,
         "date_posted": 1796256000,
         "url": "https://medtronic.wd1.myworkdayjobs.com/redeploymentmedtroniccareers/job/London-London-United-Kingdom/Data-Annotator_R81394",
@@ -1210697,7 +1210697,7 @@
         "company_name": "Medtronic",
         "id": "022aac3b-4b8d-45b2-a1eb-ff430047163e",
         "title": "Data Annotator",
-        "active": true,
+        "active": false,
         "date_updated": 1796312886,
         "date_posted": 1796256000,
         "url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/London-London-United-Kingdom/Data-Annotator_R81394-1",
@@ -1210907,5 +1210907,1403 @@
         "degrees": [
             "Master's"
         ]
+    },
+    {
+        "category": "Software",
+        "company_name": "AMD",
+        "id": "de7e73a2-b7b8-43ab-983b-797b957c08db",
+        "title": "Software Development Engineer 2",
+        "active": true,
+        "date_updated": 1796340423,
+        "date_posted": 1796317680,
+        "url": "https://careers.amd.com/jobs/97327?icims=1&lang=en-us",
+        "locations": [
+            "Cambridge, UK"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Cambridge, UK",
+                "normalized": {
+                    "city": "Cambridge",
+                    "region": null,
+                    "region_code": null,
+                    "country": "United Kingdom",
+                    "country_code": "GB"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "category": "Software",
+        "company_name": "Western Governors University",
+        "id": "6d58e05f-15b0-4c7b-b1bf-cb7f2662233e",
+        "title": "Associate Software Engineer",
+        "active": true,
+        "date_updated": 1796340423,
+        "date_posted": 1796256000,
+        "url": "https://wgu.wd5.myworkdayjobs.com/External/job/Salt-Lake-City-UT/Associate-Software-Engineer_JR-026780",
+        "locations": [
+            "Salt Lake City, UT"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Salt Lake City, UT",
+                "normalized": {
+                    "city": "Salt Lake City",
+                    "region": "Utah",
+                    "region_code": "UT",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "category": "Software",
+        "company_name": "Western Governors University",
+        "id": "3e5e9fed-70f6-496e-924e-cf8a5792b649",
+        "title": "Associate Software Engineer",
+        "active": true,
+        "date_updated": 1796340423,
+        "date_posted": 1796256000,
+        "url": "https://wgu.wd5.myworkdayjobs.com/External/job/Salt-Lake-City-UT/Associate-Software-Engineer_JR-026778",
+        "locations": [
+            "Salt Lake City, UT"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Salt Lake City, UT",
+                "normalized": {
+                    "city": "Salt Lake City",
+                    "region": "Utah",
+                    "region_code": "UT",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "category": "AI/ML/Data",
+        "company_name": "Quest Diagnostics",
+        "id": "875ecc17-8392-4adf-94d6-6b53c579f503",
+        "title": "Cogito Epic Apprentice",
+        "active": true,
+        "date_updated": 1796340447,
+        "date_posted": 1796340293,
+        "url": "https://hdox.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75644",
+        "locations": [
+            "Schaumburg, IL"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Schaumburg, IL",
+                "normalized": {
+                    "city": "Schaumburg",
+                    "region": "Illinois",
+                    "region_code": "IL",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": []
+    },
+    {
+        "category": "Hardware",
+        "company_name": "Hewlett Packard Enterprise",
+        "id": "bddaa660-740e-45bb-9805-ebebf69704ba",
+        "title": "VLSI ASIC Logic Design Engineer",
+        "active": true,
+        "date_updated": 1796339887,
+        "date_posted": 1796256000,
+        "url": "https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Bloomington-Minnesota-United-States-of-America/VLSI-ASIC-Logic-Design-Engineer_1218732",
+        "locations": [
+            "Bloomington, MN",
+            "Chippewa Falls, WI",
+            "Fort Collins, CO"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Bloomington, MN",
+                "normalized": {
+                    "city": "Bloomington",
+                    "region": "Minnesota",
+                    "region_code": "MN",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            },
+            {
+                "raw": "Chippewa Falls, WI",
+                "normalized": {
+                    "city": "Chippewa Falls",
+                    "region": "Wisconsin",
+                    "region_code": "WI",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            },
+            {
+                "raw": "Fort Collins, CO",
+                "normalized": {
+                    "city": "Fort Collins",
+                    "region": "Colorado",
+                    "region_code": "CO",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "category": "Software",
+        "company_name": "Keysight Technologies",
+        "id": "c6183245-ad17-49a7-96db-41e43441af2d",
+        "title": "R&D Software Engineer",
+        "active": true,
+        "date_updated": 1796339534,
+        "date_posted": 1796334120,
+        "url": "https://jobs.keysight.com/jobs/60963?icims=1&lang=en-us",
+        "locations": [
+            "Calabasas, CA"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Calabasas, CA",
+                "normalized": {
+                    "city": "Calabasas",
+                    "region": "California",
+                    "region_code": "CA",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "category": "Software",
+        "company_name": "Sympera AI",
+        "id": "12f4b1ae-796a-4445-b93f-a7cc7c2aac36",
+        "title": "Forward Deployed Engineer",
+        "active": true,
+        "date_updated": 1796339359,
+        "date_posted": 1796314320,
+        "url": "https://jobs.symphonyai.com/jobs/3323?icims=1&lang=en-us",
+        "locations": [
+            "London, UK"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "London, UK",
+                "normalized": {
+                    "city": "London",
+                    "region": null,
+                    "region_code": null,
+                    "country": "United Kingdom",
+                    "country_code": "GB"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "category": "Quant",
+        "company_name": "S&P Global",
+        "id": "f26f5d3f-6e49-4c8b-bc75-a77dd656abb1",
+        "title": "OTC Derivatives Analyst",
+        "active": true,
+        "date_updated": 1796339359,
+        "date_posted": 1796339176,
+        "url": "https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/New-York-NY/OTC-Derivatives-Analyst_331927-1",
+        "locations": [
+            "NYC"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "NYC",
+                "normalized": {
+                    "city": "New York",
+                    "region": null,
+                    "region_code": null,
+                    "country": null,
+                    "country_code": null
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 0.7
+            }
+        ],
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "category": "Product",
+        "company_name": "PNC Financial Services",
+        "id": "390c1887-35a6-4463-9898-0b865367349e",
+        "title": "Product Innovation Development Program Analyst/Associate",
+        "active": true,
+        "date_updated": 1796339351,
+        "date_posted": 1796256000,
+        "url": "https://pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh-15222/Product-Innovation-Development-Program-Analyst-Associate_R243415-1",
+        "locations": [
+            "Philadelphia, PA",
+            "Pittsburgh, PA"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Philadelphia, PA",
+                "normalized": {
+                    "city": "Philadelphia",
+                    "region": "Pennsylvania",
+                    "region_code": "PA",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            },
+            {
+                "raw": "Pittsburgh, PA",
+                "normalized": {
+                    "city": "Pittsburgh",
+                    "region": "Pennsylvania",
+                    "region_code": "PA",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "category": "Hardware",
+        "company_name": "TTM Technologies",
+        "id": "c8d5a095-9087-4cbf-9d30-91dccf5245d2",
+        "title": "Test Engineer 1",
+        "active": true,
+        "date_updated": 1796339250,
+        "date_posted": 1796256000,
+        "url": "https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Syracuse-NY/Test-Engineer-I_R19470",
+        "locations": [
+            "Syracuse, NY"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Syracuse, NY",
+                "normalized": {
+                    "city": "Syracuse",
+                    "region": "New York",
+                    "region_code": "NY",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "category": "Software",
+        "company_name": "Relativity Space",
+        "id": "41454576-899e-4f9d-8130-c14409ffbc21",
+        "title": "Software Engineer 1",
+        "active": true,
+        "date_updated": 1796342262,
+        "date_posted": 1796338709,
+        "url": "https://boards.greenhouse.io/relativity/jobs/8969954002",
+        "locations": [
+            "Long Beach, CA"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Long Beach, CA",
+                "normalized": {
+                    "city": "Long Beach",
+                    "region": "California",
+                    "region_code": "CA",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "category": "Hardware",
+        "company_name": "Microsoft",
+        "id": "8ef5194a-03e1-4410-baae-4fe0f23c4c6e",
+        "title": "Physical Design Engineer - CAD",
+        "active": true,
+        "date_updated": 1796342101,
+        "date_posted": 1796341985,
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557076429",
+        "locations": [
+            "Raleigh, NC",
+            "Hillsboro, OR",
+            "Mountain View, CA"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Raleigh, NC",
+                "normalized": {
+                    "city": "Raleigh",
+                    "region": "North Carolina",
+                    "region_code": "NC",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            },
+            {
+                "raw": "Hillsboro, OR",
+                "normalized": {
+                    "city": "Hillsboro",
+                    "region": "Oregon",
+                    "region_code": "OR",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            },
+            {
+                "raw": "Mountain View, CA",
+                "normalized": {
+                    "city": "Mountain View",
+                    "region": "California",
+                    "region_code": "CA",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "category": "AI/ML/Data",
+        "company_name": "Oshkosh",
+        "id": "0ddd7d15-1004-4311-baad-8f4ee9e53f37",
+        "title": "Engineer Data Science",
+        "active": true,
+        "date_updated": 1796341931,
+        "date_posted": 1796256000,
+        "url": "https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/US-MD-Hagerstown-Fountainhead/Engineer---Data-Science_R50362",
+        "locations": [
+            "Hagerstown, MD"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Hagerstown, MD",
+                "normalized": {
+                    "city": "Hagerstown",
+                    "region": "Maryland",
+                    "region_code": "MD",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "category": "Hardware",
+        "company_name": "Tesla",
+        "id": "b0da95e1-f90b-43bb-8bdf-f43f70ab09ca",
+        "title": "Equipment Technician - Assembly & Debug",
+        "active": true,
+        "date_updated": 1796341863,
+        "date_posted": 1796341723,
+        "url": "https://www.tesla.com/careers/search/job/289234",
+        "locations": [
+            "St. Petersburg, FL"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "St. Petersburg, FL",
+                "normalized": {
+                    "city": "St. Petersburg",
+                    "region": "Florida",
+                    "region_code": "FL",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": []
+    },
+    {
+        "category": "Software",
+        "company_name": "Aurora Innovation",
+        "id": "9d565854-e38d-4ddd-aca0-b1bebd056765",
+        "title": "Software Engineer - Customer Experience",
+        "active": true,
+        "date_updated": 1796341863,
+        "date_posted": 1796256000,
+        "url": "https://jobs.ashbyhq.com/aurora-operations-inc/dff3de6a-d620-46ce-88b6-347f433f370e/application?embed=true",
+        "locations": [
+            "Dallas, TX"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Dallas, TX",
+                "normalized": {
+                    "city": "Dallas",
+                    "region": "Texas",
+                    "region_code": "TX",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "category": "Software",
+        "company_name": "FedEx Freight",
+        "id": "c9a6fbf4-53e7-4d5b-afd2-752aec093105",
+        "title": "Full Stack Developer 1",
+        "active": true,
+        "date_updated": 1796341732,
+        "date_posted": 1796256000,
+        "url": "https://freight.wd108.myworkdayjobs.com/FXF_External_Career_Site/job/FXF-USUSAFXFGOCorporate-Headquarters/Full-Stack-Developer-I_RC6650",
+        "locations": [
+            "Remote in USA"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Remote in USA",
+                "normalized": {
+                    "city": "Remote In Usa",
+                    "region": null,
+                    "region_code": null,
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "remote",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "category": "Software",
+        "company_name": "Visionist",
+        "id": "7b6e2944-fc68-4914-b5b5-040f83650899",
+        "title": "Applied AI Engineer",
+        "active": true,
+        "date_updated": 1796341688,
+        "date_posted": 1796341624,
+        "url": "https://jobs.jobvite.com/visionist/job/ozWbBfw1?nl=1&nl=1&fr=false",
+        "locations": [
+            "Columbia, MD"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Columbia, MD",
+                "normalized": {
+                    "city": "Columbia",
+                    "region": "Maryland",
+                    "region_code": "MD",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "category": "Hardware",
+        "company_name": "RTX",
+        "id": "7297c7fe-dce7-42f6-b6cc-031318d78737",
+        "title": "Radiation Effects Engineer 2",
+        "active": true,
+        "date_updated": 1796341612,
+        "date_posted": 1796256000,
+        "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CA-EL-SEGUNDO-E01--2000-E-El-Segundo-Blvd--BLDG-E01/Radiation-Effects-Engineering-II--onsite-_01893016",
+        "locations": [
+            "El Segundo, CA"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "El Segundo, CA",
+                "normalized": {
+                    "city": "El Segundo",
+                    "region": "California",
+                    "region_code": "CA",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Master's"
+        ]
+    },
+    {
+        "category": "AI/ML/Data",
+        "company_name": "Loblaw Companies",
+        "id": "777a170a-785a-4475-9b9f-5b6c5605c6fc",
+        "title": "Data Engineer 1",
+        "active": true,
+        "date_updated": 1796341587,
+        "date_posted": 1796256000,
+        "url": "https://myview.wd3.myworkdayjobs.com/paradox_careers/job/1-Presidents-Choice-Circle-Brampton-ON/Data-Engineer-I_R2000738179",
+        "locations": [
+            "Brampton, ON, Canada"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Brampton, ON, Canada",
+                "normalized": {
+                    "city": "Brampton",
+                    "region": "Ontario",
+                    "region_code": "ON",
+                    "country": "Canada",
+                    "country_code": "CA"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "category": "Product",
+        "company_name": "Grasshopper Bank",
+        "id": "676966ec-6a83-4556-8d1d-192a150374cb",
+        "title": "Product Manager - Business Banking and Lending",
+        "active": true,
+        "date_updated": 1796341147,
+        "date_posted": 1796327711,
+        "url": "https://grasshopper.pinpointhq.com/en/postings/f54d39f7-12e5-4d92-9600-509e5adc8f5c?ats=pinpointhq",
+        "locations": [
+            "Remote in USA",
+            "NYC"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Remote in USA",
+                "normalized": {
+                    "city": "Remote In Usa",
+                    "region": null,
+                    "region_code": null,
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "remote",
+                "unresolved": false,
+                "confidence": 1.0
+            },
+            {
+                "raw": "NYC",
+                "normalized": {
+                    "city": "New York",
+                    "region": null,
+                    "region_code": null,
+                    "country": null,
+                    "country_code": null
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 0.7
+            }
+        ],
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "category": "Hardware",
+        "company_name": "Hewlett Packard Enterprise",
+        "id": "c8fc2d1a-18ec-4b86-84fc-f1078f138fc9",
+        "title": "VLSI ASIC Logic Design Engineer",
+        "active": true,
+        "date_updated": 1796340963,
+        "date_posted": 1796256000,
+        "url": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Bloomington-Minnesota-United-States-of-America/VLSI-ASIC-Logic-Design-Engineer_1218732-2",
+        "locations": [
+            "Bloomington, MN",
+            "Chippewa Falls, WI",
+            "Fort Collins, CO"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Bloomington, MN",
+                "normalized": {
+                    "city": "Bloomington",
+                    "region": "Minnesota",
+                    "region_code": "MN",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            },
+            {
+                "raw": "Chippewa Falls, WI",
+                "normalized": {
+                    "city": "Chippewa Falls",
+                    "region": "Wisconsin",
+                    "region_code": "WI",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            },
+            {
+                "raw": "Fort Collins, CO",
+                "normalized": {
+                    "city": "Fort Collins",
+                    "region": "Colorado",
+                    "region_code": "CO",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "category": "Quant",
+        "company_name": "State Street",
+        "id": "90fe1abd-ec3f-4c0f-ad3b-0ab247c71e1d",
+        "title": "Assistant Vice President Credit Risk Modeler",
+        "active": true,
+        "date_updated": 1796340991,
+        "date_posted": 1796256000,
+        "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Credit-Risk-Modeler--Assistant-Vice-President_R-801750",
+        "locations": [
+            "Boston, MA",
+            "Stamford, CT",
+            "Clifton, NJ"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Boston, MA",
+                "normalized": {
+                    "city": "Boston",
+                    "region": "Massachusetts",
+                    "region_code": "MA",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            },
+            {
+                "raw": "Stamford, CT",
+                "normalized": {
+                    "city": "Stamford",
+                    "region": "Connecticut",
+                    "region_code": "CT",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            },
+            {
+                "raw": "Clifton, NJ",
+                "normalized": {
+                    "city": "Clifton",
+                    "region": "New Jersey",
+                    "region_code": "NJ",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "category": "AI/ML/Data",
+        "company_name": "PayPal",
+        "id": "921178da-4750-4d50-8492-736815e603bf",
+        "title": "Machine Learning Engineer - Machine Learning Engineering",
+        "active": true,
+        "date_updated": 1796340791,
+        "date_posted": 1796340660,
+        "url": "https://paypal.eightfold.ai/careers/job/274923791064",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "San Jose, CA",
+                "normalized": {
+                    "city": "San Jose",
+                    "region": "California",
+                    "region_code": "CA",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "category": "Hardware",
+        "company_name": "OVH",
+        "id": "a8a88aa4-c31d-4de6-a6d8-7961808164b2",
+        "title": "Data Center Upgrade Technician",
+        "active": true,
+        "date_updated": 1796340602,
+        "date_posted": 1796340525,
+        "url": "https://ovhus.applytojob.com/apply/pX5v9d8vof/Data-Center-Upgrade-Technician",
+        "locations": [
+            "Warrenton, VA"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Warrenton, VA",
+                "normalized": {
+                    "city": "Warrenton",
+                    "region": "Virginia",
+                    "region_code": "VA",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "category": "Software",
+        "company_name": "Oracle",
+        "id": "6a0251b0-09ad-4bd1-8f2a-4c8944ce8d51",
+        "title": "Software Engineer New Grad Intern - Undergrad - Full-Time",
+        "active": true,
+        "date_updated": 1796340622,
+        "date_posted": 1796340470,
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352642",
+        "locations": [
+            "Nashville, TN"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Nashville, TN",
+                "normalized": {
+                    "city": "Nashville",
+                    "region": "Tennessee",
+                    "region_code": "TN",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "category": "Software",
+        "company_name": "NVIDIA",
+        "id": "90df4d1e-e693-439a-b982-e7feab918993",
+        "title": "Applied AI Engineer New Grad - Hardware Infrastructure",
+        "active": true,
+        "date_updated": 1796340619,
+        "date_posted": 1796256000,
+        "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Applied-AI-Engineer--Hardware-Infrastructure---New-College-Grad-2027_JR2030766",
+        "locations": [
+            "United States"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "United States",
+                "normalized": {
+                    "city": null,
+                    "region": null,
+                    "region_code": null,
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "category": "Software",
+        "company_name": "NVIDIA",
+        "id": "268ed9d8-f151-4032-84d8-a484bce71f78",
+        "title": "C++ Software Engineer New Grad - Chip Design Tools",
+        "active": true,
+        "date_updated": 1796340617,
+        "date_posted": 1796256000,
+        "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/C---Software-Engineer--Chip-Design-Tools---New-College-Grad-2027_JR2027661",
+        "locations": [
+            "United States"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "United States",
+                "normalized": {
+                    "city": null,
+                    "region": null,
+                    "region_code": null,
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "category": "Software",
+        "company_name": "NVIDIA",
+        "id": "2c0f820f-97a7-45ec-a07f-bd36b10cb00b",
+        "title": "AI and Quant Devtech Engineer New Grad",
+        "active": true,
+        "date_updated": 1796340619,
+        "date_posted": 1796256000,
+        "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/AI-and-Quant-DevTech-Engineer---New-College-Grad-2027_JR2030894",
+        "locations": [
+            "California",
+            "NYC"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "California",
+                "normalized": {
+                    "city": null,
+                    "region": "California",
+                    "region_code": "CA",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            },
+            {
+                "raw": "NYC",
+                "normalized": {
+                    "city": "New York",
+                    "region": null,
+                    "region_code": null,
+                    "country": null,
+                    "country_code": null
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 0.7
+            }
+        ],
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "category": "Hardware",
+        "company_name": "Qualcomm",
+        "id": "b5197636-230e-4401-a9c4-da1a9113829f",
+        "title": "Engineer – Reliability - Reliability Development Engineering",
+        "active": true,
+        "date_updated": 1796342414,
+        "date_posted": 1796342254,
+        "url": "https://qualcomm.eightfold.ai/careers/job/446722315862",
+        "locations": [
+            "San Diego, CA"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "San Diego, CA",
+                "normalized": {
+                    "city": "San Diego",
+                    "region": "California",
+                    "region_code": "CA",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "category": "AI/ML/Data",
+        "company_name": "NV5 Global",
+        "id": "4d2ad69b-9491-4cfa-be56-72c58d385ba2",
+        "title": "GIS Technician",
+        "active": true,
+        "date_updated": 1796342414,
+        "date_posted": 1796256000,
+        "url": "https://uscareers-nv5jobs.icims.com/jobs/26660/job?mobile=true&needsRedirect=false",
+        "locations": [
+            "St. Petersburg, FL"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "St. Petersburg, FL",
+                "normalized": {
+                    "city": "St. Petersburg",
+                    "region": "Florida",
+                    "region_code": "FL",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's",
+            "Associate's"
+        ]
+    },
+    {
+        "category": "Software",
+        "company_name": "Visa",
+        "id": "1e678e0a-5028-43fe-81fe-6e7dd5546922",
+        "title": "Software Engineer - Oracle ERP - Junior level",
+        "active": true,
+        "date_updated": 1796353398,
+        "date_posted": 1796353362,
+        "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/US---Austin-TX/SW-Engineer--Oracle-ERP_REF089448W",
+        "locations": [
+            "Austin, TX"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Austin, TX",
+                "normalized": {
+                    "city": "Austin",
+                    "region": "Texas",
+                    "region_code": "TX",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "category": "AI/ML/Data",
+        "company_name": "Flagship Pioneering",
+        "id": "c33482de-7307-413f-99c7-f5f2aaa2dadd",
+        "title": "AI Research Scientist",
+        "active": true,
+        "date_updated": 1796370126,
+        "date_posted": 1796355197,
+        "url": "https://boards.greenhouse.io/flagshippioneeringinc/jobs/8968702002",
+        "locations": [
+            "Cambridge, MA"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Cambridge, MA",
+                "normalized": {
+                    "city": "Cambridge",
+                    "region": "Massachusetts",
+                    "region_code": "MA",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "category": "Software",
+        "company_name": "NVIDIA",
+        "id": "ef5b5cb2-c184-49d6-a91d-0acfaa5c9839",
+        "title": "Developer Technology Engineer - Compute Compression and Data Processing",
+        "active": true,
+        "date_updated": 1796370174,
+        "date_posted": 1796256000,
+        "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--Compute-Compression-and-Data-Processing---New-College-Grad-2027_JR2030999",
+        "locations": [
+            "Canada",
+            "Santa Clara, CA",
+            "United States"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Canada",
+                "normalized": {
+                    "city": null,
+                    "region": null,
+                    "region_code": null,
+                    "country": "Canada",
+                    "country_code": "CA"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            },
+            {
+                "raw": "Santa Clara, CA",
+                "normalized": {
+                    "city": "Santa Clara",
+                    "region": "California",
+                    "region_code": "CA",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            },
+            {
+                "raw": "United States",
+                "normalized": {
+                    "city": null,
+                    "region": null,
+                    "region_code": null,
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "category": "AI/ML/Data",
+        "company_name": "AbbVie",
+        "id": "0f2e35aa-7623-4bce-a1f9-7cfb67397735",
+        "title": "Associate Data Engineer 1",
+        "active": true,
+        "date_updated": 1796369428,
+        "date_posted": 1796353121,
+        "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017239256",
+        "locations": [
+            "Mettawa, IL"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Mettawa, IL",
+                "normalized": {
+                    "city": "Mettawa",
+                    "region": "Illinois",
+                    "region_code": "IL",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "category": "Hardware",
+        "company_name": "Weekday AI",
+        "id": "ca61be07-55c0-4730-b3fb-18ee2bfcd5af",
+        "title": "Chip Design Engineer - AI Expert",
+        "active": false,
+        "date_updated": 1796373188,
+        "date_posted": 1796370000,
+        "url": "https://apply.workable.com/weekday-1/j/F55868EBDA/apply",
+        "locations": [
+            "Remote in USA"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Remote in USA",
+                "normalized": {
+                    "city": "Remote In Usa",
+                    "region": null,
+                    "region_code": null,
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "remote",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "category": "Hardware",
+        "company_name": "CTDI",
+        "id": "0d3e7eef-8b5f-48e1-9c24-167fa5a080a0",
+        "title": "Repair Technician - Tech B",
+        "active": true,
+        "date_updated": 1796375526,
+        "date_posted": 1795219055,
+        "url": "https://recruiting.ultipro.com/COM1019CTDI1/JobBoard/ab728dae-48cf-43af-8869-6b591e5d9495/OpportunityDetail?opportunityId=b93ed80d-9705-4067-b38a-b4623511c60c",
+        "locations": [
+            "West Chester, PA"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "West Chester, PA",
+                "normalized": {
+                    "city": "West Chester",
+                    "region": "Pennsylvania",
+                    "region_code": "PA",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Associate's"
+        ]
+    },
+    {
+        "category": "Software",
+        "company_name": "Coveo",
+        "id": "529279da-d4b4-45c3-b165-062914b02d5a",
+        "title": "Demo Solution Engineer",
+        "active": true,
+        "date_updated": 1796377332,
+        "date_posted": 1796074065,
+        "url": "https://www.coveo.com/en/company/careers/open-positions?gh_jid=8941015002",
+        "locations": [
+            "Montreal, QC, Canada"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Montreal, QC, Canada",
+                "normalized": {
+                    "city": "Montréal",
+                    "region": "Quebec",
+                    "region_code": "QC",
+                    "country": "Canada",
+                    "country_code": "CA"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": []
+    },
+    {
+        "category": "Hardware",
+        "company_name": "General Dynamics Mission Systems",
+        "id": "d9d1b0d7-c811-4daf-a2e6-4e2dde75657c",
+        "title": "Entry-Level Electrical Hardware Engineer - FPGA - Networking & Cybersecurity",
+        "active": true,
+        "date_updated": 1796381101,
+        "date_posted": 1793864887,
+        "url": "https://careers-gdms.icims.com/jobs/74925/job?mobile=true&needsRedirect=false",
+        "locations": [
+            "Pittsfield, MA"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Pittsfield, MA",
+                "normalized": {
+                    "city": "Pittsfield",
+                    "region": "Massachusetts",
+                    "region_code": "MA",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "category": "Hardware",
+        "company_name": "Etched",
+        "id": "a514620e-895d-4d1e-82ac-dc7b3541f517",
+        "title": "Lab Technician",
+        "active": true,
+        "date_updated": 1796380562,
+        "date_posted": 1785979133,
+        "url": "https://jobs.ashbyhq.com/etched/7349bab7-ab3a-4943-8e78-645148304b0e/application?embed=true",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "San Jose, CA",
+                "normalized": {
+                    "city": "San Jose",
+                    "region": "California",
+                    "region_code": "CA",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": []
     }
 ]
