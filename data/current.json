@@ -1,5 +1,101 @@
 [
     {
+        "category": "AI/ML/Data",
+        "company_name": "GlobalFoundries",
+        "id": "d71cd200-2bb1-4962-a1e2-bb38d54cf3ce",
+        "title": "Systems Engineer",
+        "active": true,
+        "date_updated": 1796609898,
+        "date_posted": 1796515200,
+        "url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Richardson/Systems-Engineer--2027-New-College-Graduate-_JR-2604084",
+        "locations": [
+            "Richardson, TX"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Richardson, TX",
+                "normalized": {
+                    "city": "Richardson",
+                    "region": "Texas",
+                    "region_code": "TX",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "category": "Software",
+        "company_name": "Hewlett Packard Enterprise",
+        "id": "edbf4aeb-48b7-49ac-8a65-ff792b907a33",
+        "title": "Cloud Software Developer",
+        "active": true,
+        "date_updated": 1796610431,
+        "date_posted": 1796515200,
+        "url": "https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Sunnyvale-California-United-States-of-America/Cloud-Software-Developer_1216528",
+        "locations": [
+            "Sunnyvale, CA"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Sunnyvale, CA",
+                "normalized": {
+                    "city": "Sunnyvale",
+                    "region": "California",
+                    "region_code": "CA",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "category": "Software",
+        "company_name": "Hewlett Packard Enterprise",
+        "id": "53b82a60-3d5c-4c81-8b77-82124fd51ee5",
+        "title": "Cloud Software Developer",
+        "active": true,
+        "date_updated": 1796610251,
+        "date_posted": 1796515200,
+        "url": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Sunnyvale-California-United-States-of-America/Cloud-Software-Developer_1216528-2",
+        "locations": [
+            "Sunnyvale, CA"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Sunnyvale, CA",
+                "normalized": {
+                    "city": "Sunnyvale",
+                    "region": "California",
+                    "region_code": "CA",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
         "category": "Hardware",
         "company_name": "Advanced Energy",
         "id": "f5c88e4d-245a-4488-9dcf-a3578176e49c",
@@ -6046,6 +6142,37 @@
         "degrees": [
             "Bachelor's",
             "Master's"
+        ]
+    },
+    {
+        "category": "Hardware",
+        "company_name": "TE Connectivity",
+        "id": "b8393c34-e7fc-4c3f-a0f0-6f56ffb220ba",
+        "title": "R&D/Product DVL Engineer 1 New Grad",
+        "active": true,
+        "date_updated": 1796553051,
+        "date_posted": 1796167356,
+        "url": "https://careers.te.com/job/CARPINTERIA-R&DPRODUCT-DVL-ENGINEER-I-CA-93013/1454972500/?ats=successfactors",
+        "locations": [
+            "Carpinteria, CA"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Carpinteria, CA",
+                "normalized": {
+                    "city": "Carpinteria",
+                    "region": "California",
+                    "region_code": "CA",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's"
         ]
     },
     {
@@ -12466,38 +12593,6 @@
             }
         ],
         "degrees": []
-    },
-    {
-        "category": "Software",
-        "company_name": "Microsoft",
-        "id": "0b03f09e-f8ed-4344-8984-f9e750cc2440",
-        "title": "Software Engineer-Securing AI",
-        "active": true,
-        "date_updated": 1795488879,
-        "date_posted": 1795488684,
-        "url": "https://apply.careers.microsoft.com/careers/job/1970393557073425",
-        "locations": [
-            "Redmond, WA"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Redmond, WA",
-                "normalized": {
-                    "city": "Redmond",
-                    "region": "Washington",
-                    "region_code": "WA",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
     },
     {
         "category": "AI/ML/Data",
@@ -19712,37 +19807,6 @@
         ]
     },
     {
-        "category": "AI/ML/Data",
-        "company_name": "Welocalize",
-        "id": "71a95f5f-3d72-4966-a93b-85a96d82d818",
-        "title": "Robotics Teleoperator",
-        "active": true,
-        "date_updated": 1795276121,
-        "date_posted": 1794960000,
-        "url": "https://welocalize.wd1.myworkdayjobs.com/welocalize/job/CA-Client-Field-Office-San-Fran-Bay-Area/Project-Dorado---Robotics-Teleoperator_R0008071",
-        "locations": [
-            "California"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "California",
-                "normalized": {
-                    "city": null,
-                    "region": "California",
-                    "region_code": "CA",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
         "category": "Software",
         "company_name": "Hewlett Packard Enterprise",
         "id": "d59c68eb-38d2-408a-8409-358bdc244ac9",
@@ -24158,35 +24222,6 @@
             "Bachelor's",
             "Master's"
         ]
-    },
-    {
-        "category": "Software",
-        "company_name": "Empowerly",
-        "id": "48575bc5-b3c7-42b6-b136-7df9d7bd0791",
-        "title": "Full Stack Software Engineer",
-        "active": true,
-        "date_updated": 1794555630,
-        "date_posted": 1794555523,
-        "url": "https://ats.rippling.com/empowerly/jobs/bf9b3e41-e94a-409e-8dc6-620f2cc0171b",
-        "locations": [
-            "Remote in USA"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Remote in USA",
-                "normalized": {
-                    "city": "Remote In Usa",
-                    "region": null,
-                    "region_code": null,
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "remote",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": []
     },
     {
         "category": "Software",
@@ -99352,6 +99387,38 @@
         ]
     },
     {
+        "category": "Hardware",
+        "company_name": "GlobalFoundries",
+        "id": "2d05aebb-4711-4dfc-ba7e-121c6f0a9a8a",
+        "title": "SoC Design Verification Engineer",
+        "active": true,
+        "date_updated": 1792756500,
+        "date_posted": 1784585089,
+        "url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/Richardson/SoC-Design-Verification-Engineer--2026-New-College-Graduate-_JR-2601515",
+        "locations": [
+            "Richardson, TX"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Richardson, TX",
+                "normalized": {
+                    "city": "Richardson",
+                    "region": "Texas",
+                    "region_code": "TX",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
         "category": "AI/ML/Data",
         "company_name": "Xterra AI",
         "id": "76c6d0ba-1cab-4cdb-8e39-9a395f75c213",
@@ -110677,6 +110744,65 @@
         ]
     },
     {
+        "category": "AI/ML/Data",
+        "company_name": "NVIDIA",
+        "id": "5578f27b-5b7f-4d4e-892f-d9a2667a2aa6",
+        "title": "Research Scientist - Physical AI - Foundation Models",
+        "active": true,
+        "date_updated": 1795861274,
+        "date_posted": 1778943850,
+        "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--Generative-AI-for-Physical-AI---PhD-New-College-Grad-2026_JR2016032",
+        "locations": [
+            "Canada",
+            "Santa Clara, CA",
+            "United States"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Canada",
+                "normalized": {
+                    "city": null,
+                    "region": null,
+                    "region_code": null,
+                    "country": "Canada",
+                    "country_code": "CA"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            },
+            {
+                "raw": "Santa Clara, CA",
+                "normalized": {
+                    "city": "Santa Clara",
+                    "region": "California",
+                    "region_code": "CA",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            },
+            {
+                "raw": "United States",
+                "normalized": {
+                    "city": null,
+                    "region": null,
+                    "region_code": null,
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
         "category": "Hardware",
         "company_name": "Ambarella",
         "id": "74845d41-9452-4509-aaa8-51ca30a87676",
@@ -115853,68 +115979,5 @@
             }
         ],
         "degrees": []
-    },
-    {
-        "category": "AI/ML/Data",
-        "company_name": "NVIDIA",
-        "id": "5578f27b-5b7f-4d4e-892f-d9a2667a2aa6",
-        "title": "Research Scientist – PhD New College Grad - Generative AI for Physical AI",
-        "active": true,
-        "date_updated": 1775861283,
-        "date_posted": 1775858944,
-        "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--Generative-AI-for-Physical-AI---PhD-New-College-Grad-2026_JR2016032",
-        "locations": [
-            "Santa Clara, CA"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Santa Clara, CA",
-                "normalized": {
-                    "city": "Santa Clara",
-                    "region": "California",
-                    "region_code": "CA",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "PhD"
-        ]
-    },
-    {
-        "category": "Hardware",
-        "company_name": "GlobalFoundries",
-        "id": "2d05aebb-4711-4dfc-ba7e-121c6f0a9a8a",
-        "title": "SoC Design Verification Engineer",
-        "active": true,
-        "date_updated": 1775860873,
-        "date_posted": 1775858688,
-        "url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/Richardson/SoC-Design-Verification-Engineer--2026-New-College-Graduate-_JR-2601515",
-        "locations": [
-            "Richardson, TX"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Richardson, TX",
-                "normalized": {
-                    "city": "Richardson",
-                    "region": "Texas",
-                    "region_code": "TX",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
     }
 ]
