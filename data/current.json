@@ -1,6 +1,133 @@
 [
     {
         "category": "Software",
+        "company_name": "Weekday AI",
+        "id": "33ef5292-f99c-4a01-89fc-c928185a05dd",
+        "title": "Software Engineer - AI Expert",
+        "active": true,
+        "date_updated": 1797240782,
+        "date_posted": 1797240765,
+        "url": "https://apply.workable.com/weekday-1/j/06CE642BF0/apply",
+        "locations": [
+            "Remote in USA"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Remote in USA",
+                "normalized": {
+                    "city": "Remote In Usa",
+                    "region": null,
+                    "region_code": null,
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "remote",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "category": "AI/ML/Data",
+        "company_name": "Hinge Health",
+        "id": "14dd2885-39f8-4407-96e0-07fb67a95595",
+        "title": "Senior AI Scientist",
+        "active": true,
+        "date_updated": 1797206048,
+        "date_posted": 1797120000,
+        "url": "https://jobs.ashbyhq.com/hinge-health/079f06a3-e524-4aad-8420-4f6cc84c176a/application?embed=true",
+        "locations": [
+            "Montreal, QC, Canada"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Montreal, QC, Canada",
+                "normalized": {
+                    "city": "Montréal",
+                    "region": "Quebec",
+                    "region_code": "QC",
+                    "country": "Canada",
+                    "country_code": "CA"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "category": "AI/ML/Data",
+        "company_name": "Persona AI",
+        "id": "d1581ef1-7c94-4a8c-a443-9ed14d3b3953",
+        "title": "Engineer 1 - Perception",
+        "active": true,
+        "date_updated": 1797206970,
+        "date_posted": 1797120000,
+        "url": "https://jobs.ashbyhq.com/persona.ai/7f823766-f874-4406-b2a4-86bb79d34bf6/application?embed=true",
+        "locations": [
+            "Houston, TX"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Houston, TX",
+                "normalized": {
+                    "city": "Houston",
+                    "region": "Texas",
+                    "region_code": "TX",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "category": "Hardware",
+        "company_name": "Hewlett Packard Enterprise",
+        "id": "c887fe24-f039-4130-a985-4407a374a926",
+        "title": "Electrical Hardware Engineer 1",
+        "active": true,
+        "date_updated": 1797206065,
+        "date_posted": 1797120000,
+        "url": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Sunnyvale-California-United-States-of-America/Electrical-Hardware-Engineer-I---0T1011_1214966",
+        "locations": [
+            "Sunnyvale, CA"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Sunnyvale, CA",
+                "normalized": {
+                    "city": "Sunnyvale",
+                    "region": "California",
+                    "region_code": "CA",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "category": "Software",
         "company_name": "Oracle",
         "id": "f24645a1-ab9d-4fd5-8bbe-dd84d887feaa",
         "title": "Platform Software Engineer Intern",
@@ -2145,37 +2272,6 @@
             }
         ],
         "degrees": []
-    },
-    {
-        "category": "Software",
-        "company_name": "Boeing",
-        "id": "26ddf86f-5920-4ac5-bd66-96e5fc11194a",
-        "title": "Entry-level Software Engineer–Developers",
-        "active": true,
-        "date_updated": 1797044249,
-        "date_posted": 1796947200,
-        "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---El-Segundo-CA/Entry-level-Software-Engineer-Developers_JR2026529869-1",
-        "locations": [
-            "El Segundo, CA"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "El Segundo, CA",
-                "normalized": {
-                    "city": "El Segundo",
-                    "region": "California",
-                    "region_code": "CA",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "Bachelor's"
-        ]
     },
     {
         "category": "AI/ML/Data",
@@ -4390,37 +4486,6 @@
                     "city": null,
                     "region": "North Carolina",
                     "region_code": "NC",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "category": "Hardware",
-        "company_name": "Schneider Electric",
-        "id": "bf29ea51-eb40-4954-996c-97bc1e1fef98",
-        "title": "Hardware Design Engineer",
-        "active": true,
-        "date_updated": 1796859590,
-        "date_posted": 1796846400,
-        "url": "https://se.jibeapply.com/jobs/143284?icims=1&lang=en-us",
-        "locations": [
-            "Lyndhurst, NJ"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Lyndhurst, NJ",
-                "normalized": {
-                    "city": "Lyndhurst",
-                    "region": "New Jersey",
-                    "region_code": "NJ",
                     "country": "United States",
                     "country_code": "US"
                 },
@@ -8399,37 +8464,6 @@
         ]
     },
     {
-        "category": "Product",
-        "company_name": "Microsoft",
-        "id": "4a6b1e5b-371e-4f5a-949e-53b8d1be68f7",
-        "title": "Product Manager",
-        "active": true,
-        "date_updated": 1796638712,
-        "date_posted": 1796638610,
-        "url": "https://apply.careers.microsoft.com/careers/job/1970393557027389",
-        "locations": [
-            "Redmond, WA"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Redmond, WA",
-                "normalized": {
-                    "city": "Redmond",
-                    "region": "Washington",
-                    "region_code": "WA",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
         "category": "Software",
         "company_name": "Microsoft",
         "id": "a205b1c1-7868-488e-a537-af133025b629",
@@ -8675,51 +8709,6 @@
         "degrees": [
             "Bachelor's",
             "Master's"
-        ]
-    },
-    {
-        "category": "Software",
-        "company_name": "U.S. Bank",
-        "id": "87ff985c-6e87-4bc7-b8f0-37cd8fe33cff",
-        "title": "Mainframe Software Engineer Apprentice",
-        "active": true,
-        "date_updated": 1796629683,
-        "date_posted": 1796601600,
-        "url": "https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Hopkins-MN/Mainframe-Software-Engineer-Apprentice_2026-0037168",
-        "locations": [
-            "Hopkins, MN",
-            "St Paul, MN"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Hopkins, MN",
-                "normalized": {
-                    "city": "Hopkins",
-                    "region": "Minnesota",
-                    "region_code": "MN",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            },
-            {
-                "raw": "St Paul, MN",
-                "normalized": {
-                    "city": "St Paul",
-                    "region": "Minnesota",
-                    "region_code": "MN",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "Associate's"
         ]
     },
     {
@@ -16084,35 +16073,6 @@
         ]
     },
     {
-        "category": "AI/ML/Data",
-        "company_name": "Intetics",
-        "id": "62efb85f-02c0-4ff5-b78b-81de93931067",
-        "title": "Field Researcher",
-        "active": true,
-        "date_updated": 1795792533,
-        "date_posted": 1795792485,
-        "url": "https://apply.workable.com/intetics-2/j/0F641629EC/apply",
-        "locations": [
-            "Detroit, MI"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Detroit, MI",
-                "normalized": {
-                    "city": "Detroit",
-                    "region": "Michigan",
-                    "region_code": "MI",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": []
-    },
-    {
         "category": "Software",
         "company_name": "Orion Digital",
         "id": "4def3c49-c217-4bc0-9d97-163c5f109d02",
@@ -18884,49 +18844,6 @@
         "degrees": []
     },
     {
-        "category": "Software",
-        "company_name": "Dukosi",
-        "id": "b2db4417-0386-4664-9ffc-25fa2ff7af11",
-        "title": "Software Engineer",
-        "active": true,
-        "date_updated": 1795477501,
-        "date_posted": 1795477464,
-        "url": "https://dukosi.bamboohr.com/careers/117/",
-        "locations": [
-            "Edinburgh, UK",
-            "Germany"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Edinburgh, UK",
-                "normalized": {
-                    "city": "Edinburgh",
-                    "region": null,
-                    "region_code": null,
-                    "country": "United Kingdom",
-                    "country_code": "GB"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            },
-            {
-                "raw": "Germany",
-                "normalized": {
-                    "city": null,
-                    "region": null,
-                    "region_code": null,
-                    "country": "Germany",
-                    "country_code": "DE"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": []
-    },
-    {
         "category": "AI/ML/Data",
         "company_name": "INRIX",
         "id": "d62df91e-0bd7-49eb-91f2-0d3965deda91",
@@ -19430,37 +19347,6 @@
             "Bachelor's",
             "Master's",
             "Master's"
-        ]
-    },
-    {
-        "category": "Software",
-        "company_name": "Visa",
-        "id": "eb6c7eef-df83-46b0-a229-541b0fc0f578",
-        "title": "Software Engineer - Agentic Developer",
-        "active": true,
-        "date_updated": 1795653207,
-        "date_posted": 1795392000,
-        "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/US---Denver-CO/Software-Engineer--Agentic-Developer_REF090196W",
-        "locations": [
-            "Denver, CO"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Denver, CO",
-                "normalized": {
-                    "city": "Denver",
-                    "region": "Colorado",
-                    "region_code": "CO",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "Bachelor's"
         ]
     },
     {
@@ -21660,35 +21546,6 @@
                     "region_code": "WA",
                     "country": "United States",
                     "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": []
-    },
-    {
-        "category": "Software",
-        "company_name": "Nephila Capital",
-        "id": "43b6056a-64f9-4a6f-8ac2-5ebd422c1a53",
-        "title": "Technology Associate",
-        "active": true,
-        "date_updated": 1795188242,
-        "date_posted": 1795188075,
-        "url": "https://nephila.bamboohr.com/careers/107/",
-        "locations": [
-            "London, UK"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "London, UK",
-                "normalized": {
-                    "city": "London",
-                    "region": null,
-                    "region_code": null,
-                    "country": "United Kingdom",
-                    "country_code": "GB"
                 },
                 "type": "onsite",
                 "unresolved": false,
@@ -41972,35 +41829,6 @@
             "Master's",
             "PhD"
         ]
-    },
-    {
-        "category": "Hardware",
-        "company_name": "Formlabs",
-        "id": "b005b51d-d9c1-4b3b-9bf0-478b050cba83",
-        "title": "Engineering Technician",
-        "active": true,
-        "date_updated": 1795602250,
-        "date_posted": 1793110980,
-        "url": "https://careers.formlabs.com/job/8327414/apply/?gh_jid=8327414",
-        "locations": [
-            "Somerville, MA"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Somerville, MA",
-                "normalized": {
-                    "city": "Somerville",
-                    "region": "Massachusetts",
-                    "region_code": "MA",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": []
     },
     {
         "category": "Hardware",
@@ -73007,737 +72835,6 @@
         ]
     },
     {
-        "category": "Software",
-        "company_name": "NewRocket",
-        "id": "a7b4ad9a-c794-4583-b22f-a118d879807c",
-        "title": "AI Engineer New Grad",
-        "active": true,
-        "date_updated": 1792755218,
-        "date_posted": 1787785023,
-        "url": "https://www.newrocket.com/careers/job?gh_jid=6164687004&gh_jid=6164687004",
-        "locations": [
-            "Remote in Finland",
-            "Remote in Poland",
-            "Remote in Portugal",
-            "Remote in Russia",
-            "Remote in Czechia",
-            "Remote in Slovenia",
-            "Remote in Germany",
-            "Remote in Belgium",
-            "Remote in North Macedonia",
-            "Remote in Norway",
-            "Remote in Slovakia",
-            "Remote in Belarus",
-            "Remote in Iceland",
-            "Remote in Monaco",
-            "Remote in Guernsey",
-            "Remote in Jersey",
-            "Remote in UK",
-            "Remote in Ireland",
-            "Remote in Ukraine",
-            "Remote in Greece",
-            "Remote in Faroe Islands",
-            "Remote in Andorra",
-            "Remote in Netherlands",
-            "Remote in Svalbard and Jan Mayen",
-            "Remote in Liechtenstein",
-            "Remote in Hungary",
-            "Remote in San Marino",
-            "Remote in Holy See (Vatican City State)",
-            "Remote in Bulgaria",
-            "Remote in Denmark",
-            "Remote in Malta",
-            "Remote in Albania",
-            "Remote in Serbia",
-            "Remote in Moldova",
-            "Remote in Isle of Man",
-            "Remote in Spain",
-            "Remote in Luxembourg",
-            "Remote in Sweden",
-            "Remote in Switzerland",
-            "Remote in Åland Islands",
-            "Remote in Gibraltar",
-            "Remote in Croatia",
-            "Remote in Montenegro",
-            "Remote in Romania",
-            "Remote in Latvia",
-            "Remote in Bosnia and Herzegovina",
-            "Remote in Austria",
-            "Remote in Italy",
-            "Remote in Lithuania",
-            "Remote in Estonia",
-            "Remote in France"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Remote in Finland",
-                "normalized": {
-                    "city": "Remote In Finland",
-                    "region": null,
-                    "region_code": null,
-                    "country": null,
-                    "country_code": null
-                },
-                "type": "remote",
-                "unresolved": false,
-                "confidence": 0.7
-            },
-            {
-                "raw": "Remote in Poland",
-                "normalized": {
-                    "city": "Remote In Poland",
-                    "region": null,
-                    "region_code": null,
-                    "country": null,
-                    "country_code": null
-                },
-                "type": "remote",
-                "unresolved": false,
-                "confidence": 0.7
-            },
-            {
-                "raw": "Remote in Portugal",
-                "normalized": {
-                    "city": "Remote In Portugal",
-                    "region": null,
-                    "region_code": null,
-                    "country": null,
-                    "country_code": null
-                },
-                "type": "remote",
-                "unresolved": false,
-                "confidence": 0.7
-            },
-            {
-                "raw": "Remote in Russia",
-                "normalized": {
-                    "city": "Remote In Russia",
-                    "region": null,
-                    "region_code": null,
-                    "country": null,
-                    "country_code": null
-                },
-                "type": "remote",
-                "unresolved": false,
-                "confidence": 0.7
-            },
-            {
-                "raw": "Remote in Czechia",
-                "normalized": {
-                    "city": "Remote In Czechia",
-                    "region": null,
-                    "region_code": null,
-                    "country": null,
-                    "country_code": null
-                },
-                "type": "remote",
-                "unresolved": false,
-                "confidence": 0.7
-            },
-            {
-                "raw": "Remote in Slovenia",
-                "normalized": {
-                    "city": "Remote In Slovenia",
-                    "region": null,
-                    "region_code": null,
-                    "country": null,
-                    "country_code": null
-                },
-                "type": "remote",
-                "unresolved": false,
-                "confidence": 0.7
-            },
-            {
-                "raw": "Remote in Germany",
-                "normalized": {
-                    "city": "Remote In Germany",
-                    "region": null,
-                    "region_code": null,
-                    "country": "Germany",
-                    "country_code": "DE"
-                },
-                "type": "remote",
-                "unresolved": false,
-                "confidence": 1.0
-            },
-            {
-                "raw": "Remote in Belgium",
-                "normalized": {
-                    "city": "Remote In Belgium",
-                    "region": null,
-                    "region_code": null,
-                    "country": "Belgium",
-                    "country_code": "BE"
-                },
-                "type": "remote",
-                "unresolved": false,
-                "confidence": 1.0
-            },
-            {
-                "raw": "Remote in North Macedonia",
-                "normalized": {
-                    "city": "Remote In North Macedonia",
-                    "region": null,
-                    "region_code": null,
-                    "country": null,
-                    "country_code": null
-                },
-                "type": "remote",
-                "unresolved": false,
-                "confidence": 0.7
-            },
-            {
-                "raw": "Remote in Norway",
-                "normalized": {
-                    "city": "Remote In Norway",
-                    "region": null,
-                    "region_code": null,
-                    "country": null,
-                    "country_code": null
-                },
-                "type": "remote",
-                "unresolved": false,
-                "confidence": 0.7
-            },
-            {
-                "raw": "Remote in Slovakia",
-                "normalized": {
-                    "city": "Remote In Slovakia",
-                    "region": null,
-                    "region_code": null,
-                    "country": null,
-                    "country_code": null
-                },
-                "type": "remote",
-                "unresolved": false,
-                "confidence": 0.7
-            },
-            {
-                "raw": "Remote in Belarus",
-                "normalized": {
-                    "city": "Remote In Belarus",
-                    "region": null,
-                    "region_code": null,
-                    "country": null,
-                    "country_code": null
-                },
-                "type": "remote",
-                "unresolved": false,
-                "confidence": 0.7
-            },
-            {
-                "raw": "Remote in Iceland",
-                "normalized": {
-                    "city": "Remote In Iceland",
-                    "region": null,
-                    "region_code": null,
-                    "country": null,
-                    "country_code": null
-                },
-                "type": "remote",
-                "unresolved": false,
-                "confidence": 0.7
-            },
-            {
-                "raw": "Remote in Monaco",
-                "normalized": {
-                    "city": "Remote In Monaco",
-                    "region": null,
-                    "region_code": null,
-                    "country": null,
-                    "country_code": null
-                },
-                "type": "remote",
-                "unresolved": false,
-                "confidence": 0.7
-            },
-            {
-                "raw": "Remote in Guernsey",
-                "normalized": {
-                    "city": "Remote In Guernsey",
-                    "region": null,
-                    "region_code": null,
-                    "country": null,
-                    "country_code": null
-                },
-                "type": "remote",
-                "unresolved": false,
-                "confidence": 0.7
-            },
-            {
-                "raw": "Remote in Jersey",
-                "normalized": {
-                    "city": "Remote In Jersey",
-                    "region": null,
-                    "region_code": null,
-                    "country": null,
-                    "country_code": null
-                },
-                "type": "remote",
-                "unresolved": false,
-                "confidence": 0.7
-            },
-            {
-                "raw": "Remote in UK",
-                "normalized": {
-                    "city": "Remote In Uk",
-                    "region": null,
-                    "region_code": null,
-                    "country": "United Kingdom",
-                    "country_code": "GB"
-                },
-                "type": "remote",
-                "unresolved": false,
-                "confidence": 1.0
-            },
-            {
-                "raw": "Remote in Ireland",
-                "normalized": {
-                    "city": "Remote In Ireland",
-                    "region": null,
-                    "region_code": null,
-                    "country": null,
-                    "country_code": null
-                },
-                "type": "remote",
-                "unresolved": false,
-                "confidence": 0.7
-            },
-            {
-                "raw": "Remote in Ukraine",
-                "normalized": {
-                    "city": "Remote In Ukraine",
-                    "region": null,
-                    "region_code": null,
-                    "country": null,
-                    "country_code": null
-                },
-                "type": "remote",
-                "unresolved": false,
-                "confidence": 0.7
-            },
-            {
-                "raw": "Remote in Greece",
-                "normalized": {
-                    "city": "Remote In Greece",
-                    "region": null,
-                    "region_code": null,
-                    "country": null,
-                    "country_code": null
-                },
-                "type": "remote",
-                "unresolved": false,
-                "confidence": 0.7
-            },
-            {
-                "raw": "Remote in Faroe Islands",
-                "normalized": {
-                    "city": "Remote In Faroe Islands",
-                    "region": null,
-                    "region_code": null,
-                    "country": null,
-                    "country_code": null
-                },
-                "type": "remote",
-                "unresolved": false,
-                "confidence": 0.7
-            },
-            {
-                "raw": "Remote in Andorra",
-                "normalized": {
-                    "city": "Remote In Andorra",
-                    "region": null,
-                    "region_code": null,
-                    "country": null,
-                    "country_code": null
-                },
-                "type": "remote",
-                "unresolved": false,
-                "confidence": 0.7
-            },
-            {
-                "raw": "Remote in Netherlands",
-                "normalized": {
-                    "city": "Remote In Netherlands",
-                    "region": null,
-                    "region_code": null,
-                    "country": "Netherlands",
-                    "country_code": "NL"
-                },
-                "type": "remote",
-                "unresolved": false,
-                "confidence": 1.0
-            },
-            {
-                "raw": "Remote in Svalbard and Jan Mayen",
-                "normalized": {
-                    "city": "Remote In Svalbard And Jan Mayen",
-                    "region": null,
-                    "region_code": null,
-                    "country": null,
-                    "country_code": null
-                },
-                "type": "remote",
-                "unresolved": false,
-                "confidence": 0.7
-            },
-            {
-                "raw": "Remote in Liechtenstein",
-                "normalized": {
-                    "city": "Remote In Liechtenstein",
-                    "region": null,
-                    "region_code": null,
-                    "country": null,
-                    "country_code": null
-                },
-                "type": "remote",
-                "unresolved": false,
-                "confidence": 0.7
-            },
-            {
-                "raw": "Remote in Hungary",
-                "normalized": {
-                    "city": "Remote In Hungary",
-                    "region": null,
-                    "region_code": null,
-                    "country": null,
-                    "country_code": null
-                },
-                "type": "remote",
-                "unresolved": false,
-                "confidence": 0.7
-            },
-            {
-                "raw": "Remote in San Marino",
-                "normalized": {
-                    "city": "Remote In San Marino",
-                    "region": null,
-                    "region_code": null,
-                    "country": null,
-                    "country_code": null
-                },
-                "type": "remote",
-                "unresolved": false,
-                "confidence": 0.7
-            },
-            {
-                "raw": "Remote in Holy See (Vatican City State)",
-                "normalized": {
-                    "city": "Remote In Holy See (vatican City State)",
-                    "region": null,
-                    "region_code": null,
-                    "country": null,
-                    "country_code": null
-                },
-                "type": "remote",
-                "unresolved": false,
-                "confidence": 0.7
-            },
-            {
-                "raw": "Remote in Bulgaria",
-                "normalized": {
-                    "city": "Remote In Bulgaria",
-                    "region": null,
-                    "region_code": null,
-                    "country": null,
-                    "country_code": null
-                },
-                "type": "remote",
-                "unresolved": false,
-                "confidence": 0.7
-            },
-            {
-                "raw": "Remote in Denmark",
-                "normalized": {
-                    "city": "Remote In Denmark",
-                    "region": null,
-                    "region_code": null,
-                    "country": null,
-                    "country_code": null
-                },
-                "type": "remote",
-                "unresolved": false,
-                "confidence": 0.7
-            },
-            {
-                "raw": "Remote in Malta",
-                "normalized": {
-                    "city": "Remote In Malta",
-                    "region": null,
-                    "region_code": null,
-                    "country": null,
-                    "country_code": null
-                },
-                "type": "remote",
-                "unresolved": false,
-                "confidence": 0.7
-            },
-            {
-                "raw": "Remote in Albania",
-                "normalized": {
-                    "city": "Remote In Albania",
-                    "region": null,
-                    "region_code": null,
-                    "country": null,
-                    "country_code": null
-                },
-                "type": "remote",
-                "unresolved": false,
-                "confidence": 0.7
-            },
-            {
-                "raw": "Remote in Serbia",
-                "normalized": {
-                    "city": "Remote In Serbia",
-                    "region": null,
-                    "region_code": null,
-                    "country": null,
-                    "country_code": null
-                },
-                "type": "remote",
-                "unresolved": false,
-                "confidence": 0.7
-            },
-            {
-                "raw": "Remote in Moldova",
-                "normalized": {
-                    "city": "Remote In Moldova",
-                    "region": null,
-                    "region_code": null,
-                    "country": null,
-                    "country_code": null
-                },
-                "type": "remote",
-                "unresolved": false,
-                "confidence": 0.7
-            },
-            {
-                "raw": "Remote in Isle of Man",
-                "normalized": {
-                    "city": "Remote In Isle Of Man",
-                    "region": null,
-                    "region_code": null,
-                    "country": null,
-                    "country_code": null
-                },
-                "type": "remote",
-                "unresolved": false,
-                "confidence": 0.7
-            },
-            {
-                "raw": "Remote in Spain",
-                "normalized": {
-                    "city": "Remote In Spain",
-                    "region": null,
-                    "region_code": null,
-                    "country": "Spain",
-                    "country_code": "ES"
-                },
-                "type": "remote",
-                "unresolved": false,
-                "confidence": 1.0
-            },
-            {
-                "raw": "Remote in Luxembourg",
-                "normalized": {
-                    "city": "Remote In Luxembourg",
-                    "region": null,
-                    "region_code": null,
-                    "country": null,
-                    "country_code": null
-                },
-                "type": "remote",
-                "unresolved": false,
-                "confidence": 0.7
-            },
-            {
-                "raw": "Remote in Sweden",
-                "normalized": {
-                    "city": "Remote In Sweden",
-                    "region": null,
-                    "region_code": null,
-                    "country": null,
-                    "country_code": null
-                },
-                "type": "remote",
-                "unresolved": false,
-                "confidence": 0.7
-            },
-            {
-                "raw": "Remote in Switzerland",
-                "normalized": {
-                    "city": "Remote In Switzerland",
-                    "region": null,
-                    "region_code": null,
-                    "country": null,
-                    "country_code": null
-                },
-                "type": "remote",
-                "unresolved": false,
-                "confidence": 0.7
-            },
-            {
-                "raw": "Remote in Åland Islands",
-                "normalized": {
-                    "city": "Remote In Åland Islands",
-                    "region": null,
-                    "region_code": null,
-                    "country": null,
-                    "country_code": null
-                },
-                "type": "remote",
-                "unresolved": false,
-                "confidence": 0.7
-            },
-            {
-                "raw": "Remote in Gibraltar",
-                "normalized": {
-                    "city": "Remote In Gibraltar",
-                    "region": null,
-                    "region_code": null,
-                    "country": null,
-                    "country_code": null
-                },
-                "type": "remote",
-                "unresolved": false,
-                "confidence": 0.7
-            },
-            {
-                "raw": "Remote in Croatia",
-                "normalized": {
-                    "city": "Remote In Croatia",
-                    "region": null,
-                    "region_code": null,
-                    "country": null,
-                    "country_code": null
-                },
-                "type": "remote",
-                "unresolved": false,
-                "confidence": 0.7
-            },
-            {
-                "raw": "Remote in Montenegro",
-                "normalized": {
-                    "city": "Remote In Montenegro",
-                    "region": null,
-                    "region_code": null,
-                    "country": null,
-                    "country_code": null
-                },
-                "type": "remote",
-                "unresolved": false,
-                "confidence": 0.7
-            },
-            {
-                "raw": "Remote in Romania",
-                "normalized": {
-                    "city": "Remote In Romania",
-                    "region": null,
-                    "region_code": null,
-                    "country": null,
-                    "country_code": null
-                },
-                "type": "remote",
-                "unresolved": false,
-                "confidence": 0.7
-            },
-            {
-                "raw": "Remote in Latvia",
-                "normalized": {
-                    "city": "Remote In Latvia",
-                    "region": null,
-                    "region_code": null,
-                    "country": null,
-                    "country_code": null
-                },
-                "type": "remote",
-                "unresolved": false,
-                "confidence": 0.7
-            },
-            {
-                "raw": "Remote in Bosnia and Herzegovina",
-                "normalized": {
-                    "city": "Remote In Bosnia And Herzegovina",
-                    "region": null,
-                    "region_code": null,
-                    "country": null,
-                    "country_code": null
-                },
-                "type": "remote",
-                "unresolved": false,
-                "confidence": 0.7
-            },
-            {
-                "raw": "Remote in Austria",
-                "normalized": {
-                    "city": "Remote In Austria",
-                    "region": null,
-                    "region_code": null,
-                    "country": null,
-                    "country_code": null
-                },
-                "type": "remote",
-                "unresolved": false,
-                "confidence": 0.7
-            },
-            {
-                "raw": "Remote in Italy",
-                "normalized": {
-                    "city": "Remote In Italy",
-                    "region": null,
-                    "region_code": null,
-                    "country": "Italy",
-                    "country_code": "IT"
-                },
-                "type": "remote",
-                "unresolved": false,
-                "confidence": 1.0
-            },
-            {
-                "raw": "Remote in Lithuania",
-                "normalized": {
-                    "city": "Remote In Lithuania",
-                    "region": null,
-                    "region_code": null,
-                    "country": null,
-                    "country_code": null
-                },
-                "type": "remote",
-                "unresolved": false,
-                "confidence": 0.7
-            },
-            {
-                "raw": "Remote in Estonia",
-                "normalized": {
-                    "city": "Remote In Estonia",
-                    "region": null,
-                    "region_code": null,
-                    "country": null,
-                    "country_code": null
-                },
-                "type": "remote",
-                "unresolved": false,
-                "confidence": 0.7
-            },
-            {
-                "raw": "Remote in France",
-                "normalized": {
-                    "city": "Remote In France",
-                    "region": null,
-                    "region_code": null,
-                    "country": "France",
-                    "country_code": "FR"
-                },
-                "type": "remote",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
         "category": "Quant",
         "company_name": "Bridgewater Associates",
         "id": "2c1a920f-ed76-4384-9a74-6cf0d01a9123",
@@ -73953,68 +73050,6 @@
             }
         ],
         "degrees": []
-    },
-    {
-        "category": "AI/ML/Data",
-        "company_name": "NewRocket",
-        "id": "7eb1feaf-2674-4186-8e2b-9988a4887949",
-        "title": "AI Engineer Graduate Level",
-        "active": true,
-        "date_updated": 1787757682,
-        "date_posted": 1787757655,
-        "url": "https://www.newrocket.com/careers/job?gh_jid=6163544004&gh_jid=6163544004",
-        "locations": [
-            "Remote in USA"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Remote in USA",
-                "normalized": {
-                    "city": "Remote In Usa",
-                    "region": null,
-                    "region_code": null,
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "remote",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "category": "AI/ML/Data",
-        "company_name": "NewRocket",
-        "id": "6a8aa902-c0c5-40aa-9ce5-de89012320d0",
-        "title": "AI Engineer - Anthropic",
-        "active": true,
-        "date_updated": 1787757689,
-        "date_posted": 1787757655,
-        "url": "https://www.newrocket.com/careers/job?gh_jid=6163518004&gh_jid=6163518004",
-        "locations": [
-            "Remote in USA"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Remote in USA",
-                "normalized": {
-                    "city": "Remote In Usa",
-                    "region": null,
-                    "region_code": null,
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "remote",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "Bachelor's"
-        ]
     },
     {
         "category": "Software",
@@ -83833,6 +82868,35 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "category": "Software",
+        "company_name": "zaimler",
+        "id": "8318eb90-b6e0-4e78-8461-996c51a336ea",
+        "title": "Software Engineer - Query Engine",
+        "active": true,
+        "date_updated": 1797242627,
+        "date_posted": 1786679065,
+        "url": "https://jobs.lever.co/zaimler/28868c70-2d24-4446-9d9f-fa89f0649b02/apply",
+        "locations": [
+            "San Mateo, CA"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "San Mateo, CA",
+                "normalized": {
+                    "city": "San Mateo",
+                    "region": "California",
+                    "region_code": "CA",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": []
     },
     {
         "category": "AI/ML/Data",
@@ -102530,6 +101594,37 @@
         ]
     },
     {
+        "category": "Software",
+        "company_name": "Lance",
+        "id": "3006c01e-96d7-4dd6-92e3-db3d1467b46d",
+        "title": "Product Engineer",
+        "active": true,
+        "date_updated": 1791798663,
+        "date_posted": 1782482879,
+        "url": "https://jobs.ashbyhq.com/Lance/294e2602-725c-4d84-a7a0-a1fc602acec8/application?embed=true",
+        "locations": [
+            "SF"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "SF",
+                "normalized": {
+                    "city": "San Francisco",
+                    "region": null,
+                    "region_code": null,
+                    "country": null,
+                    "country_code": null
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 0.7
+            }
+        ],
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
         "category": "AI/ML/Data",
         "company_name": "Field AI",
         "id": "c159dda5-5e68-4228-a078-1ed5fbc07f3e",
@@ -106660,6 +105755,37 @@
     {
         "category": "AI/ML/Data",
         "company_name": "ByteDance",
+        "id": "bab07581-3070-4b7a-bde7-cd6488937b23",
+        "title": "Research Scientist Generative AI Graduate - Intelligent Creation - Global Frontier Tech Recruitment Program",
+        "active": true,
+        "date_updated": 1788459682,
+        "date_posted": 1780438062,
+        "url": "https://jobs.bytedance.com/en/position/7629855646167091509/detail",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "San Jose, CA",
+                "normalized": {
+                    "city": "San Jose",
+                    "region": "California",
+                    "region_code": "CA",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "category": "AI/ML/Data",
+        "company_name": "ByteDance",
         "id": "4407e7f9-84bc-46f9-8221-059b51e587e0",
         "title": "Research Scientist - Model Capability Boundary Exploration and AI Data Flywheel System Development - Global Frontier Tech Recruitment Program - 2027 Start - PhD",
         "active": true,
@@ -106676,6 +105802,37 @@
                     "city": "Seattle",
                     "region": "Washington",
                     "region_code": "WA",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "category": "Software",
+        "company_name": "ByteDance",
+        "id": "98ce5fc8-fad6-4ac4-84a5-d3d8f7abf1f6",
+        "title": "Software Development Engineer - AI/LLM Network - Global Frontier Tech Research Program",
+        "active": true,
+        "date_updated": 1788496921,
+        "date_posted": 1780438061,
+        "url": "https://jobs.bytedance.com/en/position/7629215845797218613/detail",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "San Jose, CA",
+                "normalized": {
+                    "city": "San Jose",
+                    "region": "California",
+                    "region_code": "CA",
                     "country": "United States",
                     "country_code": "US"
                 },
@@ -110284,128 +109441,6 @@
         ],
         "degrees": [
             "PhD"
-        ]
-    },
-    {
-        "category": "AI/ML/Data",
-        "company_name": "ByteDance",
-        "id": "bab07581-3070-4b7a-bde7-cd6488937b23",
-        "title": "Research Scientist – Generative AI Graduate - Intelligent Creation",
-        "active": true,
-        "date_updated": 1776492721,
-        "date_posted": 1776492549,
-        "url": "https://jobs.bytedance.com/en/position/7629855646167091509/detail",
-        "locations": [
-            "San Jose, CA"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "San Jose, CA",
-                "normalized": {
-                    "city": "San Jose",
-                    "region": "California",
-                    "region_code": "CA",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "PhD"
-        ]
-    },
-    {
-        "category": "AI/ML/Data",
-        "company_name": "ByteDance",
-        "id": "98ce5fc8-fad6-4ac4-84a5-d3d8f7abf1f6",
-        "title": "Software Development Engineer-AI/LLM Network-Global Frontier Tech Recruitment Program",
-        "active": true,
-        "date_updated": 1776492780,
-        "date_posted": 1776492548,
-        "url": "https://jobs.bytedance.com/en/position/7629215845797218613/detail",
-        "locations": [
-            "San Jose, CA"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "San Jose, CA",
-                "normalized": {
-                    "city": "San Jose",
-                    "region": "California",
-                    "region_code": "CA",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "PhD"
-        ]
-    },
-    {
-        "category": "AI/ML/Data",
-        "company_name": "Invisible Technologies AI",
-        "id": "1ee8adea-d706-4a0b-b8e9-394f69c6d469",
-        "title": "French Language Specialist - Language Specialist - Freelance AI Trainer Project",
-        "active": true,
-        "date_updated": 1776436025,
-        "date_posted": 1776435097,
-        "url": "https://job-boards.eu.greenhouse.io/agency/jobs/4844644101",
-        "locations": [
-            "Remote in Canada"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Remote in Canada",
-                "normalized": {
-                    "city": "Remote In Canada",
-                    "region": null,
-                    "region_code": null,
-                    "country": "Canada",
-                    "country_code": "CA"
-                },
-                "type": "remote",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": []
-    },
-    {
-        "category": "AI/ML/Data",
-        "company_name": "Invisible Technologies AI",
-        "id": "f41313d7-16e4-41e5-8b36-b0df0ef188c9",
-        "title": "English - Language Specialist - Freelance AI Trainer Project",
-        "active": true,
-        "date_updated": 1776435973,
-        "date_posted": 1776435097,
-        "url": "https://job-boards.eu.greenhouse.io/agency/jobs/4844613101",
-        "locations": [
-            "Remote in Canada"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Remote in Canada",
-                "normalized": {
-                    "city": "Remote In Canada",
-                    "region": null,
-                    "region_code": null,
-                    "country": "Canada",
-                    "country_code": "CA"
-                },
-                "type": "remote",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "Bachelor's"
         ]
     }
 ]
