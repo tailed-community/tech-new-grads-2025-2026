@@ -798989,7 +798989,7 @@
         "company_name": "Microsoft",
         "id": "3aa50c82-9381-4d06-bbd0-5f063ed38312",
         "title": "Software Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1784190873,
         "date_posted": 1784106196,
         "url": "https://apply.careers.microsoft.com/careers/job/1970393556932425",
@@ -806123,7 +806123,7 @@
         "company_name": "The Boeing Company",
         "id": "a6aaef17-692b-47d3-b343-0592b9b8d586",
         "title": "Associate Software Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1784423881,
         "date_posted": 1784332800,
         "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Omaha-NE/Software-Engineer_JR2026517990-1",
@@ -806154,7 +806154,7 @@
         "company_name": "The Boeing Company",
         "id": "2254ac53-779c-4e35-af27-c955600704ba",
         "title": "Associate Software Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1784423881,
         "date_posted": 1784332800,
         "url": "https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Omaha-NE/Software-Engineer_JR2026517990",
@@ -833320,7 +833320,7 @@
         "company_name": "Bridger",
         "id": "e2dbbfb0-5164-4098-99ba-6fc554978c24",
         "title": "Early Career Product Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1784846702,
         "date_posted": 1784845363,
         "url": "https://jobs.ashbyhq.com/bridger/5a4a77e4-31a0-40c6-8e3d-9b5c6205943f/application?embed=true",
@@ -1010356,7 +1010356,7 @@
         "company_name": "Texas Instruments",
         "id": "a68ff695-cd47-4330-87a1-474428a02b95",
         "title": "Product Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1788884370,
         "date_posted": 1788884185,
         "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25017581",
@@ -1129971,7 +1129971,7 @@
         "company_name": "Sampura Research",
         "id": "9fe507c0-fe3a-44e4-8e7d-238340757cae",
         "title": "Founding Member of Technical Staff",
-        "active": true,
+        "active": false,
         "date_updated": 1793063882,
         "date_posted": 1790777935,
         "url": "https://jobs.ashbyhq.com/sampura/a83213a5-6d70-4ed1-8f79-542a34051637/application?embed=true",
@@ -1137382,7 +1137382,7 @@
         "company_name": "CharterUP",
         "id": "87799173-7076-48ee-9f17-760013907e8f",
         "title": "Data Analyst",
-        "active": false,
+        "active": true,
         "date_updated": 1793226061,
         "date_posted": 1793218711,
         "url": "https://job-boards.greenhouse.io/charterup/jobs/5466377008",
@@ -1174586,7 +1174586,7 @@
         "company_name": "Illinois Tool Works",
         "id": "b1dc75e3-747d-4325-bb1f-00d469656f54",
         "title": "Electrical & Test Technician",
-        "active": true,
+        "active": false,
         "date_updated": 1794498302,
         "date_posted": 1789516800,
         "url": "https://itw.wd5.myworkdayjobs.com/external/job/Lake-Bluff---60044/Electrical---Test-Technician_JR10160",
@@ -1183690,7 +1183690,7 @@
         "company_name": "L3Harris Technologies",
         "id": "220d3750-60bb-4dfd-81bf-654d4be5bac7",
         "title": "Senior Associate, Systems Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1794969761,
         "date_posted": 1794969593,
         "url": "https://jobs.l3harris.com/job/Cincinnati-Senior-Associate,-Systems-Engineering-OH-45245/1451655900/?ats=successfactors",
@@ -1188611,7 +1188611,7 @@
         "company_name": "STR",
         "id": "c339b2ee-361c-42dc-9a66-57e89474841d",
         "title": "Software Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1795216045,
         "date_posted": 1795197345,
         "url": "https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4727237006",
@@ -1204984,7 +1204984,7 @@
         "company_name": "The University of Edinburgh",
         "id": "6b0049f5-c750-436c-953f-92ac1769e52b",
         "title": "Junior Web Developer",
-        "active": true,
+        "active": false,
         "date_updated": 1796138828,
         "date_posted": 1796138826,
         "url": "https://elxw.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/15173",
@@ -1208992,7 +1208992,7 @@
         "company_name": "Fin",
         "id": "573a6840-b3dd-4c99-a26f-f4138fb3b67d",
         "title": "Senior Forward Deployed Product Manager",
-        "active": false,
+        "active": true,
         "date_updated": 1796252949,
         "date_posted": 1796226847,
         "url": "https://job-boards.greenhouse.io/intercom/jobs/8437896",
@@ -1220382,7 +1220382,7 @@
         "company_name": "NewsBreak",
         "id": "6099ee69-a694-434b-a04f-3f75e2330bf6",
         "title": "Data Infra Engineer New Grad",
-        "active": true,
+        "active": false,
         "date_updated": 1796783953,
         "date_posted": 1796780611,
         "url": "https://job-boards.greenhouse.io/newsbreak/jobs/4735080006",
@@ -1227813,7 +1227813,7 @@
         "company_name": "EUROPEAN DYNAMICS",
         "id": "d22dbb51-a4fc-4ec2-95bc-c4b4194cda64",
         "title": "Junior Java Web Developer with German",
-        "active": true,
+        "active": false,
         "date_updated": 1797262382,
         "date_posted": 1797262291,
         "url": "https://apply.workable.com/european-dynamics/j/FB5FEAB4D8/apply",
@@ -1229106,7 +1229106,7 @@
         "company_name": "SciTec",
         "id": "aa2d877e-9b93-4968-81e1-372227ca7c55",
         "title": "Associate / Staff Systems Analyst",
-        "active": true,
+        "active": false,
         "date_updated": 1797287582,
         "date_posted": 1797287554,
         "url": "https://apply.workable.com/scitec/j/5BD21FA431/apply",
@@ -1229762,7 +1229762,7 @@
         "company_name": "Northrop Grumman",
         "id": "ca5baefd-cc9b-4f56-b954-3f1f9b43338e",
         "title": "Associate Software Systems Engineer - Engineering Knowledge Systems",
-        "active": true,
+        "active": false,
         "date_updated": 1797292298,
         "date_posted": 1797206400,
         "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Maryland-Linthicum/XMLNAME-2027-Associate-Software-Systems-Engineer---Engineering-Knowledge-Systems---Linthicum-MD_R10264117",
@@ -1230511,7 +1230511,7 @@
         "company_name": "Jerry",
         "id": "993b11bf-66e6-4fcb-a573-c7eb04553a04",
         "title": "Product Manager-in-Training",
-        "active": true,
+        "active": false,
         "date_updated": 1797292802,
         "date_posted": 1797206400,
         "url": "https://jobs.ashbyhq.com/jerry.ai/13fc1324-2a61-4f8b-9a23-a5a766075618/application?embed=true",
@@ -1233289,7 +1233289,7 @@
         "company_name": "Booz Allen",
         "id": "ae9785d4-adda-4d71-9733-67c582d395b6",
         "title": "Engineering Technician",
-        "active": true,
+        "active": false,
         "date_updated": 1797365349,
         "date_posted": 1797292800,
         "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/California-MD/Engineering-Technician_R0255358",
@@ -1233349,7 +1233349,7 @@
         "company_name": "Booz Allen",
         "id": "7c97e0bb-60c2-41da-bc4f-4022616f7944",
         "title": "Engineering Technician",
-        "active": true,
+        "active": false,
         "date_updated": 1797365349,
         "date_posted": 1797292800,
         "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/California-MD/Engineering-Technician_R0255357-1",
@@ -1235519,7 +1235519,7 @@
         "company_name": "Clemson University",
         "id": "04301994-d01b-4948-ba20-8c6c16eff473",
         "title": "Business Intelligence Analyst",
-        "active": true,
+        "active": false,
         "date_updated": 1797451381,
         "date_posted": 1797379200,
         "url": "https://clemson.wd12.myworkdayjobs.com/Clemson_Careers/job/CLEMSON-SC/Business-Intelligence-Analyst_JR-11208",
@@ -1237906,7 +1237906,7 @@
         "company_name": "Renesas Electronics",
         "id": "da08effa-ea64-4554-ab15-72243afe5d05",
         "title": "Associate Validation Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1797527200,
         "date_posted": 1797515926,
         "url": "https://jobs.smartrecruiters.com/RenesasElectronics/744000167681699",
@@ -1238523,7 +1238523,7 @@
         "company_name": "Tyson Foods",
         "id": "980ed502-f363-42b2-8a4e-e89f41783125",
         "title": "Data Engineer 1",
-        "active": true,
+        "active": false,
         "date_updated": 1797549877,
         "date_posted": 1797465600,
         "url": "https://tysonfoods.wd5.myworkdayjobs.com/TSN/job/Tyson-on-Thompson---Springdale-Arkansas/Data-Engineer-I_R0501358",
@@ -1238616,7 +1238616,7 @@
         "company_name": "CAE",
         "id": "51509937-d62a-4366-a813-f0ee2847353a",
         "title": "Integrated Logistics Support Analyst - Data Management Profile",
-        "active": true,
+        "active": false,
         "date_updated": 1797548761,
         "date_posted": 1797465600,
         "url": "https://cae.wd3.myworkdayjobs.com/career/job/Mirabel/Integrated-Logistics-Support-Analyst--Data-Management-Profile-_124638",
@@ -1241581,6 +1241581,519 @@
                     "city": "Palo Alto",
                     "region": "California",
                     "region_code": "CA",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "category": "Software",
+        "company_name": "Freetrade",
+        "id": "0f206c87-5327-4d11-90a0-52913f549a3f",
+        "title": "Junior iOS Engineer",
+        "active": true,
+        "date_updated": 1797671703,
+        "date_posted": 1795564800,
+        "url": "https://jobs.ashbyhq.com/freetrade/a9d99b17-bd4f-4151-bd36-b269e718bbc8/application?embed=true",
+        "locations": [
+            "London, UK"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "London, UK",
+                "normalized": {
+                    "city": "London",
+                    "region": null,
+                    "region_code": null,
+                    "country": "United Kingdom",
+                    "country_code": "GB"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": []
+    },
+    {
+        "category": "AI/ML/Data",
+        "company_name": "Maxinsights",
+        "id": "23f85879-e285-4e75-bd3a-3c82bd6304e5",
+        "title": "Data Collection Operator",
+        "active": true,
+        "date_updated": 1797672254,
+        "date_posted": 1793836800,
+        "url": "https://jobs.ashbyhq.com/maxinsights/ad3525be-df56-444f-9485-a20b25f392bc/application?embed=true",
+        "locations": [
+            "Santa Clara, CA"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Santa Clara, CA",
+                "normalized": {
+                    "city": "Santa Clara",
+                    "region": "California",
+                    "region_code": "CA",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": []
+    },
+    {
+        "category": "AI/ML/Data",
+        "company_name": "RWS",
+        "id": "a39718c1-dcfe-49f0-99a7-54e88caeeffb",
+        "title": "AI Language Evaluators - French",
+        "active": true,
+        "date_updated": 1797675133,
+        "date_posted": 1797549783,
+        "url": "https://jobs.lever.co/rws/a204dc3e-b7e6-4c44-958e-a372a4f9d78e/apply",
+        "locations": [
+            "Saint-Jean-sur-Richelieu, QC, Canada",
+            "Drummondville, QC, Canada",
+            "Montreal, QC, Canada",
+            "Laval, QC, Canada",
+            "Moncton, NB, Canada",
+            "Sherbrooke, QC, Canada",
+            "Saguenay, QC, Canada",
+            "Gatineau, QC, Canada",
+            "Trois-Rivières, QC, Canada",
+            "Levis, QC, Canada",
+            "Ottawa, ON, Canada",
+            "Greater Sudbury, ON, Canada",
+            "Terrebonne, QC, Canada",
+            "Québec City, QC, Canada",
+            "Longueuil, QC, Canada"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Saint-Jean-sur-Richelieu, QC, Canada",
+                "normalized": {
+                    "city": "Saint-jean-sur-richelieu",
+                    "region": "Quebec",
+                    "region_code": "QC",
+                    "country": "Canada",
+                    "country_code": "CA"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            },
+            {
+                "raw": "Drummondville, QC, Canada",
+                "normalized": {
+                    "city": "Drummondville",
+                    "region": "Quebec",
+                    "region_code": "QC",
+                    "country": "Canada",
+                    "country_code": "CA"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            },
+            {
+                "raw": "Montreal, QC, Canada",
+                "normalized": {
+                    "city": "Montréal",
+                    "region": "Quebec",
+                    "region_code": "QC",
+                    "country": "Canada",
+                    "country_code": "CA"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            },
+            {
+                "raw": "Laval, QC, Canada",
+                "normalized": {
+                    "city": "Laval",
+                    "region": "Quebec",
+                    "region_code": "QC",
+                    "country": "Canada",
+                    "country_code": "CA"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            },
+            {
+                "raw": "Moncton, NB, Canada",
+                "normalized": {
+                    "city": "Moncton",
+                    "region": "New Brunswick",
+                    "region_code": "NB",
+                    "country": "Canada",
+                    "country_code": "CA"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            },
+            {
+                "raw": "Sherbrooke, QC, Canada",
+                "normalized": {
+                    "city": "Sherbrooke",
+                    "region": "Quebec",
+                    "region_code": "QC",
+                    "country": "Canada",
+                    "country_code": "CA"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            },
+            {
+                "raw": "Saguenay, QC, Canada",
+                "normalized": {
+                    "city": "Saguenay",
+                    "region": "Quebec",
+                    "region_code": "QC",
+                    "country": "Canada",
+                    "country_code": "CA"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            },
+            {
+                "raw": "Gatineau, QC, Canada",
+                "normalized": {
+                    "city": "Gatineau",
+                    "region": "Quebec",
+                    "region_code": "QC",
+                    "country": "Canada",
+                    "country_code": "CA"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            },
+            {
+                "raw": "Trois-Rivières, QC, Canada",
+                "normalized": {
+                    "city": "Trois-rivières",
+                    "region": "Quebec",
+                    "region_code": "QC",
+                    "country": "Canada",
+                    "country_code": "CA"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            },
+            {
+                "raw": "Levis, QC, Canada",
+                "normalized": {
+                    "city": "Levis",
+                    "region": "Quebec",
+                    "region_code": "QC",
+                    "country": "Canada",
+                    "country_code": "CA"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            },
+            {
+                "raw": "Ottawa, ON, Canada",
+                "normalized": {
+                    "city": "Ottawa",
+                    "region": "Ontario",
+                    "region_code": "ON",
+                    "country": "Canada",
+                    "country_code": "CA"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            },
+            {
+                "raw": "Greater Sudbury, ON, Canada",
+                "normalized": {
+                    "city": "Sudbury",
+                    "region": "Ontario",
+                    "region_code": "ON",
+                    "country": "Canada",
+                    "country_code": "CA"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            },
+            {
+                "raw": "Terrebonne, QC, Canada",
+                "normalized": {
+                    "city": "Terrebonne",
+                    "region": "Quebec",
+                    "region_code": "QC",
+                    "country": "Canada",
+                    "country_code": "CA"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            },
+            {
+                "raw": "Québec City, QC, Canada",
+                "normalized": {
+                    "city": "Québec City",
+                    "region": "Quebec",
+                    "region_code": "QC",
+                    "country": "Canada",
+                    "country_code": "CA"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            },
+            {
+                "raw": "Longueuil, QC, Canada",
+                "normalized": {
+                    "city": "Longueuil",
+                    "region": "Quebec",
+                    "region_code": "QC",
+                    "country": "Canada",
+                    "country_code": "CA"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": []
+    },
+    {
+        "category": "Hardware",
+        "company_name": "GE Aerospace",
+        "id": "7be5d7d5-cfb0-42b2-97b8-f8211646bc04",
+        "title": "Electrical Engineer",
+        "active": true,
+        "date_updated": 1797676068,
+        "date_posted": 1797379200,
+        "url": "https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/Vandalia/Advanced-Lead-Engineer---Electrical-Component_R5044799-1",
+        "locations": [
+            "Vandalia, OH"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Vandalia, OH",
+                "normalized": {
+                    "city": "Vandalia",
+                    "region": "Ohio",
+                    "region_code": "OH",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "category": "Quant",
+        "company_name": "JP Morgan Chase",
+        "id": "61c058ba-56fa-4874-b55f-8affca9eae0d",
+        "title": "Market Risk Time Series Analytics Analyst",
+        "active": true,
+        "date_updated": 1797676283,
+        "date_posted": 1797676047,
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817076",
+        "locations": [
+            "Jersey City, NJ"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Jersey City, NJ",
+                "normalized": {
+                    "city": "Jersey City",
+                    "region": "New Jersey",
+                    "region_code": "NJ",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "category": "Product",
+        "company_name": "JP Morgan Chase",
+        "id": "40567fbf-36f0-4cc9-95bc-0a0c5bd62b5b",
+        "title": "Public Finance Analyst - Digital Products",
+        "active": true,
+        "date_updated": 1797676283,
+        "date_posted": 1797676048,
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818458",
+        "locations": [
+            "SF"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "SF",
+                "normalized": {
+                    "city": "San Francisco",
+                    "region": null,
+                    "region_code": null,
+                    "country": null,
+                    "country_code": null
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 0.7
+            }
+        ],
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "category": "Software",
+        "company_name": "STR",
+        "id": "c9493f89-1c40-4684-9275-70da7b4765a6",
+        "title": "Software Engineer",
+        "active": true,
+        "date_updated": 1797676223,
+        "date_posted": 1795197343,
+        "url": "https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4727235006",
+        "locations": [
+            "Woburn, MA"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Woburn, MA",
+                "normalized": {
+                    "city": "Woburn",
+                    "region": "Massachusetts",
+                    "region_code": "MA",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "category": "AI/ML/Data",
+        "company_name": "General Dynamics Information Technology",
+        "id": "d47aed2b-a792-486b-be48-a1105a9843bd",
+        "title": "AI Engineer Associate",
+        "active": true,
+        "date_updated": 1797678368,
+        "date_posted": 1797638400,
+        "url": "https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/AI-Engineer-Associate_RQ232954-1",
+        "locations": [
+            "Falls Church, VA"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Falls Church, VA",
+                "normalized": {
+                    "city": "Falls Church",
+                    "region": "Virginia",
+                    "region_code": "VA",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "category": "Hardware",
+        "company_name": "Boeing",
+        "id": "0922cfdd-61cf-4efd-8879-1b440f6cf085",
+        "title": "Associate/Entry Level Design, Analysis and Test Engineer",
+        "active": true,
+        "date_updated": 1797695841,
+        "date_posted": 1797638400,
+        "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Berkeley-MO/Associate-Entry-Level-Design--Analysis-and-Test-Engineer---Sign-on-Bonus-Potential--_JR2026532330",
+        "locations": [
+            "St Charles, MO",
+            "Berkeley, MO",
+            "Mascoutah, IL",
+            "Hazelwood, MO"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "St Charles, MO",
+                "normalized": {
+                    "city": "St Charles",
+                    "region": "Missouri",
+                    "region_code": "MO",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            },
+            {
+                "raw": "Berkeley, MO",
+                "normalized": {
+                    "city": "Berkeley",
+                    "region": "Missouri",
+                    "region_code": "MO",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            },
+            {
+                "raw": "Mascoutah, IL",
+                "normalized": {
+                    "city": "Mascoutah",
+                    "region": "Illinois",
+                    "region_code": "IL",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            },
+            {
+                "raw": "Hazelwood, MO",
+                "normalized": {
+                    "city": "Hazelwood",
+                    "region": "Missouri",
+                    "region_code": "MO",
                     "country": "United States",
                     "country_code": "US"
                 },
