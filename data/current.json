@@ -1,5 +1,198 @@
 [
     {
+        "category": "AI/ML/Data",
+        "company_name": "Actively AI",
+        "id": "ca70b038-d0d2-4b96-9ca3-78792fd9a30d",
+        "title": "Applied Research Engineer New Grad",
+        "active": true,
+        "date_updated": 1797808877,
+        "date_posted": 1797797603,
+        "url": "http://www.actively.ai/careers?gh_jid=5516477008",
+        "locations": [
+            "NYC"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "NYC",
+                "normalized": {
+                    "city": "New York",
+                    "region": null,
+                    "region_code": null,
+                    "country": null,
+                    "country_code": null
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 0.7
+            }
+        ],
+        "degrees": []
+    },
+    {
+        "category": "AI/ML/Data",
+        "company_name": "FirstEnergy",
+        "id": "1e1d1064-53e9-4d87-b78b-dba7b4077408",
+        "title": "Data Analyst 1/2 - Supply Chain Analytics",
+        "active": true,
+        "date_updated": 1797796290,
+        "date_posted": 1797796234,
+        "url": "https://fa-etjd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/FirstEnergyCareers/job/106286",
+        "locations": [
+            "Akron, OH"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Akron, OH",
+                "normalized": {
+                    "city": "Akron",
+                    "region": "Ohio",
+                    "region_code": "OH",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's",
+            "Associate's"
+        ]
+    },
+    {
+        "category": "Software",
+        "company_name": "Oracle",
+        "id": "385fd0f8-e3ce-4283-a3d2-9aacbd7c6ef9",
+        "title": "Oracle NetSuite Cash & Treasury - Application Software Engineer 2",
+        "active": true,
+        "date_updated": 1797782234,
+        "date_posted": 1797782082,
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354594",
+        "locations": [
+            "Nashville, TN"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Nashville, TN",
+                "normalized": {
+                    "city": "Nashville",
+                    "region": "Tennessee",
+                    "region_code": "TN",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": []
+    },
+    {
+        "category": "Software",
+        "company_name": "Parambil",
+        "id": "5a3d0683-c5d9-4245-ae1c-b2dc51f6913b",
+        "title": "Forward Deployed Engineer",
+        "active": true,
+        "date_updated": 1797734701,
+        "date_posted": 1797724800,
+        "url": "https://jobs.ashbyhq.com/parambil/24abfa21-0acf-42c6-8e4d-644a70eba9cd/application?embed=true",
+        "locations": [
+            "NYC"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "NYC",
+                "normalized": {
+                    "city": "New York",
+                    "region": null,
+                    "region_code": null,
+                    "country": null,
+                    "country_code": null
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 0.7
+            }
+        ],
+        "degrees": []
+    },
+    {
+        "category": "Hardware",
+        "company_name": "Tutor Intelligence",
+        "id": "b5071006-c132-42a1-b260-1765efa13ecd",
+        "title": "Electrical Engineer – Early Career - Robotics",
+        "active": true,
+        "date_updated": 1797810301,
+        "date_posted": 1797724800,
+        "url": "https://jobs.ashbyhq.com/tutor-intelligence/ce897be6-e6e5-417f-990f-1021f2e534e1/application?embed=true",
+        "locations": [
+            "Watertown, MA"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Watertown, MA",
+                "normalized": {
+                    "city": "Watertown",
+                    "region": "Massachusetts",
+                    "region_code": "MA",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": []
+    },
+    {
+        "category": "AI/ML/Data",
+        "company_name": "Gartner",
+        "id": "78f3a2ae-f3f0-46b2-b702-483c27e0ef27",
+        "title": "Associate Data Analyst",
+        "active": true,
+        "date_updated": 1797777541,
+        "date_posted": 1797724800,
+        "url": "https://gartner.wd5.myworkdayjobs.com/EXT/job/Stamford-CT/Associate-Data-Analyst_116838",
+        "locations": [
+            "Stamford, CT",
+            "Irving, TX"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Stamford, CT",
+                "normalized": {
+                    "city": "Stamford",
+                    "region": "Connecticut",
+                    "region_code": "CT",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            },
+            {
+                "raw": "Irving, TX",
+                "normalized": {
+                    "city": "Irving",
+                    "region": "Texas",
+                    "region_code": "TX",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
         "category": "Product",
         "company_name": "JP Morgan Chase",
         "id": "40567fbf-36f0-4cc9-95bc-0a0c5bd62b5b",
@@ -13581,37 +13774,6 @@
         ]
     },
     {
-        "category": "Hardware",
-        "company_name": "CAE",
-        "id": "56f12fad-9c40-4eea-b840-facc0ff4d560",
-        "title": "Avionics Software Engineer",
-        "active": true,
-        "date_updated": 1796945771,
-        "date_posted": 1796860800,
-        "url": "https://cae.wd3.myworkdayjobs.com/career/job/Arlington-TX/Avionics-Software-Engineer_124857",
-        "locations": [
-            "Arlington, TX"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Arlington, TX",
-                "normalized": {
-                    "city": "Arlington",
-                    "region": "Texas",
-                    "region_code": "TX",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
         "category": "Software",
         "company_name": "Broadview Federal Credit Union",
         "id": "9d3c2566-95a1-44aa-9ae4-bd0463fec14d",
@@ -16267,65 +16429,6 @@
         "degrees": [
             "Bachelor's",
             "Master's"
-        ]
-    },
-    {
-        "category": "Quant",
-        "company_name": "PNC Financial Services",
-        "id": "2b485fda-24ff-4937-8490-b1731b830d27",
-        "title": "Data Modeling and Analytics Development Program Analyst/Associate",
-        "active": true,
-        "date_updated": 1796744906,
-        "date_posted": 1796688000,
-        "url": "https://pnc.wd5.myworkdayjobs.com/External/job/NJ---East-Brunswick/Data--Modeling--and-Analytics-Development-Program-Analyst-Associate_R243874",
-        "locations": [
-            "Tysons, VA",
-            "Pittsburgh, PA",
-            "East Brunswick, NJ"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Tysons, VA",
-                "normalized": {
-                    "city": "Tysons",
-                    "region": "Virginia",
-                    "region_code": "VA",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            },
-            {
-                "raw": "Pittsburgh, PA",
-                "normalized": {
-                    "city": "Pittsburgh",
-                    "region": "Pennsylvania",
-                    "region_code": "PA",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            },
-            {
-                "raw": "East Brunswick, NJ",
-                "normalized": {
-                    "city": "East Brunswick",
-                    "region": "New Jersey",
-                    "region_code": "NJ",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "Bachelor's"
         ]
     },
     {
@@ -20929,38 +21032,6 @@
             "Bachelor's",
             "Master's",
             "PhD"
-        ]
-    },
-    {
-        "category": "AI/ML/Data",
-        "company_name": "NewsBreak",
-        "id": "30d421c1-f252-4d69-9998-3be162101161",
-        "title": "Data Infrastructure Engineer New Grad",
-        "active": true,
-        "date_updated": 1796169688,
-        "date_posted": 1796169190,
-        "url": "https://job-boards.greenhouse.io/newsbreak/jobs/4728809006",
-        "locations": [
-            "Mountain View, CA"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Mountain View, CA",
-                "normalized": {
-                    "city": "Mountain View",
-                    "region": "California",
-                    "region_code": "CA",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "Bachelor's",
-            "Master's"
         ]
     },
     {
@@ -45857,37 +45928,6 @@
         ]
     },
     {
-        "category": "Product",
-        "company_name": "Bass Pro Shops",
-        "id": "c760016f-d540-4982-8d2f-26a62165a988",
-        "title": "Product Specialist Apparel",
-        "active": true,
-        "date_updated": 1793322579,
-        "date_posted": 1793232000,
-        "url": "https://basspro.wd1.myworkdayjobs.com/careers/job/Springfield-MO-Bass-Pro-Shops-Base-Camp/Product-Specialist-Apparel_R271531",
-        "locations": [
-            "Springfield, MO"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Springfield, MO",
-                "normalized": {
-                    "city": "Springfield",
-                    "region": "Missouri",
-                    "region_code": "MO",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
         "category": "Hardware",
         "company_name": "TSC",
         "id": "5c4d2a11-3b2b-42e0-9642-76a48bd79428",
@@ -66006,37 +66046,6 @@
         ]
     },
     {
-        "category": "Hardware",
-        "company_name": "Booz Allen",
-        "id": "7dff0b00-236d-4f26-8a29-058f5efe4fcb",
-        "title": "Hardware Test Engineer",
-        "active": true,
-        "date_updated": 1789769531,
-        "date_posted": 1789689600,
-        "url": "https://bah.wd1.myworkdayjobs.com/Confidential/job/Rome-NY/Hardware-Test-Engineer_R0249841",
-        "locations": [
-            "Rome, NY"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Rome, NY",
-                "normalized": {
-                    "city": "Rome",
-                    "region": "New York",
-                    "region_code": "NY",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
         "category": "AI/ML/Data",
         "company_name": "Detroit Tigers",
         "id": "69a1702c-2310-45b1-96f7-5349223cbd64",
@@ -70731,35 +70740,6 @@
             "Bachelor's",
             "Master's"
         ]
-    },
-    {
-        "category": "AI/ML/Data",
-        "company_name": "Domino's",
-        "id": "a9ebc0e6-faa2-45a6-9574-034918f9ee80",
-        "title": "Customer Service Representative",
-        "active": true,
-        "date_updated": 1788657669,
-        "date_posted": 1788657585,
-        "url": "https://jobs.smartrecruiters.com/Dominos/744000147654929",
-        "locations": [
-            "Central, SC"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Central, SC",
-                "normalized": {
-                    "city": "Central",
-                    "region": "South Carolina",
-                    "region_code": "SC",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": []
     },
     {
         "category": "Software",
@@ -95744,38 +95724,6 @@
     },
     {
         "category": "AI/ML/Data",
-        "company_name": "NewsBreak",
-        "id": "e3baf487-91f1-4382-825c-a0b8cbdd9ea8",
-        "title": "Applied AI Engineer New Grad - Advertising Agents",
-        "active": true,
-        "date_updated": 1785201994,
-        "date_posted": 1785201708,
-        "url": "https://job-boards.greenhouse.io/newsbreak/jobs/4700278006",
-        "locations": [
-            "Mountain View, CA"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Mountain View, CA",
-                "normalized": {
-                    "city": "Mountain View",
-                    "region": "California",
-                    "region_code": "CA",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "category": "AI/ML/Data",
         "company_name": "LexisNexis Risk Solutions",
         "id": "f592dfda-4f94-41d2-a58b-295fc4094f07",
         "title": "Data Scientist 1 - Dsap",
@@ -99477,51 +99425,6 @@
         "degrees": [
             "Bachelor's",
             "Master's"
-        ]
-    },
-    {
-        "category": "Software",
-        "company_name": "Amentum",
-        "id": "037965da-859d-4532-a3b3-45dc8fd6220f",
-        "title": "Entry Level Software Engineer",
-        "active": true,
-        "date_updated": 1783376641,
-        "date_posted": 1783376017,
-        "url": "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0148259",
-        "locations": [
-            "Fredericksburg, VA",
-            "Dahlgren, VA"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Fredericksburg, VA",
-                "normalized": {
-                    "city": "Fredericksburg",
-                    "region": "Virginia",
-                    "region_code": "VA",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            },
-            {
-                "raw": "Dahlgren, VA",
-                "normalized": {
-                    "city": "Dahlgren",
-                    "region": "Virginia",
-                    "region_code": "VA",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "Bachelor's"
         ]
     },
     {
@@ -103494,38 +103397,6 @@
         ],
         "degrees": [
             "Bachelor's"
-        ]
-    },
-    {
-        "category": "AI/ML/Data",
-        "company_name": "NewsBreak",
-        "id": "f185aabd-bbe9-4554-8a62-fe6dfe0deff2",
-        "title": "Applied AI Engineer - Advertising Agents",
-        "active": true,
-        "date_updated": 1787649329,
-        "date_posted": 1781734446,
-        "url": "https://job-boards.greenhouse.io/newsbreak/jobs/4690262006",
-        "locations": [
-            "Mountain View, CA"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Mountain View, CA",
-                "normalized": {
-                    "city": "Mountain View",
-                    "region": "California",
-                    "region_code": "CA",
-                    "country": "United States",
-                    "country_code": "US"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "Bachelor's",
-            "Master's"
         ]
     },
     {
@@ -110130,66 +110001,6 @@
         ],
         "degrees": [
             "PhD"
-        ]
-    },
-    {
-        "category": "AI/ML/Data",
-        "company_name": "FGE NexantECA",
-        "id": "7378a1c2-8793-422d-83bd-2c750a9c4f0f",
-        "title": "Gas & LNG Analyst",
-        "active": true,
-        "date_updated": 1792718283,
-        "date_posted": 1777045459,
-        "url": "https://fgenexanteca.careers.hibob.com/jobs/4c7d0547-b565-4fa6-b008-fbbabad11913",
-        "locations": [
-            "London, UK"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "London, UK",
-                "normalized": {
-                    "city": "London",
-                    "region": null,
-                    "region_code": null,
-                    "country": "United Kingdom",
-                    "country_code": "GB"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": []
-    },
-    {
-        "category": "Software",
-        "company_name": "Neptune North",
-        "id": "c5025403-6265-427a-a5b9-7633280c5bce",
-        "title": "Graduate Software Developer",
-        "active": true,
-        "date_updated": 1793429478,
-        "date_posted": 1777037659,
-        "url": "https://job-boards.eu.greenhouse.io/neptunenorth/jobs/4847890101",
-        "locations": [
-            "Newcastle upon Tyne, UK"
-        ],
-        "normalized_locations": [
-            {
-                "raw": "Newcastle upon Tyne, UK",
-                "normalized": {
-                    "city": "Newcastle Upon Tyne",
-                    "region": null,
-                    "region_code": null,
-                    "country": "United Kingdom",
-                    "country_code": "GB"
-                },
-                "type": "onsite",
-                "unresolved": false,
-                "confidence": 1.0
-            }
-        ],
-        "degrees": [
-            "Bachelor's"
         ]
     }
 ]
