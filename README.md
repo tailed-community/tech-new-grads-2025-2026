@@ -10,15 +10,52 @@ Anyone can contribute by submitting a pull request to add new new grad job oppor
 
 | Company | Role | Location | Date Posted | Link |
 | ------- | ---- | -------- | ----------- | ---- |
+| Zendrop | AI-First Fullstack Developer – Early Career | West Palm Beach, FL | 2026-12-22 | [Apply Here](https://zendrop.bamboohr.com/careers/53/) |
+| Tangram Flex | Software Engineer 1 | Dayton, OH | 2026-12-22 | [Apply Here](https://tangramflex.bamboohr.com/careers/157/) |
+| SciTec | Associate / Staff Analyst for Mission Data Processing | Boulder, CO | 2026-12-22 | [Apply Here](https://apply.workable.com/scitec/j/F84DC847F6/apply) |
+| Medicus Economics | Early-Career Health Data Analyst Using R | Boston, MA | 2026-12-22 | [Apply Here](https://medicuseconomics.bamboohr.com/careers/66/) |
+| Illinois Secretary of State | Information Systems Technician 1 | Springfield, IL | 2026-12-22 | [Apply Here](https://ilsos.applytojob.com/apply/HssYxrGboH/Information-Systems-Technician-I) |
+| Steigerwaldt Land Services | Forest Inventory Technician | Tomahawk, WI | 2026-12-22 | [Apply Here](https://steigerwaldt.bamboohr.com/careers/328/) |
+| Amazon | Electrical Engineer - Optical Inter-Satellite Link | Redmond, WA | 2026-12-22 | [Apply Here](https://amazon.jobs/en/jobs/10635439/electrical-engineer-amazon-leo-optical-inter-satellite-link) |
+| Amazon | Software Engineer Early Career - AWS Data Services | Boston, MA, Seattle, WA, Austin, TX, Arlington County, Arlington, VA, NYC | 2026-12-22 | [Apply Here](https://amazon.jobs/en/jobs/10636036/software-development-engineer-aws-data-services-early-career-2027-us) |
+| WPP Media | Analyst – Marketing Science & Analytics | NYC | 2026-12-22 | [Apply Here](https://job-boards.greenhouse.io/wppmedia/jobs/5171231008) |
+| L3Harris Technologies | Associate Integration and Test Engineer | Palm Bay, FL | 2026-12-22 | [Apply Here](https://jobs.l3harris.com/job/Palm-Bay-Associate,-Integration-&-Test-Engineer-FL-32905/1460770100/?ats=successfactors) |
+| Marvell | Accelerated Computing Solutions Analyst – Early Career | Santa Clara, CA | 2026-12-22 | [Apply Here](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Accelerated-Computing-Solutions-Analyst---Early-Career_2601165) |
+| Honeywell Aerospace | Software Engineer 1 | Clearwater, FL | 2026-12-22 | [Apply Here](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/131707) |
+| Lawrence Livermore National Laboratory (LLNL) | HPC Resource Scheduling Postdoctoral Researcher | Livermore, CA | 2026-12-22 | [Apply Here](https://jobs.smartrecruiters.com/LLNL/3743990017592661) |
+| Marvell | Accelerated Computing Solutions Analyst – Early Career | Santa Clara, CA | 2026-12-22 | [Apply Here](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Accelerated-Computing-Solutions-Analyst---Early-Career_2601165-1) |
+| SciTec | Associate / Staff Mission Data Analyst | Aurora, CO | 2026-12-22 | [Apply Here](https://apply.workable.com/scitec/j/2060C25E9A/apply) |
+| Mindy Support | Data Annotator / Reviewer - Aerial Drone Imagery | Remote in USA | 2026-12-22 | [Apply Here](https://jobs.lever.co/mindy/34875584-7581-4c2a-9232-899f798dd452/apply) |
+| Electronic Arts | Rendering VFX Software Engineer | Birmingham, UK | 2026-12-22 | [Apply Here](https://jobs.ea.com/en_US/careers/JobDetail/Rendering-VFX-Software-Engineer-EA-SPORTS-Formula-1/216762) |
+| SAIC | Engineering Technician | Middletown, RI | 2026-12-22 | [Apply Here](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620237) |
+| Connor, Clark & Lunn Financial Group | Data Engineer - Private Markets | Toronto, ON, Canada | 2026-12-22 | [Apply Here](https://cclfg.cclgroup.com/careers/opportunities/posting/?gh_jid=4562156009) |
+| UBS | GM Distribution - Quantitative Analyst/Engineer | London, UK | 2026-12-22 | [Apply Here](https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=352648) |
+| Affirm | Software Engineer 1 | Remote in Canada | 2026-12-22 | [Apply Here](https://job-boards.greenhouse.io/affirm/jobs/8234910003) |
+| Qualcomm | CPU Formal Verification Engineer - CPU Engineering | Cambridge, UK | 2026-12-22 | [Apply Here](https://qualcomm.eightfold.ai/careers/job/446722855354) |
+| ASRC Federal | Geospatial Technician 1 | Suitland-Silver Hill, MD | 2026-12-22 | [Apply Here](https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/33185) |
+| ASRC Federal | Geospatial Technician 1 | Suitland-Silver Hill, MD | 2026-12-22 | [Apply Here](https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/33181) |
 | Seagate Technology | Senior Engineer - Materials Science & Machine Learning | Fremont, CA | 2026-12-22 | [Apply Here](https://seagatecareers.com/job/Fremont-Senior-Engineer,-Materials-Science-&-Machine-Learning-(Early-Career)-CA-94536/1451764500/?ats=successfactors) |
 | Seagate Technology | Test Infrastructure Software Engineer | Shakopee, MN, Longmont, CO | 2026-12-22 | [Apply Here](https://seagatecareers.com/job/Longmont-Test-Infrastructure-Software-Engineer-(Early-Career)-CO-80501/1459917900/?ats=successfactors) |
 | Seagate Technology | Embedded Software Engineer – Early Career | Shakopee, MN, Longmont, CO | 2026-12-22 | [Apply Here](https://seagatecareers.com/job/Longmont-Embedded-Software-Engineer-(Master's-Level,-Early-Career)-CO-80501/1437729300/?ats=successfactors) |
 | Seagate Technology | Embedded Software Engineer – Early Career | Shakopee, MN, Longmont, CO | 2026-12-22 | [Apply Here](https://seagatecareers.com/job/Longmont-Embedded-Software-Engineer-(Bachelor's-Level,-Early-Career)-CO-80501/1437750000/?ats=successfactors) |
 | Verisk | Data Analyst - Commercial Property Insurance Programs | Jersey City, NJ | 2026-12-22 | [Apply Here](https://fa-ewmy-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5278) |
 | exacare ai | Data Product and Strategy Associate | Toronto, ON, Canada | 2026-12-22 | [Apply Here](https://ats.rippling.com/exacare-inc/jobs/4ab5ffd7-cf88-4cf9-8974-94b982ab5b77) |
+| NVIDIA | Software Engineer New Grad - Full Stack | United States | 2026-12-22 | [Apply Here](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineer--Full-Stack---New-College-Grad-2027_JR2031572) |
+| PNC Financial Services | Software Engineer Associate - Multiple Teams | Pittsburgh, PA | 2026-12-22 | [Apply Here](https://pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh-15222/Software-Engineer-Associate--Python--APIs--OCP-Kubernetes--Nvidia-GPUs-_R244868) |
+| CDPHP | Software Engineer | Rochester, NY, De Witt, NY, Utica, NY, Albany, NY, Binghamton, NY, Buffalo, NY | 2026-12-22 | [Apply Here](https://lthc.wd1.myworkdayjobs.com/CDPHPCareers/job/Dewitt/Software-Engineer_JR104456-2) |
+| Iowa State University | Software Developer 1 | Ames, IA | 2026-12-22 | [Apply Here](https://isu.wd1.myworkdayjobs.com/IowaStateJobs/job/Ames-IA/Software-Developer-I_R20451) |
+| Motorola Solutions | Product Owner | Texas, New Hampshire, Utah, Massachusetts, Illinois | 2026-12-22 | [Apply Here](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Illinois-US-Offsite/Product-Owner---Remote_R71731) |
+| Analog Devices | Product Applications | San Jose, CA, United States | 2026-12-22 | [Apply Here](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-CA-San-Jose-Rio-Robles/Product-Applications_R266643) |
+| Cast & Crew | Junior Software Engineer | California | 2026-12-22 | [Apply Here](https://castandcrew.wd503.myworkdayjobs.com/CastandCrew/job/California/Junior-Software-Engineer_JR100785-1) |
+| Motorola Solutions | Junior Product Owner - Command Center Voice Software | London, UK, Scotland, UK | 2026-12-22 | [Apply Here](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/UK-Scotland-OFFSITE/Junior-Product-Owner---Command-Center-Voice-Software_R69198) |
+| Amentum | Junior C or C++ Developer | Dahlgren, VA | 2026-12-22 | [Apply Here](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Junior-C-or-C---Developer_R0179112) |
+| TD Bank | Engineer 2 - Enterprise Metadata Platforms & Integration | Toronto, ON, Canada | 2026-12-22 | [Apply Here](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Engineer-II---Enterprise-Metadata-Platforms---Integration_R_1528668) |
+| Centene | Data Analyst 1 Healthcare Analytics | Florida, Remote in USA, North Carolina, Missouri | 2026-12-22 | [Apply Here](https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-FL/Data-Analyst-I-Healthcare-Analytics_1676622-1) |
+| Pennsylvania State University | Chemical Engineering Research Assistant | University Park, State College, PA | 2026-12-22 | [Apply Here](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Part-time-Chemical-Engineering-Research-Assistant_REQ_0000085248-1) |
+| Walmart | Analyst 1 - Business Analysis and Insights, Health and Wellness Non-Store Operations | Orlando, FL | 2026-12-22 | [Apply Here](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-FL-ORLANDO-05315-WM-ON-CAMPUSRX-FACILITIES/XMLNAME--USA--Analyst-I--Business-Analysis-and-Insights---Health-and-Wellness-Non-Store-Operations--On-site---Call-Center--_R-2745635) |
+| Centific | AI Research & Development Trainee | Redmond, WA | 2026-12-22 | [Apply Here](https://centific.wd1.myworkdayjobs.com/Centific_Global/job/Redmond-Washington/AI-Research---Development-Trainee_JR108741-1) |
 | Yunex Traffic | Graduate Production Data Engineer | Dorset, UK | 2026-12-21 | [Apply Here](https://jobs.yunextraffic.com/job/Dorset-Graduate-Production-Data-Engineer-BH23-6BU/1376906557/?ats=successfactors) |
 | Westinghouse Electric Company | Chemistry Technician - Nuclear | Wadsworth, TX | 2026-12-21 | [Apply Here](https://careers.westinghousenuclear.com/WECTEC_Staffing/job/Wadsworth-Chemistry-Technician-TX-77483/1460539100/?ats=successfactors) |
-| Churchill Downs | Junior Data Analyst | Louisville, KY | 2026-12-21 | [Apply Here](https://jobs.churchilldowns.com/job/Louisville-Junior-Data-Analyst-KY-40222/1455831600/?ats=successfactors) |
 | Alloy Partners | Software Engineer - Digital Health & AI | Atlanta, GA | 2026-12-21 | [Apply Here](https://apply.workable.com/alloy-partners/j/427D8B6A74/apply) |
 | Vicor | Associate Electrical Design Product Engineer | Andover, MA | 2026-12-21 | [Apply Here](https://careers.vicorpower.com/job/Andover-Associate-Electrical-Design-Product-Engineer-MA-01810/1457670700/?ats=successfactors) |
 | Fit Franchise Brands | AI & Systems Integration Coordinator | Manalapan Township, NJ | 2026-12-21 | [Apply Here](https://themaxchallenge.applytojob.com/apply/xtvdgEHFAG/AI-Systems-Integration-Coordinator) |
@@ -26,8 +63,7 @@ Anyone can contribute by submitting a pull request to add new new grad job oppor
 | EDC Engineering Design Consultants | Junior AI Developer | İstanbul, Türkiye, Ireland, United Kingdom | 2026-12-21 | [Apply Here](https://edcengineering.bamboohr.com/careers/147/) |
 | SAIC | Engineering Technician | Middletown, RI | 2026-12-21 | [Apply Here](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620202) |
 | CapTech Consulting | Data Engineering Associate Consultant | Philadelphia, PA, Richmond, VA, Charlotte, NC, Columbus, OH, Denver, CO, Atlanta, GA | 2026-12-21 | [Apply Here](https://jobs.smartrecruiters.com/CapTechConsulting/744000168303097) |
-| Tastylive | Junior Software Engineer | Chicago, IL | 2026-12-21 | [Apply Here](https://job-boards.greenhouse.io/tastylive/jobs/6303684004) |
-| tastytrade | Junior Software Engineer | Chicago, IL | 2026-12-21 | [Apply Here](https://job-boards.greenhouse.io/tastytrade/jobs/6303681004) |
+| Zurich Insurance | Associate Software Engineer | Bristol, UK | 2026-12-21 | [Apply Here](https://www.careers.zurich.com/job/Bristol-Associate-Software-Engineer-GB-B/1380755857/?ats=successfactors) |
 | CenturyLink | Software Engineer 2 - AI-Native Development & Rapid Prototyping | Remote in USA | 2026-12-21 | [Apply Here](https://internaljobs.centurylink.com/job/Remote-SOFTWARE-ENGINEER-II-AI-Native-Development-&-Rapid-Prototyping/1460335000/?ats=successfactors) |
 | CenturyLink | Software Engineer 2 | San Jose, CA | 2026-12-21 | [Apply Here](https://internaljobs.centurylink.com/job/WORKS-FROM-HOME-SOFTWARE-ENGINEER-II-San-Jose,-California-CA/1460335300/?ats=successfactors) |
 | PURIS | Business Intelligence Developer | Minneapolis, MN | 2026-12-21 | [Apply Here](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4747656) |
@@ -38,6 +74,7 @@ Anyone can contribute by submitting a pull request to add new new grad job oppor
 | ION Group | Product Management Analyst - Leadership Development Program | Uniondale, NY | 2026-12-21 | [Apply Here](https://jobs.lever.co/ion/47f3dd5c-a704-4682-a65e-db6454d02836/apply) |
 | Weekday AI | Associate Forward Deployed Engineer | Remote in USA | 2026-12-21 | [Apply Here](https://apply.workable.com/weekday-1/j/F7299B70B0/apply) |
 | Intel | TD Memory Quality and Reliability Engineer | Santa Clara, CA, Hillsboro, OR, Folsom, CA | 2026-12-21 | [Apply Here](https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-California-Folsom/TD-memory-Quality-and-Reliability-Engineer_JR0290032) |
+| NVIDIA | System Software Engineer New Grad | United States | 2026-12-21 | [Apply Here](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/System-Software-Engineer---New-College-Grad-2027_JR2031573) |
 | RTX | Software Engineer New Grad | Annapolis, MD | 2026-12-21 | [Apply Here](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MD-ANNAPOLIS-906--2551-Riva-Rd--BLDG-906/Software-Engineer-New-Grad--Onsite-_01894343) |
 | Meow | Software Engineer | NYC | 2026-12-21 | [Apply Here](https://jobs.ashbyhq.com/meow/9e4b85dc-904e-4051-a2e0-83c1ede1fd8f/application?embed=true) |
 | Trimble | Software Engineer | Westminster, CO | 2026-12-21 | [Apply Here](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Software-Engineer_R57531) |
@@ -48,12 +85,9 @@ Anyone can contribute by submitting a pull request to add new new grad job oppor
 | Broadcom | Physical Design Engineer - ASIC Products Division | San Jose, CA | 2026-12-21 | [Apply Here](https://broadcom.wd1.myworkdayjobs.com/external_career/job/USA-CA-San-Jose-Innovation-Drive/Physical-Design-Engineer_R028390) |
 | Broadcom | Physical Design Engineer | San Jose, CA | 2026-12-21 | [Apply Here](https://broadcom.wd1.myworkdayjobs.com/external_career/job/USA-CA-San-Jose-Innovation-Drive/Physical-Design-Engineer_R028388-1) |
 | GlobalFoundries | New Product Development Test Engineer New Grad | Richardson, TX | 2026-12-21 | [Apply Here](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Richardson/New-Product-Development-Test-Engineer--2027-New-College-Graduate-_JR-2604140) |
-| Royal Bank of Canada | Machine Learning Software Engineer New Grad | Montreal, QC, Canada | 2026-12-21 | [Apply Here](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/MONTRAL-Quebec-Canada/Machine-Learning-Software-Engineer---New-Grad_R-0000195033) |
 | Leidos | Junior Growth Production Engineer | Reston, VA | 2026-12-21 | [Apply Here](https://leidos.wd5.myworkdayjobs.com/External/job/Reston-VA/Junior-Growth-Production-Engineer_R-00199675) |
 | Microchip Technology | Graduate Embedded Software Engineer | Cambridge, UK | 2026-12-21 | [Apply Here](https://wd5.myworkdaysite.com/recruiting/microchiphr/External/job/United-Kingdom---Cambridge/Graduate-Embedded-Software-Engineer_R5210-26) |
 | Omnicom Group | Digital Analytics Associate | NYC | 2026-12-21 | [Apply Here](https://interpublic.wd5.myworkdayjobs.com/omc/job/New-York-New-York-United-States-of-America/Associate--Analytics_R20776) |
-| Royal Bank of Canada | Data Engineer New Grad | Toronto, ON, Canada | 2026-12-21 | [Apply Here](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Data-Engineer---New-Grad_R-0000195391) |
-| State of Georgia | Data Engineer 1 | Atlanta, GA | 2026-12-21 | [Apply Here](https://georgia.wd5.myworkdayjobs.com/TGC/job/Atlanta/Data-Engineer-I_JR0000009528) |
 | Lilly USA | Associate Director – Digital/Data Lead | Houston, TX | 2026-12-21 | [Apply Here](https://lilly.wd115.myworkdayjobs.com/LLY/job/US-Houston-TX/Associate-Director---Digital-Data-Lead_R-117051) |
 | Elliott Davis | Associate Data Engineer | Nashville, TN, Remote in USA, Raleigh, NC, Greenville, SC, Charlotte, NC, Charleston, SC, Chattanooga, TN, Columbia, SC | 2026-12-21 | [Apply Here](https://elliottdavis.wd5.myworkdayjobs.com/ED/job/Greenville-SC/Associate-Data-Engineer_R1237) |
 | Eversource Energy | Associate Analyst - Project Controls, Risk Management | Hooksett, NH | 2026-12-21 | [Apply Here](https://eversource.wd1.myworkdayjobs.com/ExternalSite/job/Hooksett-NH/Associate-Analyst--Project-Controls--Risk-Management--Hybrid-Schedule-_R-033010) |
@@ -69,6 +103,7 @@ Anyone can contribute by submitting a pull request to add new new grad job oppor
 | Apple | Systems Software Engineer | San Diego, CA | 2026-12-19 | [Apply Here](https://jobs.apple.com/en-us/details/200700499) |
 | Jerry | Product Manager-in-Training | Palo Alto, CA | 2026-12-19 | [Apply Here](https://jobs.ashbyhq.com/jerry.ai/eaab1f82-ac20-4178-9ff4-f69f0d65aadd/application?embed=true) |
 | Boeing | Associate/Entry Level Design, Analysis and Test Engineer | St Charles, MO, Berkeley, MO, Mascoutah, IL, Hazelwood, MO | 2026-12-19 | [Apply Here](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Berkeley-MO/Associate-Entry-Level-Design--Analysis-and-Test-Engineer---Sign-on-Bonus-Potential--_JR2026532330) |
+| General Dynamics Information Technology | AI Engineer Associate | Falls Church, VA | 2026-12-19 | [Apply Here](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/AI-Engineer-Associate_RQ232954-1) |
 | GM Financial | Software Development Engineer 1 - Multiple Teams | Irving, TX | 2026-12-18 | [Apply Here](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261498) |
 | TriNet | Associate Front-End Developer | Remote in USA, Atlanta, GA | 2026-12-18 | [Apply Here](https://fa-etgw-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3004547) |
 | SteerBridge | Junior Software Engineer | Vienna, VA | 2026-12-18 | [Apply Here](https://jobs.lever.co/steerbridge/1dc234b6-6fc2-4f2f-b713-23eef905d67a/apply) |
@@ -104,7 +139,7 @@ Anyone can contribute by submitting a pull request to add new new grad job oppor
 | Infleqtion | Quantum Software Engineer - Compiler & Control Systems | Chicago, IL | 2026-12-18 | [Apply Here](https://apply.workable.com/infleqtion/j/DA0D4B3975/apply) |
 | Optiver | Graduate ASIC Physical Design Engineer | London, UK, Amsterdam, Netherlands | 2026-12-18 | [Apply Here](https://www.optiver.com/join-us/jobs/8985364002/?gh_jid=8985364002) |
 | NVIDIA | Developer Technology Engineer New Grad - AI | Salt Lake City, UT, Austin, TX, Redmond, WA, Santa Clara, CA, Durham, NC, Boulder, CO | 2026-12-18 | [Apply Here](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--AI---New-College-Grad-2026_JR2014130-1) |
-| SpaceX | AI Tutor – Maltese | Remote in UK | 2026-12-18 | [Apply Here](https://job-boards.greenhouse.io/spacexglobal/jobs/8991346002) |
+| SpaceX | AI Tutor - Irish | Remote in UK | 2026-12-18 | [Apply Here](https://job-boards.greenhouse.io/spacexglobal/jobs/8991293002) |
 | Nutanix | Senior Member of Technical Staff | Vancouver, BC, Canada | 2026-12-18 | [Apply Here](https://jobs.jobvite.com/nutanix/job/odl5AfwX?nl=1&nl=1&fr=false) |
 | Good Apple | Data Analyst | NYC | 2026-12-18 | [Apply Here](https://goodapple.applytojob.com/apply/Z8TdorkT0r/Data-Analyst) |
 | Daimler Truck | Vehicle Control and Upfit Engineer | Portland, OR | 2026-12-18 | [Apply Here](https://dtna.wd5.myworkdayjobs.com/dtna_affiliate/job/Portland-OR-US/Vehicle-Control-and-Upfit-Engineer_DT-21066) |
@@ -146,6 +181,7 @@ Anyone can contribute by submitting a pull request to add new new grad job oppor
 | SoundOff Signal | Electrical Engineer 1 | Hudsonville, MI | 2026-12-17 | [Apply Here](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4740519) |
 | Smartodds | Junior / Mid-level Quant Developer - Quant Research & Execution | London, UK | 2026-12-17 | [Apply Here](https://smartodds.applytojob.com/apply/8PrM0z30YJ/Junior-Midlevel-Quant-Developer-Quant-Research-Execution) |
 | Textron | Electronics Technician - Instrumentation Lab | Fort Worth, TX | 2026-12-17 | [Apply Here](https://textron.taleo.net/careersection/textron/jobdetail.ftl?job=346904) |
+| Sherwin-Williams | Associate Full Stack Application Developer - Industrial Automation | Cleveland, OH | 2026-12-17 | [Apply Here](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2631559) |
 | Ford Motor Company | Electronics Hardware Engineer - Failure Analysis | Long Beach, CA | 2026-12-17 | [Apply Here](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75396) |
 | Micron Technology | AI Engineer New Grad | Boise, ID | 2026-12-17 | [Apply Here](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---ID1/AI-Engineer_JR108949) |
 | Ambiq | Digital Verification Engineer | Austin, TX | 2026-12-17 | [Apply Here](https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4449037009) |
@@ -170,10 +206,8 @@ Anyone can contribute by submitting a pull request to add new new grad job oppor
 | Ciena | Software Engineer New Grad | Edinburgh, UK | 2026-12-17 | [Apply Here](https://ciena.wd5.myworkdayjobs.com/Careers/job/UK--Edinburgh---19A-Canning-St/Software-Engineer---New-Grad--UK-_R032270) |
 | Nike | Software Engineer 1 | Beaverton, OR | 2026-12-17 | [Apply Here](https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Software-Engineer-I_R-99041) |
 | Amentum | Software Engineer 1 | Hanover, MD | 2026-12-17 | [Apply Here](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-MD-Hanover/Software-Engineer-1_R0178796-1) |
-| Mastercard | Product Development & Management Specialist - Payment Optimization | NYC | 2026-12-17 | [Apply Here](https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/New-York-City-New-York/Specialist--Product-Development---Management--Payment-Optimization_R-296692) |
 | Kraft Heinz | Plant Digital Technician | Jacksonville, FL | 2026-12-17 | [Apply Here](https://heinz.wd1.myworkdayjobs.com/KraftHeinz_Careers_BC/job/Jacksonville-FL/Plant-Digital-Technician_R-109546) |
 | Genentech | Machine Learning Scientist - Frontier Research, AI for Drug Discovery | NYC | 2026-12-17 | [Apply Here](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/Machine-Learning-Scientist--Frontier-Research--AI-for-Drug-Discovery_202612-132458) |
-| Avnet | Digital Associate | Tempe, AZ | 2026-12-17 | [Apply Here](https://avnet.wd1.myworkdayjobs.com/external/job/Tempe-Arizona-United-States-Of-America/Digital-Associate_JR-025392) |
 | Triumph Labs | Data Engineer | SF | 2026-12-17 | [Apply Here](https://jobs.ashbyhq.com/triumph-arcade/ab36ef22-3fbc-48bd-9cc5-bcd9a17a8a88/application?embed=true) |
 | ABC Fitness | Data Conversion Analyst | Remote in USA | 2026-12-17 | [Apply Here](https://abcfinancial.wd5.myworkdayjobs.com/abcfinancialservices/job/Remote-United-States/Data-Conversion-Analyst_REQ-1696) |
 | GE Aerospace | Data Analytics and Applied Statistics Lead Engineer | Cheltenham, UK | 2026-12-17 | [Apply Here](https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/Cheltenham/Data-Analytics-and-Applied-Statistics-Lead-Engineer_R5044800-1) |
@@ -204,15 +238,12 @@ Anyone can contribute by submitting a pull request to add new new grad job oppor
 | Amazon | Applied Scientist | Boston, MA, Seattle, WA, SF, East Palo Alto, CA, NYC, Portland, OR | 2026-12-16 | [Apply Here](https://amazon.jobs/en/jobs/10630464/applied-scientist-amazon-cryptographic-libraries-amazon-cryptographic-libraries) |
 | SAIC | Software Engineer | Chantilly, VA | 2026-12-16 | [Apply Here](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620073) |
 | Equiniti | Tracing Analyst | Worthing, UK | 2026-12-16 | [Apply Here](https://equiniti.wd3.myworkdayjobs.com/Opportunities/job/Worthing---Highdown-House/Tracing-Analyst_R18216-1) |
-| Leidos | Software Engineer | Bethesda, MD | 2026-12-16 | [Apply Here](https://leidos.wd5.myworkdayjobs.com/External/job/Bethesda-MD/Software-Engineer_R-00199385) |
 | Adobe | Research Scientist New Grad | San Jose, CA | 2026-12-16 | [Apply Here](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist_R173591) |
 | NVIDIA | Research Scientist - Robotics Research | Seattle, WA | 2026-12-16 | [Apply Here](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-WA-Seattle/Research-Scientist--Robotics-Research----PhD-New-College-Grad-2027_JR2031792) |
 | NVIDIA | Research Scientist - LLM and Foundation Model | Santa Clara, CA, Westford, MA, United States | 2026-12-16 | [Apply Here](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--LLM-and-Foundation-Model---PhD-New-College-Grad-2027_JR2031505) |
 | Applied Materials | Marketing Analyst - New College Grad-Master's | Santa Clara, CA | 2026-12-16 | [Apply Here](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Marketing-Analyst--New-College-Grad--Master-s--Santa-Clara--CA-_R2635818) |
-| Republic Services | Full Stack Engineer 1 | Remote in USA | 2026-12-16 | [Apply Here](https://republic.wd5.myworkdayjobs.com/Republic/job/Remote---USA/Full-Stack-Engineer-I_R-190283) |
 | Leidos | Entry-Level Computer Scientist | Huntsville, AL | 2026-12-16 | [Apply Here](https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/Entry-Level-Computer-Scientist_R-00198985) |
 | RTX | Embedded Software Engineer | Cedar Rapids, IA | 2026-12-16 | [Apply Here](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-137--855-35Th-St-NE--BLDG-137/Embedded-Software-Engineer--Onsite_01895095) |
-| Hewlett Packard Enterprise | Embedded Software Developer | Spring, TX, Chippewa Falls, WI, Fort Collins, CO | 2026-12-16 | [Apply Here](https://hpe.wd5.myworkdayjobs.com/WFMathpe/job/Spring-Texas-United-States-of-America/Embedded-Software-Developer---Entry_1218679-1) |
 | GE Aerospace | Electrical Engineer | Vandalia, OH | 2026-12-16 | [Apply Here](https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/Vandalia/Advanced-Lead-Engineer---Electrical-Component_R5044799-1) |
 | Element Materials Technology | EMC Test Technician - Commercial | Woolsbridge, Wimborne, UK | 2026-12-16 | [Apply Here](https://element-ext-row.icims.com/jobs/24684/job?mobile=true&needsRedirect=false) |
 | CoorsTek | Data Engineer 1 | Golden, CO | 2026-12-16 | [Apply Here](https://coorstek.wd1.myworkdayjobs.com/CoorsTekCareers/job/Golden-CO/Data-Engineer-I_R-114845) |
@@ -255,10 +286,9 @@ Anyone can contribute by submitting a pull request to add new new grad job oppor
 | RFA Engineering | Embedded Software Engineer | Dubuque, IA | 2026-12-15 | [Apply Here](https://recruiting2.ultipro.com/RFA1000RFAE/JobBoard/c6360fd1-bd6a-45b8-984f-6d7b65050c8b/OpportunityDetail?opportunityId=82cfbe4e-b3cf-46d9-bb79-a18a9d08c42b) |
 | Peraton | Physical Scientist/Software Developer | John C. Stennis Space Center, MS | 2026-12-15 | [Apply Here](https://peraton.jibeapply.com/jobs/184572?icims=1&lang=en-us) |
 | Cirrus Logic | Graduate Product Test Engineer | Edinburgh, UK | 2026-12-15 | [Apply Here](https://jobs.eu.lever.co/cirrus/bc7ca5bc-a26b-4a49-91e8-101a954f3467/apply) |
-| Akamai Technologies | Software Engineer | United States | 2026-12-15 | [Apply Here](https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3505) |
-| Accredited Insurance | Associate Data Engineer | London, UK | 2026-12-15 | [Apply Here](https://accredited.pinpointhq.com/en/postings/9ea49363-6e75-4929-80fa-ae4d42a4d857?ats=pinpointhq) |
 | Mirion Technologies | Hardware Staging Technician - Technician 3 | Carrollton, TX | 2026-12-15 | [Apply Here](https://jobs.dayforcehcm.com/en-US/mirion/CANDIDATEPORTAL/jobs/2492) |
 | AVUM | Java Developer – Intermediate & Senior - Junior | Remote in USA | 2026-12-15 | [Apply Here](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4562092) |
+| Celestica | Software Engineer Graduate Development Program - Software | Austin, TX | 2026-12-15 | [Apply Here](https://careers.celestica.com/job/Austin-Engineer,-Software-Graduate-Development-Program-TX-73301/1458031533/?ats=successfactors) |
 | Celestica | Engineer New Grad - Electrical Design | Maple Grove, MN | 2026-12-15 | [Apply Here](https://careers.celestica.com/job/Maple-Grove-Engineer,-Electrical-Design-Graduate-Development-Program-MN/1455332833/?ats=successfactors) |
 | Celestica | Engineer Graduate Development Program - Program/Project Mgmt | San Jose, CA | 2026-12-15 | [Apply Here](https://careers.celestica.com/job/San-Jose-Engineer,-ProgramProject-Mgmt-Graduate-Development-Program-CA-95101/1457353633/?ats=successfactors) |
 | Celestica | Engineer Graduate Development Program - Electrical Design | Richardson, TX | 2026-12-15 | [Apply Here](https://careers.celestica.com/job/Richardson-Engineer,-Electrical-Design-Graduate-Development-Program-TX-75080/1457029333/?ats=successfactors) |
@@ -311,6 +341,7 @@ Anyone can contribute by submitting a pull request to add new new grad job oppor
 | Savannah River National Laboratory | Postdoctoral Research Associate - Robotics | Aiken, SC | 2026-12-14 | [Apply Here](https://ewvl.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2265) |
 | Kashi Clinical Laboratories | LIMS Product Manager | Portland, OR | 2026-12-14 | [Apply Here](https://kashilab.bamboohr.com/careers/86/) |
 | Xtract One | Associate Product Manager | Fredericton, NB, Canada | 2026-12-14 | [Apply Here](https://xtractone.bamboohr.com/careers/232/) |
+| SciTec | Associate / Staff Systems Analyst | Aurora, CO | 2026-12-14 | [Apply Here](https://apply.workable.com/scitec/j/5BD21FA431/apply) |
 | iFIT | Electrical Engineer | Logan, UT | 2026-12-14 | [Apply Here](http://www.ifit.com/careers?gh_jid=4545442009) |
 | Wolverine Trading | Entry Level C++ Software Engineer | Chicago, IL | 2026-12-14 | [Apply Here](https://wolve.pinpointhq.com/en/postings/942c46cb-5ba6-4902-b2e2-b982335603f7?ats=pinpointhq) |
 | Scotiabank | Developer | Toronto, ON, Canada | 2026-12-14 | [Apply Here](https://jobs.scotiabank.com/job/Scarborough-Developer-ON-M1L4S2/606157917/?ats=successfactors) |
@@ -336,7 +367,6 @@ Anyone can contribute by submitting a pull request to add new new grad job oppor
 | RTX | Graduate Embedded Software Engineer | Harlow, UK | 2026-12-14 | [Apply Here](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/Harlow-Essex/Graduate-Embedded-Software-Engineer--GDP---September-2027-Start-_01891472) |
 | RTX | Graduate Electronics Engineer | Harlow, UK | 2026-12-14 | [Apply Here](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/Harlow-Essex/Graduate-Electronics-Engineer--GDP---September-2027-Start-_01891369-1) |
 | Booz Allen | Data Scientist | Annapolis Junction, MD, Fort Meade, MD | 2026-12-14 | [Apply Here](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Fort-Meade-MD/Data-Scientist_R0255287) |
-| Zuru | Business Analyst | Bentonville, AR, Rogers, AR | 2026-12-14 | [Apply Here](https://jobs.ashbyhq.com/zuru/53b5e6e3-ce4c-4ace-9d91-b85cda7e415d/application?embed=true) |
 | January | Applied Scientist - Machine Learning | NYC | 2026-12-14 | [Apply Here](https://jobs.ashbyhq.com/january/26901465-0cd7-4d2d-a201-318b46037c90/application?embed=true) |
 | Analog Devices | Analog Design Engineer | Colchester, VT | 2026-12-14 | [Apply Here](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-VT-Colchester/Analog-Design-Engineering_R266807) |
 | Hinge Health | Senior AI Scientist | Montreal, QC, Canada | 2026-12-13 | [Apply Here](https://jobs.ashbyhq.com/hinge-health/079f06a3-e524-4aad-8420-4f6cc84c176a/application?embed=true) |
@@ -399,7 +429,6 @@ Anyone can contribute by submitting a pull request to add new new grad job oppor
 | Northrop Grumman | Electronic Technician | Ogden, UT | 2026-12-11 | [Apply Here](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Utah-Ogden/Sentinel-Electronic-Technician-2-3---20650_R10263919) |
 | Amentum | Early Career Electrical Design Engineer - Analog/Digital | Huntsville, AL | 2026-12-11 | [Apply Here](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-AL-Huntsville/Early-Career-Electrical-Design-Engineer-Analog-Digital_R0177661-1) |
 | University of Wisconsin-Madison | Data Engineer | Madison, WI | 2026-12-11 | [Apply Here](https://wisconsin.wd1.myworkdayjobs.com/UW_Madison/job/Madison-WI/CCANDL-Data-Engineer_JR10017126) |
-| Intuit | Full-Stack Software Developer 1 | Toronto, ON, Canada | 2026-12-10 | [Apply Here](https://jobs.intuit.com/job/toronto/software-developer-1-turbotax-canada/27595/104435986688) |
 | Internet Brands | Associate AI Software Engineer | El Segundo, CA | 2026-12-10 | [Apply Here](https://jobs.jobvite.com/internetbrands/job/oLz8AfwM?nl=1&nl=1&fr=false) |
 | FanDuel | Commercial Analyst | NYC | 2026-12-10 | [Apply Here](https://boards.greenhouse.io/embed/job_app?token=8412171) |
 | Qualcomm | Next-Gen High-Speed HBM - LPDDR Memory Controller ASIC Digital Design Engineer - ASIC Engineering | San Diego, CA | 2026-12-10 | [Apply Here](https://qualcomm.eightfold.ai/careers/job/446722476244) |
@@ -447,11 +476,9 @@ Anyone can contribute by submitting a pull request to add new new grad job oppor
 | Apple | Early Career CAD Automation Engineer - Design Verification | London, UK, Cambridge, UK, St Albans, UK | 2026-12-09 | [Apply Here](https://jobs.apple.com/en-us/details/200698713) |
 | ByteDance | Software Engineer Graduate - GPU Resource Efficiency | San Jose, CA | 2026-12-09 | [Apply Here](https://jobs.bytedance.com/en/position/7717152533458979125/detail) |
 | GitLab | Associate Backend Engineer | Remote in UK | 2026-12-09 | [Apply Here](https://job-boards.greenhouse.io/gitlab/jobs/8955474002) |
-| Western Alliance | Software Engineer 1 | Columbus, OH | 2026-12-09 | [Apply Here](https://wd5.myworkdaysite.com/recruiting/westernalliancebank/WAB/job/Columbus-OH/Engineer-I_R14252) |
 | Element Materials Technology | Seasonal Specific Absorption Rate Technician | Guildford, UK | 2026-12-09 | [Apply Here](https://element-ext-row.icims.com/jobs/20377/job?mobile=true&needsRedirect=false) |
 | FS Studio | Robot Teleoperator | Redmond, WA | 2026-12-09 | [Apply Here](https://jobs.ashbyhq.com/fs-studio/1ab766bb-6454-411f-95fd-528d2850fcc9/application?embed=true) |
 | Urban Outfitters | Productivity Coordinator | Reno, NV | 2026-12-09 | [Apply Here](https://supplychain-na-urbn.icims.com/jobs/51565/job?mobile=true&needsRedirect=false) |
-| Caterpillar | Physical AI and Construction Autonomy: Robotics - Simulation and Software Engineering | Peoria, IL, Dallas, TX | 2026-12-09 | [Apply Here](https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Irving-Texas/Physical-AI-and-Construction-Autonomy--Robotics--Simulation-and-Software-Engineering_R0000409026) |
 | Microchip Technology | Junior Embedded Software Engineer | Whiteley, UK | 2026-12-09 | [Apply Here](https://wd5.myworkdaysite.com/recruiting/microchiphr/External/job/United-Kingdom---Whiteley/Junior-Embedded-Software-Engineer_R5160-26-1) |
 | Amentum | Geophysical Analyst - Junior | Dahlgren, VA | 2026-12-09 | [Apply Here](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Geophysical-Analyst--Jr_R0177546) |
 | Argonne National Laboratory | Experimental Electronics Engineer - Atlas | Lemont, IL | 2026-12-09 | [Apply Here](https://argonne.wd1.myworkdayjobs.com/Argonne_Careers/job/Lemont-IL-USA/Experimental-Electronics-Engineer---ATLAS_423779) |
@@ -509,7 +536,6 @@ Anyone can contribute by submitting a pull request to add new new grad job oppor
 | Silna Health | AI Deployment Analyst | NYC | 2026-12-08 | [Apply Here](https://jobs.ashbyhq.com/silnahealth.com/c851be4c-3216-4880-abe9-68da78bbed11/application?embed=true) |
 | Nokia | R&D Lab Technician | Canada | 2026-12-07 | [Apply Here](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42197) |
 | Electrosonic | AV Lab Technician | Seattle, WA | 2026-12-07 | [Apply Here](https://ats.rippling.com/electrosonic-careers/jobs/13c480e9-b9fb-4179-890c-748125e70601) |
-| Southern Company | Data Analyst - Transmission Data Analytics | Birmingham, AL | 2026-12-07 | [Apply Here](https://emje.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/23087) |
 | Armstrong World Industries | Junior Data Analyst | Lancaster, PA | 2026-12-07 | [Apply Here](https://jobs.armstrong.com/job/Lancaster-Junior-Data-Analyst-Job-PA-17603/1456600300/?ats=successfactors) |
 | Nebo | Entry-Level Full Stack Engineering | Atlanta, GA | 2026-12-07 | [Apply Here](https://neboagency.applytojob.com/apply/oQXkB2Hsrw/EntryLevel-Full-Stack-Engineering-or-Externship) |
 | Qualcomm | Engineering Technician | San Diego, CA | 2026-12-07 | [Apply Here](https://qualcomm.eightfold.ai/careers/job/446722544428) |
@@ -538,7 +564,6 @@ Anyone can contribute by submitting a pull request to add new new grad job oppor
 | Western Governors University | Associate Software Engineer | Salt Lake City, UT | 2026-12-07 | [Apply Here](https://wgu.wd5.myworkdayjobs.com/External/job/Salt-Lake-City-UT/Associate-Software-Engineer_JR-026835) |
 | McKesson | Associate ServiceNow AI Developer | Mississauga, ON, Canada | 2026-12-07 | [Apply Here](https://mckesson.wd3.myworkdayjobs.com/External_Careers/job/CAN-ON-Mississauga/Associate-ServiceNow-AI-Developer_JR0157779) |
 | McKesson | Associate ServiceNow AI Developer | Mississauga, ON, Canada | 2026-12-07 | [Apply Here](https://mckesson.wd3.myworkdayjobs.com/External_Careers/job/CAN-ON-Mississauga/Associate-ServiceNow-AI-Developer_JR0157778) |
-| Ordnance Survey | Associate Product Manager | Southampton, UK | 2026-12-07 | [Apply Here](https://ordnancesurvey.wd3.myworkdayjobs.com/OS_Careers/job/Southampton-United-Kingdom/Associate-Product-Manager_JR003120) |
 | Deluxe | Associate Data Engineer | Atlanta, GA | 2026-12-07 | [Apply Here](https://deluxe.wd5.myworkdayjobs.com/en-US/USA_CAN/job/Atlanta-GA-USA/Data-Engineer---Associate_261401WD) |
 | GlobalFoundries | Systems Engineer | Richardson, TX | 2026-12-06 | [Apply Here](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Richardson/Systems-Engineer--2027-New-College-Graduate-_JR-2604084) |
 | Advanced Energy | Test Engineer 1 | Milpitas, CA | 2026-12-05 | [Apply Here](https://jobs.advanced-energy.com/job/Milpitas-Test-Engineer-I-CA-95035-7439/1456184200/?ats=successfactors) |
@@ -575,15 +600,12 @@ Anyone can contribute by submitting a pull request to add new new grad job oppor
 | Abbott | Electrical Engineer 1 - Neuromodulation | Plano, TX | 2026-12-04 | [Apply Here](https://abbott.wd5.myworkdayjobs.com/abbottcareers2/job/United-States---Texas---Plano/Electrical-Engineer-I-Neuromodulation_31169127) |
 | Abbott | Electrical Engineer 1 - Neuromodulation | Plano, TX | 2026-12-04 | [Apply Here](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States---Texas---Plano/Electrical-Engineer-I-Neuromodulation_31169127-1) |
 | Invesco | Early Career Analyst - Real Estate - Data Science | Dallas, TX | 2026-12-04 | [Apply Here](https://invesco.wd1.myworkdayjobs.com/en-US/IVZ/job/Dallas-Texas/Early-Career-Analyst---Real-Estate--Data-Science-_R-15938-2) |
-| Invesco | Early Career Analyst - Real Estate - Data Science | Dallas, TX | 2026-12-04 | [Apply Here](https://invesco.wd1.myworkdayjobs.com/IVZearlycareers/job/Dallas-Texas/Early-Career-Analyst---Real-Estate--Data-Science-_R-15938-1) |
 | University of Chicago | Data Science Associate | Chicago, IL | 2026-12-04 | [Apply Here](https://uchicago.wd5.myworkdayjobs.com/External/job/Chicago-IL/Data-Science-Associate--Climate-Institute_JR35901) |
-| Axcelis Technologies | Business Analyst | Beverly, MA | 2026-12-04 | [Apply Here](https://axcelis.wd1.myworkdayjobs.com/axcelis/job/Beverly-MA/Business-Analyst_12204) |
 | Qualcomm | Engineer – Reliability - Reliability Development Engineering | San Diego, CA | 2026-12-03 | [Apply Here](https://qualcomm.eightfold.ai/careers/job/446722315862) |
 | Tesla | Equipment Technician - Assembly & Debug | St. Petersburg, FL | 2026-12-03 | [Apply Here](https://www.tesla.com/careers/search/job/289234) |
 | PayPal | Machine Learning Engineer - Machine Learning Engineering | San Jose, CA | 2026-12-03 | [Apply Here](https://paypal.eightfold.ai/careers/job/274923791064) |
 | Oracle | Software Engineer New Grad Intern - Undergrad - Full-Time | Nashville, TN | 2026-12-03 | [Apply Here](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352642) |
 | Quest Diagnostics | Cogito Epic Apprentice | Schaumburg, IL | 2026-12-03 | [Apply Here](https://hdox.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75644) |
-| S&P Global | OTC Derivatives Analyst | NYC | 2026-12-03 | [Apply Here](https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/New-York-NY/OTC-Derivatives-Analyst_331927-1) |
 | Relativity Space | Software Engineer 1 | Long Beach, CA | 2026-12-03 | [Apply Here](https://boards.greenhouse.io/relativity/jobs/8969954002) |
 | Keysight Technologies | R&D Software Engineer | Calabasas, CA | 2026-12-03 | [Apply Here](https://jobs.keysight.com/jobs/60963?icims=1&lang=en-us) |
 | Grasshopper Bank | Product Manager - Business Banking and Lending | Remote in USA, NYC | 2026-12-03 | [Apply Here](https://grasshopper.pinpointhq.com/en/postings/f54d39f7-12e5-4d92-9600-509e5adc8f5c?ats=pinpointhq) |
@@ -613,7 +635,6 @@ Anyone can contribute by submitting a pull request to add new new grad job oppor
 | Red Arch Solutions | Junior Software Engineer | Annapolis Junction, MD | 2026-12-02 | [Apply Here](https://redarchsolutions.applytojob.com/apply/KZg5LYn5Os/Jr-Software-Engineer) |
 | Marcus Thomas | Associate Data Engineer | Cleveland, OH | 2026-12-02 | [Apply Here](https://ats.rippling.com/marcus-thomas-careers/jobs/59d4c6f9-0547-4c73-9832-2e467f01ff92) |
 | iSoftStone | Data Analyst | Menlo Park, CA | 2026-12-02 | [Apply Here](https://jobs.jobvite.com/isoftstone/job/oUDaBfw2?nl=1&nl=1&fr=false) |
-| CTDI | System Test Engineer | Charlestown, IN | 2026-12-02 | [Apply Here](https://recruiting.ultipro.com/COM1019CTDI1/JobBoard/ab728dae-48cf-43af-8869-6b591e5d9495/OpportunityDetail?opportunityId=d7149134-67ae-4103-b807-07eb4bfc31df) |
 | Microsoft | Software Engineer | Redmond, WA | 2026-12-02 | [Apply Here](https://apply.careers.microsoft.com/careers/job/1970393557113257) |
 | JSL Technologies | Entry Level Software Engineer | Port Hueneme, CA | 2026-12-02 | [Apply Here](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4548662) |
 | ViaSat | Engineering Technician | Tempe, AZ | 2026-12-02 | [Apply Here](https://careers.viasat.com/jobs/11238?icims=1&lang=en-us) |
@@ -623,7 +644,6 @@ Anyone can contribute by submitting a pull request to add new new grad job oppor
 | Fin | Senior Forward Deployed Product Manager | Chicago, IL | 2026-12-02 | [Apply Here](https://job-boards.greenhouse.io/intercom/jobs/8437896) |
 | Fin | Staff Forward Deployed Product Manager | London, UK | 2026-12-02 | [Apply Here](https://job-boards.greenhouse.io/intercom/jobs/8437863) |
 | Garmin | Engineering Technician | Olathe, KS | 2026-12-02 | [Apply Here](https://careers.garmin.com/jobs/22576?icims=1&lang=en-us) |
-| SpaceX | AI Tutor – Maltese | Remote in USA | 2026-12-02 | [Apply Here](https://boards.greenhouse.io/spacex/jobs/8946178002) |
 | Qualcomm | Software Engineer - Software Engineering | Santa Clara, CA | 2026-12-02 | [Apply Here](https://qualcomm.eightfold.ai/careers/job/446722449905) |
 | JSL Technologies | Sustainment Data Science & Analysis Support | San Diego, CA | 2026-12-02 | [Apply Here](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4702232) |
 | ByteDance | Software Engineer Graduate - Infrastructure Distributed Storage | San Jose, CA | 2026-12-02 | [Apply Here](https://jobs.bytedance.com/en/position/7714132455716948277/detail) |
@@ -649,7 +669,6 @@ Anyone can contribute by submitting a pull request to add new new grad job oppor
 | Intuit | Software Engineer 1 Mobile Developer - Native iOS | Toronto, ON, Canada | 2026-12-01 | [Apply Here](https://jobs.intuit.com/job/toronto/swe-1-mobile-developer-native-ios/27595/104048618704) |
 | Resultant | Junior Data Engineer - Databricks | Indianapolis, IN | 2026-12-01 | [Apply Here](https://jobs.smartrecruiters.com/Resultant/744000164646320) |
 | Verkada | Embedded Software Engineer New Grad | San Mateo, CA | 2026-12-01 | [Apply Here](https://job-boards.greenhouse.io/verkada/jobs/5298961007) |
-| CTDI | 2nd Shift System Test Engineer | Charlestown, IN | 2026-12-01 | [Apply Here](https://recruiting.ultipro.com/COM1019CTDI1/JobBoard/ab728dae-48cf-43af-8869-6b591e5d9495/OpportunityDetail?opportunityId=c4fe2e76-0f6c-4380-9828-4db0f4e15e32) |
 | Booz Allen | Data Scientist Junior | Quantico, VA, Stafford, VA | 2026-12-01 | [Apply Here](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Stafford-VA/Data-Scientist--Junior_R0249560) |
 | Sparksoft | Junior Software Engineer | Columbia, MD | 2026-12-01 | [Apply Here](https://job-boards.greenhouse.io/sparksoftcorporation/jobs/5310840007) |
 | Radius Telematics | Graduate C# Developer | Crewe, UK | 2026-12-01 | [Apply Here](https://jobs.smartrecruiters.com/RadiusLimited/744000164532465) |
@@ -689,7 +708,6 @@ Anyone can contribute by submitting a pull request to add new new grad job oppor
 | SBA Communications | UAS Automation & AI Specialist - Drone Program | Boca Raton, FL | 2026-11-30 | [Apply Here](https://sbasite.wd5.myworkdayjobs.com/SBA_Communications_Careers/job/Boca-Raton-FL-Corporate-Office/UAS-Automation---AI-Specialist_JR102771) |
 | Broadcom | Test Engineer - Ate | San Jose, CA | 2026-11-30 | [Apply Here](https://broadcom.wd1.myworkdayjobs.com/external_career/job/USA-CA-San-Jose-Innovation-Drive/Test-Engineer--ATE-_R027896) |
 | Marvell | Software/Firmware Engineer – Early Career | Santa Clara, CA | 2026-11-30 | [Apply Here](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Software-Firmware-Engineer---Early-Career_2604933-2) |
-| Chewy | Software Engineer 2 | Boston, MA | 2026-11-30 | [Apply Here](https://wd5.myworkdaysite.com/recruiting/chewy/External/job/Boston-MA/Software-Engineer-II_R31648-1) |
 | Booz Allen | Software Engineer | Rome, NY | 2026-11-30 | [Apply Here](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Rome-NY/Software-Engineer_R0254410) |
 | Fiserv | Software Development Engineering - Professional II | King of Prussia, PA, Alpharetta, GA | 2026-11-30 | [Apply Here](https://fiserv.wd5.myworkdayjobs.com/ext/job/Alpharetta-Georgia/Software-Development-Engineering---Professional-II_R-10407128) |
 | The Home Depot | Senior Data Engineer | Georgia | 2026-11-30 | [Apply Here](https://homedepot.wd5.myworkdayjobs.com/careerdepot/job/GEORGIA---VIRTUAL---GA01/Senior-Data-Engineer--Remote-_Req200364) |
@@ -712,11 +730,9 @@ Anyone can contribute by submitting a pull request to add new new grad job oppor
 | Tesco | Software Development Engineer 1 | United Kingdom | 2026-11-27 | [Apply Here](https://tesco.avature.net/en_GB/careers/JobDetail/218753) |
 | Orion Digital | Junior Full Stack AI Engineer | Remote in Canada | 2026-11-27 | [Apply Here](https://mogo.applytojob.com/apply/yLhCvCiypq/Junior-Full-Stack-AI-Engineer) |
 | Synectic Solutions | Software Engineer 1 | Norco, CA | 2026-11-27 | [Apply Here](https://synecsolu.applytojob.com/apply/kQT1OASGDG/Software-Engineer-I) |
-| Hewlett Packard Enterprise | Software Engineer - Block Storage UK | Bristol, UK | 2026-11-27 | [Apply Here](https://hpe.wd5.myworkdayjobs.com/WFMathpe/job/Bristol-Avon-United-Kingdom/Software-Engineer---Block-Storage-UK_1218994) |
 | CHEP | Software Developer - Applications | Santa Clara, CA | 2026-11-27 | [Apply Here](https://brambles.wd5.myworkdayjobs.com/en-US/Brambles_Careers/job/Santa-Clara-California-USA/Software-Developer---Applications_JR25540) |
 | Roche | Machine Learning Scientist/Senior Scientist - Structure-based Drug Design - AI for Drug Discovery | Basel, Switzerland, Welwyn, UK | 2026-11-27 | [Apply Here](https://roche.wd3.myworkdayjobs.com/roche-ext/job/Basel/Machine-Learning-Scientist-Senior-Scientist--Structure-based-Drug-Design--AI-for-Drug-Discovery_202611-130553-1) |
 | Roche | Machine Learning Scientist/Senior Scientist - Force Fields & Neural Network Potentials - AI for Drug Discovery | Basel, Switzerland, Welwyn, UK | 2026-11-27 | [Apply Here](https://roche.wd3.myworkdayjobs.com/roche-ext/job/Basel/Machine-Learning-Scientist-Senior-Scientist--Force-Fields---Neural-Network-Potentials--AI-for-Drug-Discovery_202611-130552-1) |
-| algo1 | Graduate Machine Learning Engineer | London, UK | 2026-11-27 | [Apply Here](https://jobs.ashbyhq.com/algo1/72ab70ec-fd98-44e5-97fc-a18588c88a04/application?embed=true) |
 | Welo Global | Data Collection Operator | Santa Clara, CA | 2026-11-26 | [Apply Here](https://jobs.lever.co/weloglobal/275c499e-b870-4465-91ed-1c852eae564c/apply) |
 | Dell Technologies | Forward Deployed AI Engineer - Technical Program Management - AI Delivery and Enablement | Hopkinton, MA | 2026-11-26 | [Apply Here](https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/300003) |
 | Scout AI | Software Engineer New Grad - Core Systems | Sunnyvale, CA | 2026-11-26 | [Apply Here](https://jobs.ashbyhq.com/scout-ai/7da1991b-f264-4465-8747-8cc5421a9897/application?embed=true) |
@@ -733,7 +749,6 @@ Anyone can contribute by submitting a pull request to add new new grad job oppor
 | Capgemini | AI Associate | London, UK | 2026-11-25 | [Apply Here](https://careers.capgemini.com/job/London-AI-Associate/1460719933/?ats=successfactors) |
 | Capgemini | AI Associate | London, UK | 2026-11-25 | [Apply Here](https://careers.capgemini.com/job/London-AI-Associate/1460648933/?ats=successfactors) |
 | Capgemini | AI Engineer | London, UK | 2026-11-25 | [Apply Here](https://careers.capgemini.com/job/London-AI-Engineer/1460584633/?ats=successfactors) |
-| Weekday AI | AI Data Contributor | Remote in USA, Remote in Canada | 2026-11-25 | [Apply Here](https://apply.workable.com/weekday-1/j/FE232C4F67/apply) |
 | TikTok | Backend Software Engineer - Data Lifecycle Management | San Jose, CA | 2026-11-25 | [Apply Here](https://lifeattiktok.com/search/7710030288165996805) |
 | Meta | ASIC Engineer - Performance Architecture and Modeling | Austin, TX, Sunnyvale, CA | 2026-11-25 | [Apply Here](https://www.metacareers.com/jobs/1451659813754708) |
 | Prolucid Technologies | Junior Software Engineer | Mississauga, ON, Canada | 2026-11-25 | [Apply Here](https://apply.workable.com/prolucid-technologies/j/DBA98070BB/apply) |
@@ -808,8 +823,6 @@ Anyone can contribute by submitting a pull request to add new new grad job oppor
 | Urban Science | Analyst | Long Beach, CA | 2026-11-23 | [Apply Here](https://careers-urbanscience.icims.com/jobs/5237/job?mobile=true&needsRedirect=false) |
 | CACI | AI/ML Engineer | Aurora, CO, King of Prussia, PA | 2026-11-23 | [Apply Here](https://caci.wd1.myworkdayjobs.com/external/job/King-of-Prussia-PA-US/AI-ML-Engineer_335293) |
 | Calyx Containers | Junior Software Developer - Print & Packaging | West Valley City, UT | 2026-11-22 | [Apply Here](https://calyxcontainers.applytojob.com/apply/HHSphZTCc2/Junior-Software-Developer-Print-Packaging) |
-| Hewlett Packard Enterprise | Embedded Software Developer | Spring, TX, Chippewa Falls, WI, Fort Collins, CO | 2026-11-22 | [Apply Here](https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Spring-Texas-United-States-of-America/Embedded-Software-Developer---Entry_1218679) |
-| Hewlett Packard Enterprise | Embedded Software Developer | Spring, TX, Chippewa Falls, WI, Fort Collins, CO | 2026-11-22 | [Apply Here](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Spring-Texas-United-States-of-America/Embedded-Software-Developer---Entry_1218679-2) |
 | SpaceX | New Graduate Engineer - Electrical | Hawthorne, CA | 2026-11-21 | [Apply Here](https://boards.greenhouse.io/spacex/jobs/8957873002) |
 | Gradient MSP | Junior Full Stack Developer | Remote in Canada | 2026-11-21 | [Apply Here](https://gradientmsp.bamboohr.com/careers/72/) |
 | Tesla | Data Collection Operator - Optimus | Lathrop, CA | 2026-11-21 | [Apply Here](https://www.tesla.com/careers/search/job/266837) |
@@ -818,7 +831,6 @@ Anyone can contribute by submitting a pull request to add new new grad job oppor
 | MSU Federal Credit Union | Software Engineer - Front-End/Full Stack - Mobile/Website/Core | Michigan, Illinois | 2026-11-20 | [Apply Here](https://recruiting.ultipro.com/MIC1007/JobBoard/24c0bd68-a7ff-5460-0b4e-fe75a81b0396/OpportunityDetail?opportunityId=8c5ed6c6-dd4a-4bd3-88cb-7af4a764b2d3) |
 | TransCore | Associate Product Manager | Atlanta, GA | 2026-11-20 | [Apply Here](https://recruiting2.ultipro.com/TRA1034TNSC/JobBoard/0885e26f-46c3-45cc-8f3a-b849c09d3bdd/OpportunityDetail?opportunityId=55e32159-4c95-48ea-bb03-01dbca8391c3) |
 | Merchants Insurance Group | Junior SQL Developer | Buffalo, NY | 2026-11-20 | [Apply Here](https://recruiting.ultipro.com/mer1018mmic/JobBoard/1b36f9bd-51dd-d343-e324-b2b56c792814/OpportunityDetail?opportunityId=47ed54ca-64f0-4dd1-8ffd-c275f0cf58db) |
-| CTDI | System Test Engineer | Hebron, KY | 2026-11-20 | [Apply Here](https://recruiting.ultipro.com/COM1019CTDI1/JobBoard/ab728dae-48cf-43af-8869-6b591e5d9495/OpportunityDetail?opportunityId=a86d8648-00d7-4293-aad8-b2569d952ea5) |
 | CTDI | Repair Technician - Tech B | West Chester, PA | 2026-11-20 | [Apply Here](https://recruiting.ultipro.com/COM1019CTDI1/JobBoard/ab728dae-48cf-43af-8869-6b591e5d9495/OpportunityDetail?opportunityId=b93ed80d-9705-4067-b38a-b4623511c60c) |
 | CTDI | Repair Technician - Tech B | West Chester, PA | 2026-11-20 | [Apply Here](https://recruiting.ultipro.com/COM1019CTDI1/JobBoard/ab728dae-48cf-43af-8869-6b591e5d9495/OpportunityDetail?opportunityId=a9ac5625-6b96-4eb4-9dc6-c0fccfd67f85) |
 | CTDI | Assistant Tech | Flower Mound, TX | 2026-11-20 | [Apply Here](https://recruiting.ultipro.com/COM1019CTDI1/JobBoard/ab728dae-48cf-43af-8869-6b591e5d9495/OpportunityDetail?opportunityId=124c21d8-eefb-4a2b-a429-3e1e1fa19982) |
@@ -867,7 +879,6 @@ Anyone can contribute by submitting a pull request to add new new grad job oppor
 | Honeywell Aerospace | Software Engineering New Grad | United States | 2026-11-20 | [Apply Here](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/120524) |
 | Honeywell Aerospace | Software Engineer Recent Grad | United States | 2026-11-20 | [Apply Here](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/120265) |
 | Honeywell Aerospace | Information Systems & Data Science New Grad | United States | 2026-11-20 | [Apply Here](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/120249) |
-| Honeywell Aerospace | Hardware Engineer 1 | Clearwater, FL | 2026-11-20 | [Apply Here](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/126722) |
 | Honeywell Aerospace | Engineering Technician 1 | Phoenix, AZ | 2026-11-20 | [Apply Here](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/128838) |
 | Apple | AR/VR Software Engineer - Spatial System UI - Vision Products Software | Sunnyvale, CA, Boulder, CO | 2026-11-20 | [Apply Here](https://jobs.apple.com/en-us/details/200696147) |
 | Qualcomm | DSP Applications Software Engineer - ASICS Engineering | Austin, TX | 2026-11-20 | [Apply Here](https://qualcomm.eightfold.ai/careers/job/446722230518) |
@@ -886,7 +897,6 @@ Anyone can contribute by submitting a pull request to add new new grad job oppor
 | Hottinger Brüel & Kjaer | Electrical Engineer | Willow Grove, PA | 2026-11-20 | [Apply Here](https://spectris.wd3.myworkdayjobs.com/en-US/HBK_Careers/job/Willow-Grove-PA/Electrical-Engineer_19466) |
 | Multiply | Early Software Engineer - AI-Native | SF | 2026-11-20 | [Apply Here](https://jobs.ashbyhq.com/multiplyai/5b30aa69-b2a6-480b-b5b9-3ad5d67f1a55/application?embed=true) |
 | Microsoft | Software Engineer | United States | 2026-11-19 | [Apply Here](https://apply.careers.microsoft.com/careers/job/1970393557075456) |
-| Centurum | Data Scientist 1 - Satellite Communications | San Diego, CA | 2026-11-19 | [Apply Here](https://centurum.applytojob.com/apply/NGHTfEGLMN/Data-Scientist-I-SATCOM) |
 | Qualcomm | Noc Interconnect Design Engineer and Architect - Application-Specific Integrated Circuit Systems Engineering | San Diego, CA | 2026-11-19 | [Apply Here](https://qualcomm.eightfold.ai/careers/job/446722221279) |
 | Red Arch Solutions | Junior Software Engineer | Annapolis Junction, MD | 2026-11-19 | [Apply Here](https://redarchsolutions.applytojob.com/apply/SjXMZVX4He/Jr-Software-Engineer) |
 | Hologic | Commercial Managed Services Specialist | Remote in UK | 2026-11-19 | [Apply Here](https://ebwb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/12379) |
@@ -977,13 +987,11 @@ Anyone can contribute by submitting a pull request to add new new grad job oppor
 | FSP | Graduate Software Developer | Glasgow, UK, Reading, UK | 2026-11-17 | [Apply Here](https://fsp.bamboohr.com/careers/322/) |
 | FSP | Graduate Data Consultant | Glasgow, UK, Reading, UK | 2026-11-17 | [Apply Here](https://fsp.bamboohr.com/careers/328/) |
 | FSP | Graduate AI Consultant | Glasgow, UK, Reading, UK | 2026-11-17 | [Apply Here](https://fsp.bamboohr.com/careers/329/) |
-| Welo Global | Video and Audio Raters - English | Remote in USA | 2026-11-17 | [Apply Here](https://jobs.lever.co/weloglobal/d78f3ff9-8d1d-452b-9981-2a6302c46b3b/apply) |
 | Tantalus Systems | Analytics Engineer | Burnaby, BC, Canada, Raleigh, NC, Chattanooga, TN | 2026-11-17 | [Apply Here](https://tantalussystems.bamboohr.com/careers/194/) |
 | Tantalus Systems | Analytics Engineer | Burnaby, BC, Canada, Raleigh, NC, Chattanooga, TN | 2026-11-17 | [Apply Here](https://tantalussystems.bamboohr.com/careers/195/) |
 | Tantalus Systems | Analytics Engineer | Burnaby, BC, Canada, Raleigh, NC, Chattanooga, TN | 2026-11-17 | [Apply Here](https://tantalussystems.bamboohr.com/careers/196/) |
 | Inspired Flight Technologies | Electrical Engineer 1 / 2 | San Luis Obispo, CA | 2026-11-17 | [Apply Here](https://inspiredflight.bamboohr.com/careers/65/) |
 | TriMark Digital | AI Product & Automation Specialist | Raleigh, NC | 2026-11-17 | [Apply Here](https://trimark.bamboohr.com/careers/151/) |
-| Ceox | Graduate Data & Analytics Consultant | Guildford, UK | 2026-11-17 | [Apply Here](https://ceox.bamboohr.com/careers/88/) |
 | Fantom | Software Engineer Level 0 | Hanover, MD | 2026-11-17 | [Apply Here](https://jobs.lever.co/fantom-corporation/814d8302-21a4-420c-90d2-925644524af7/apply) |
 | Augurian | Analyst – Analytics | St Paul, MN | 2026-11-17 | [Apply Here](https://augurian.bamboohr.com/careers/73/) |
 | Flexspring | AI Model Training and Deployment Developer New Grad | Montreal, QC, Canada | 2026-11-17 | [Apply Here](https://flexspring.bamboohr.com/careers/71/) |
@@ -1022,7 +1030,6 @@ Anyone can contribute by submitting a pull request to add new new grad job oppor
 | Innodata | AI Voice Evaluation Specialist | Remote in Canada | 2026-11-16 | [Apply Here](https://job-boards.greenhouse.io/innodatainc/jobs/4508284009) |
 | AMS | Data Science Associate | Manhattan, NYC | 2026-11-16 | [Apply Here](https://ats.rippling.com/ams/jobs/26e20c0b-d1ba-4a4e-8a04-707855517f49) |
 | Starbridge | Software Engineer - Federal | NYC | 2026-11-16 | [Apply Here](https://jobs.ashbyhq.com/starbridge/7a86e5d3-0871-4a1f-a65d-bfadb7be3b4d/application?embed=true) |
-| Symbotic | Software Engineer - Core Systems & Platform Services | Wilmington, MA | 2026-11-16 | [Apply Here](https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Software-Engineer--Core-Systems---Platform-Services_R8392) |
 | Legal 500 | Research & Data Analyst | Leeds, UK | 2026-11-16 | [Apply Here](https://jobs.ashbyhq.com/legal-500/d3830627-9262-4e89-8578-142a9562ccd3/application?embed=true) |
 | The Federal Reserve System | Quantitative Fellow | Boston, MA, Washington, DC, SF, Cleveland, OH, Philadelphia, PA, Richmond, VA, Charlotte, NC, St. Louis, MO, NYC, Minneapolis, MN, Atlanta, GA | 2026-11-16 | [Apply Here](https://rb.wd5.myworkdayjobs.com/FRS/job/Minneapolis-MN/Quantitative-Fellowship-Program---Federal-Reserve-System_R-0000034088) |
 | GlobalFoundries | Heterogeneous Integrated Photonics Engineer New Grad | Malta, NY | 2026-11-16 | [Apply Here](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Heterogeneous-Integrated-Photonics-Engineer--2027-New-College-Graduate-_JR-2604442) |
@@ -1043,8 +1050,6 @@ Anyone can contribute by submitting a pull request to add new new grad job oppor
 | Tulane University | Data Analyst 1 | New Orleans, LA | 2026-11-13 | [Apply Here](https://tulane-ibqejb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2296) |
 | Fort Bend County | Web Developer - Web Development - Information Technology | Richmond, TX | 2026-11-13 | [Apply Here](https://fortbendcountytx.wd5.myworkdayjobs.com/externalcareers/job/Richmond-TX/Temporary-Position---Web-Development---Information-Technology_JR1694-11-26) |
 | Sierra Nevada Corporation | Software Engineer 1 | Lone Tree, CO | 2026-11-13 | [Apply Here](https://snc.wd1.myworkdayjobs.com/snc_external_career_site/job/Lone-Tree-CO/Software-Engineer-I_R0031292) |
-| Hewlett Packard Enterprise | Software Engineer - Block Storage | Bristol, UK | 2026-11-13 | [Apply Here](https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Bristol-Avon-United-Kingdom/Software-Engineer---Block-Storage-UK_1218994-3) |
-| Hewlett Packard Enterprise | Software Engineer - Block Storage | Bristol, UK | 2026-11-13 | [Apply Here](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Bristol-Avon-United-Kingdom/Software-Engineer---Block-Storage-UK_1218994-1) |
 | Rambus | Signal Integrity Engineer | San Jose, CA | 2026-11-13 | [Apply Here](https://careers-rambus.icims.com/jobs/23136/job?mobile=true&needsRedirect=false) |
 | University of Virginia | Research Assistant in Healthcare Data Management | Charlottesville, VA | 2026-11-13 | [Apply Here](https://uva.wd1.myworkdayjobs.com/uvastudentjobs/job/Charlottesville-VA/Darden-Research-Assistant-in-Healthcare-Data-Management--Student-Wage---Remote-_R0089172) |
 | Fiskars Group | R&D Early Career Program New Grad Trainee | Middleton, WI, Espoo, Finland, United States | 2026-11-13 | [Apply Here](https://fiskars.wd3.myworkdayjobs.com/FiskarsGroup/job/Espoo/Fiskars-FORGE---R-D-Early-Career-Program--Graduate-Trainee-_JR-009578-1) |
@@ -1162,7 +1167,6 @@ Anyone can contribute by submitting a pull request to add new new grad job oppor
 | Texas Instruments | Failure Analysis Engineer | Lehi, UT | 2026-11-06 | [Apply Here](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25015887) |
 | Prosync | Software Engineer 0/1 | Annapolis Junction, MD | 2026-11-06 | [Apply Here](https://apply.workable.com/prosync/j/6ECFBED6E7/apply) |
 | Valsoft | AI Engineer 1 | Montreal, QC, Canada | 2026-11-06 | [Apply Here](https://apply.workable.com/valsoft-corp/j/D0C585CAB5/apply) |
-| PopStroke Holdings LLC | Associate Business Analyst | Jupiter, FL | 2026-11-06 | [Apply Here](https://ats.rippling.com/popstroke-job-board-1924/jobs/2d809e59-f51d-4f5f-ac31-e3268675febc) |
 | Qualcomm | AI and DSP Applications Software Engineer - Machine Learning Engineering | Markham, ON, Canada | 2026-11-06 | [Apply Here](https://qualcomm.eightfold.ai/careers/job/446722003218) |
 | CVHCare | Marketing Analyst | SF | 2026-11-06 | [Apply Here](https://cvhcare.applytojob.com/apply/dfv1EWNifG/Marketing-Analyst) |
 | Pendar Technologies | Scientific Software Engineer - Algorithms | Cambridge, MA | 2026-11-06 | [Apply Here](https://job-boards.greenhouse.io/pendartechnologies/jobs/5475948008) |
@@ -1326,7 +1330,6 @@ Anyone can contribute by submitting a pull request to add new new grad job oppor
 | Fuku | Software Engineer / Member of Technical Staff | Austin, TX | 2026-10-29 | [Apply Here](https://apply.workable.com/fuku/j/3B9E64FF33/apply) |
 | EQL Tech | Founding Full Stack Engineer - Fintech & Edtech | SF | 2026-10-29 | [Apply Here](https://apply.workable.com/eqltech/j/E001CE3E7F/apply) |
 | Waggoner Financial | Software Engineer | Lansing, MI | 2026-10-29 | [Apply Here](https://apply.workable.com/waggoner-financial/j/ECBC946186/apply) |
-| UtiliSave | Forensic Regulatory Data Analyst | Remote in USA | 2026-10-29 | [Apply Here](https://apply.workable.com/utilisave-llc-1/j/9ED27658CC/apply) |
 | Continuum Resource Network | Hardware Integration Technician - Autonomous Systems | Austin, TX | 2026-10-29 | [Apply Here](https://apply.workable.com/continuum-resource-network/j/A4E3E8337D/apply) |
 | Continuum Resource Network | Vehicle Installation Technician | SF | 2026-10-29 | [Apply Here](https://apply.workable.com/continuum-resource-network/j/986F678599/apply) |
 | Continuum Resource Network | Robot Operator | SF | 2026-10-29 | [Apply Here](https://apply.workable.com/continuum-resource-network/j/A289FB82DF/apply) |
@@ -1343,7 +1346,6 @@ Anyone can contribute by submitting a pull request to add new new grad job oppor
 | Pure | iOS / UI Engineer | NYC | 2026-10-29 | [Apply Here](https://jobs.ashbyhq.com/pureapp/86b9bbba-268a-49d0-8c07-904ee802ceb4/application?embed=true) |
 | Morningstar | Structured Finance Analytics Analyst - Methodology & AI Solutions | NYC | 2026-10-29 | [Apply Here](https://morningstar.wd5.myworkdayjobs.com/MorningstarDBRS/job/New-York/Structured-Finance-Analytics--Methodology---AI-Solutions--Analyst---New-York_REQ-058936-1) |
 | Morningstar | Structured Finance Analytics Analyst - Methodology & AI Solutions | NYC | 2026-10-29 | [Apply Here](https://morningstar.wd5.myworkdayjobs.com/Morningstar/job/New-York/Structured-Finance-Analytics--Methodology---AI-Solutions--Analyst---New-York_REQ-058936) |
-| Allegion | Software Systems Engineer | Indianapolis, IN | 2026-10-29 | [Apply Here](https://allegion.wd5.myworkdayjobs.com/careers/job/Indianapolis-IN---Hague-Rd/Software-Systems-Engineer---Indianapolis--IN_JR38122) |
 | Booz Allen | Software Developer | Honolulu, HI, Annapolis Junction, MD, Colorado Springs, CO, McLean, VA, Rome, NY, Panama City, FL, Charleston, SC, Atlanta, GA, Huntsville, AL, San Diego, CA, El Segundo, CA | 2026-10-29 | [Apply Here](https://bah.wd1.myworkdayjobs.com/Confidential/job/McLean-VA/University--Software-Developer_R0252601) |
 | TSC | Junior Software Engineer | Arlington County, Arlington, VA | 2026-10-29 | [Apply Here](https://tsc.wd12.myworkdayjobs.com/en-US/TSC-Careers/job/Arlington-VA/Junior-Software-Engineer--UAS-_JR2896) |
 | S&P Global | Investment Reporting Specialist - Quantitative Analysis | London, UK, Guernsey | 2026-10-29 | [Apply Here](https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/Guernsey-GG/Specialist--Quantitative-Analysis_332357-1) |
@@ -1375,7 +1377,6 @@ Anyone can contribute by submitting a pull request to add new new grad job oppor
 | Humble Robotics | Autonomy Engineer - Data | SF | 2026-10-28 | [Apply Here](https://jobs.lever.co/humble-robotics/93ca2ae3-c549-402f-b6a6-ff0b84f554f9/apply) |
 | Motorola Solutions | Software Engineer - Java / Python | Chicago, IL, Schaumburg, IL | 2026-10-28 | [Apply Here](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Software-Engineer---Java---Python_R69271) |
 | GlobalFoundries | Silicon Photonics Device Engineer | Malta, NY | 2026-10-28 | [Apply Here](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Silicon-Photonics-Device-Engineer--2027-New-College-Graduate-_JR-2604301) |
-| Ciena | Routing/IP Software Engineer New Grad | Ottawa, ON, Canada | 2026-10-28 | [Apply Here](https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Routing-IP-Software-Engineer----New-Grad_R032006) |
 | Leonardo | Graduate Test Engineer | Basildon, UK | 2026-10-28 | [Apply Here](https://leonardocompany.wd3.myworkdayjobs.com/LeonardoCareerSite/job/GB---Basildon/Graduate-Test-Engineer_R0034710) |
 | Nidec | Engineering Technician 1 | St. Louis, MO | 2026-10-28 | [Apply Here](https://nidec.wd1.myworkdayjobs.com/nidec/job/North-AmericaUSAMissouriSt-Louis---WPE-MO/Engineering-Technician-I_R0017984) |
 | Flextronics International | Debug Technician | Austin, TX | 2026-10-28 | [Apply Here](https://flextronics.wd1.myworkdayjobs.com/Careers/job/USA-TX-Austin/Debug-Technician_WD232267) |
@@ -1695,7 +1696,6 @@ Anyone can contribute by submitting a pull request to add new new grad job oppor
 | Accenture | Data & AI Engineer | Leeds, UK | 2026-10-06 | [Apply Here](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Leeds/Data---AI-Engineer_R00355262) |
 | Constant Contact | Software Engineering Development Program | Waltham, MA | 2026-10-05 | [Apply Here](https://job-boards.greenhouse.io/constantcontact/jobs/8212432) |
 | Emerson Electric | Electrical Design Engineer | Shakopee, MN | 2026-10-05 | [Apply Here](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26011530) |
-| Ferrovial | Traffic & Revenue Junior Engineer Trainee | Manassas, VA | 2026-10-05 | [Apply Here](https://ferrovial.wd3.myworkdayjobs.com/ferrovial_career_site/job/Manassas-VA/Traffic---Revenue-Junior-Engineer_JR18196) |
 | Noblis | Data Quality Assurance Analyst | McLean, VA | 2026-10-05 | [Apply Here](https://careers.noblis.org/jobs/27961?icims=1) |
 | Medpace | Entry Clinical Intelligence Analyst | Cincinnati, OH | 2026-10-05 | [Apply Here](https://careers.medpace.com/jobs/13040?icims=1) |
 | ID.me | Software Development Engineer 2 New Grad - Life Hub - Super App | Mountain View, CA | 2026-10-05 | [Apply Here](https://job-boards.greenhouse.io/idme/jobs/8011095003) |
@@ -1773,7 +1773,6 @@ Anyone can contribute by submitting a pull request to add new new grad job oppor
 | Frontier Technology | Associate Software Developer | Norfolk, VA | 2026-09-30 | [Apply Here](https://careers-ftidefense.icims.com/jobs/7096/job?mobile=true&needsRedirect=false) |
 | Atlassian | Data Scientist Graduate | Seattle, WA | 2026-09-30 | [Apply Here](https://campus-americas.icims.com/jobs/26000/data-scientist%2c-2027-graduate-u.s./job) |
 | Star Mountain Capital | Portfolio Operations Engineer | Tampa, FL, NYC | 2026-09-30 | [Apply Here](https://job-boards.greenhouse.io/starmountaincapital/jobs/4426665009) |
-| RTX | Software Engineer 1 | Cedar Rapids, IA | 2026-09-30 | [Apply Here](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-105--400-Collins-Rd-NE--BLDG-105/Software-Engineer-I--Onsite-_01879214) |
 | Danaher | Desktop Software Engineer | Irvine, CA | 2026-09-30 | [Apply Here](https://danaher.wd1.myworkdayjobs.com/danaherjobs/job/Irvine-California-United-States/Engineer--Desktop-Software_R1320349) |
 | Micron Technology | Design Validation Product Engineer New Grad - Engineering - HIG HBM PSE Design Validation | Boise, ID | 2026-09-30 | [Apply Here](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/New-College-Grad---ENG--HIG-HBM-PSE-Design-Validation_JR112995) |
 | Micron Technology | Design Validation Product Engineer New Grad - Engineering - HIG HBM PSE Design Validation | Boise, ID | 2026-09-30 | [Apply Here](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Engineer---HIG-HBM-PSE---Design-Validation_JR112996) |
@@ -1883,7 +1882,6 @@ Anyone can contribute by submitting a pull request to add new new grad job oppor
 | Qualcomm | Next-Gen High-Speed HBM - LPDDR Memory Subsystem ASIC Digital Design Engineer | San Diego, CA | 2026-09-21 | [Apply Here](https://qualcomm.eightfold.ai/careers/job/446721198367) |
 | InterSystems | Technical Graduate | Edinburgh, UK, Windsor, UK | 2026-09-21 | [Apply Here](https://job-boards.greenhouse.io/intersystems/jobs/7998006003) |
 | Hewlett Packard Enterprise | VLSI Engineer 1 Graduate | Sunnyvale, CA | 2026-09-21 | [Apply Here](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Sunnyvale-California-United-States-of-America/VLSI-Engineer-I-Graduate_1214995) |
-| Amazon | Applied Scientist - Amazon Cryptographic Libraries | Seattle, WA | 2026-09-20 | [Apply Here](https://amazon.jobs/en/jobs/10522632/applied-scientist-amazon-cryptographic-libraries) |
 | Amazon | Senior Applied Scientist - Amazon Cryptographic Libraries | Seattle, WA | 2026-09-20 | [Apply Here](https://amazon.jobs/en/jobs/10524925/sr-applied-scientist-amazon-cryptographic-libraries) |
 | Applied Materials | Software Engineer New Grad | Gloucester, MA | 2026-09-20 | [Apply Here](https://amat.wd1.myworkdayjobs.com/External/job/GloucesterMA/XMLNAME-2027-Software-Engineer-New-College-Grad--Bachelor-s----Gloucester--MA_R2625914) |
 | Study.com | Software Engineer New Grad - AI-Native | Mountain View, CA | 2026-09-19 | [Apply Here](https://study.com/pages/jobApplication.html/?gh_jid=5429313008) |
@@ -1900,6 +1898,7 @@ Anyone can contribute by submitting a pull request to add new new grad job oppor
 | National Laboratory of the Rockies | Postdoctoral Researcher - Quantum Dot Carrier Dynamics | Golden, CO | 2026-09-18 | [Apply Here](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Postdoctoral-Researcher---Quantum-Dot-Carrier-Dynamics_R14512) |
 | Micron Technology | Memory System Architect New Grad - HBM Generative AI | Folsom, CA, Richardson, TX | 2026-09-18 | [Apply Here](https://micron.wd1.myworkdayjobs.com/External/job/Folsom-CA/New-College-Grad---Memory-System-Architect--HBM-Generative-AI_JR111840) |
 | Detroit Tigers | Baseball Analytics Associate | Detroit, MI | 2026-09-18 | [Apply Here](https://ilitch.wd5.myworkdayjobs.com/detroit-tigers/job/Detroit-MI/Baseball-Analytics-Associate--Seasonal-_R9419) |
+| Broad Institute | Computational Associate 1 | Cambridge, MA | 2026-09-17 | [Apply Here](https://broadinstitute.avature.net/en_US/careers/JobDetail/22548) |
 | General Dynamics Mission Systems | Embedded Software Engineer | Salt Lake City, UT, Boise, ID | 2026-09-17 | [Apply Here](https://careers-gdms.icims.com/jobs/75011/job?mobile=true&needsRedirect=false) |
 | General Dynamics Mission Systems | ASIC FPGA Engineer | Salt Lake City, UT, Boise, ID | 2026-09-17 | [Apply Here](https://careers-gdms.icims.com/jobs/75010/job?mobile=true&needsRedirect=false) |
 | CSX | Technology Leadership Development Associate | Jacksonville, FL | 2026-09-17 | [Apply Here](https://fa-eowa-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CSXCareers/job/54866) |
@@ -1924,7 +1923,6 @@ Anyone can contribute by submitting a pull request to add new new grad job oppor
 | Blenheim Chalcot | Junior Software Engineer | London, UK | 2026-09-16 | [Apply Here](https://job-boards.greenhouse.io/blenheimchalcot/jobs/8207847) |
 | Headlands Tech Holdings | C++ Software Developer New Grad | Chicago, IL | 2026-09-16 | [Apply Here](https://job-boards.greenhouse.io/headlandstechnologiesllc/jobs/4336806009) |
 | BNY | Data Science Analyst - Engineering - Data Science | England, UK | 2026-09-16 | [Apply Here](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/82295) |
-| Anduril | Software Engineer - Battlespace Awareness | Fort Collins, CO, Broomfield, CO | 2026-09-16 | [Apply Here](https://boards.greenhouse.io/andurilindustries/jobs/5240165007) |
 | AST SpaceMobile | Associate Electrical Test Engineer | Midland, TX | 2026-09-16 | [Apply Here](https://ast-science.com/company/careers/?gh_jid=4734515005) |
 | Blenheim Chalcot | Graduate Data Engineer | London, UK | 2026-09-16 | [Apply Here](https://job-boards.greenhouse.io/blenheimchalcot/jobs/8207802) |
 | Nidec | Sales & Pricing Analyst | Eden Prairie, MN | 2026-09-16 | [Apply Here](https://nidec.wd1.myworkdayjobs.com/nidec/job/North-AmericaUSAMinnesotaEden-Prairie-MN/Sales---Pricing-Analyst_R0013020) |
@@ -1946,7 +1944,6 @@ Anyone can contribute by submitting a pull request to add new new grad job oppor
 | Lattice Semiconductor | Junior BMC Firmware Engineer | Duluth, GA | 2026-09-16 | [Apply Here](https://latticesemi.wd5.myworkdayjobs.com/latticesemiconductorscareers/job/Duluth-Georgia/Junior-BMC-Firmware-Engineer_R-102808) |
 | Old Mission | Floor Trader New Grad | Chicago, IL | 2026-09-16 | [Apply Here](https://jobs.ashbyhq.com/old-mission-capital/f41d3ded-526b-49e2-9cad-21223b048161/application?embed=true) |
 | RTX | Electrical Computer-Aided Design Engineer 1 | Huntsville, AL | 2026-09-16 | [Apply Here](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-AL-HUNTSVILLE-315--315-Bob-Heath-Dr--BOB-HEATH/ECAD-Engineer-I---Onsite_01834011) |
-| Optimove | Customer Data Engineer | Dundee, UK | 2026-09-15 | [Apply Here](https://job-boards.eu.greenhouse.io/optimove/jobs/4971259101) |
 | Johns Hopkins Applied Physics Laboratory | Neural Engineering Researcher | Laurel, MD | 2026-09-15 | [Apply Here](https://careers.jhuapl.edu/jobs/60053?icims=1) |
 | Johns Hopkins Applied Physics Laboratory | AI Researcher - Artificial Intelligence and Complex Systems | Laurel, MD | 2026-09-15 | [Apply Here](https://careers.jhuapl.edu/jobs/60075?icims=1) |
 | NOV | Software Engineer - Pathway - Rig Technologies | Houston, TX | 2026-09-15 | [Apply Here](https://egay.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/44448) |
@@ -2073,8 +2070,6 @@ Anyone can contribute by submitting a pull request to add new new grad job oppor
 | RTX | FPGA Electrical Engineer 1 | Huntsville, AL | 2026-09-02 | [Apply Here](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-AL-HUNTSVILLE-315--315-Bob-Heath-Dr--BOB-HEATH/FPGA-Electrical-Engineer-I---Onsite_01871787) |
 | Pennsylvania State University | Electrical Technical Engineering Specialist - Electrical | State College, PA | 2026-09-02 | [Apply Here](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Technical-Engineering-Specialist--Electrical_REQ_0000081362-2) |
 | Hewlett Packard Enterprise | Electrical Hardware Engineer Graduate | Spring, TX | 2026-09-02 | [Apply Here](https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Spring-Texas-United-States-of-America/Electrical-Hardware-Engineer-Graduate_1213434-1) |
-| Hewlett Packard Enterprise | Electrical Design Engineer Graduate - Board Engineer | Spring, TX, Chippewa Falls, WI | 2026-09-02 | [Apply Here](https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Spring-Texas-United-States-of-America/Electrical-Design-Engineer-Graduate_1213429) |
-| Hewlett Packard Enterprise | Electrical Design Engineer Graduate | Spring, TX, Chippewa Falls, WI | 2026-09-02 | [Apply Here](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Spring-Texas-United-States-of-America/Electrical-Design-Engineer-Graduate_1213429-1) |
 | Newrez | Data Product Engineering Operations Specialist - Multiple Teams | Coppell, TX | 2026-09-02 | [Apply Here](https://newrez.wd1.myworkdayjobs.com/NRZ/job/TX-Coppell/TRAIL-Rising-Leaders-Program---Data-Product-Engineering_R10364) |
 | Amentum | Component Lab Computer Engineer | Crane, IN | 2026-09-02 | [Apply Here](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-IN-Crane/Component-Lab-Computer-Engineer_R0169438) |
 | Horizon media | Associate Data Science - Marketing Science | NYC | 2026-09-02 | [Apply Here](https://horizonmedia.wd1.myworkdayjobs.com/en-US/CareerOpportunities/job/New-York-New-York/Associate--Data-Science_R0017491) |
@@ -2243,7 +2238,6 @@ Anyone can contribute by submitting a pull request to add new new grad job oppor
 | Relativity Space | AI Software Engineer - Terrestrial Software - AI, Data and Platform Engineering | Long Beach, CA | 2026-08-18 | [Apply Here](https://boards.greenhouse.io/relativity/jobs/8726261002) |
 | Goldman Sachs | Data Platform Engineering | Dallas, TX | 2026-08-18 | [Apply Here](https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/181810) |
 | Qualcomm | Staff Engineer - ASICS Engineering | Cambridge, UK | 2026-08-18 | [Apply Here](https://qualcomm.eightfold.ai/careers/job/446720412818) |
-| Ambral | Member of Technical Staff New Grad | SF, NYC | 2026-08-18 | [Apply Here](https://jobs.ashbyhq.com/ambral/bfcfbd07-03b9-4e7c-82b1-b17d7c3a5e90/application?embed=true) |
 | Rantec Power Systems Inc. | Software Engineer - Embedded Systems | Baywood-Los Osos, CA | 2026-08-18 | [Apply Here](https://rantecpowersystemsinc.applytojob.com/apply/JPFXD1hAcH/Software-Engineer-Embedded-Systems) |
 | Tesla | Field Reliability Engineer - Autopilot Hardware | Palo Alto, CA | 2026-08-18 | [Apply Here](https://www.tesla.com/careers/search/job/280217) |
 | ByteDance | Research Scientist - DPU & AI Infrastructure | Seattle, WA | 2026-08-18 | [Apply Here](https://jobs.bytedance.com/en/position/7673946040656267573/detail) |
@@ -2384,6 +2378,7 @@ Anyone can contribute by submitting a pull request to add new new grad job oppor
 | 9to9 Software Solutions | Entry Level Software Developer | Randolph AFB, TX | 2026-08-12 | [Apply Here](https://jobs.smartrecruiters.com/9to9SoftwareSolutionsLLC/743999674053935) |
 | 9to9 Software Solutions | Entry Level Java Developer | Elk Grove, CA | 2026-08-12 | [Apply Here](https://jobs.smartrecruiters.com/9to9SoftwareSolutionsLLC/743999677209089) |
 | 9to9 Software Solutions | Software Developer | Pittsburgh, PA | 2026-08-12 | [Apply Here](https://jobs.smartrecruiters.com/9to9SoftwareSolutionsLLC/743999677209227) |
+| State Street | Full Stack Software Engineer - Officer | Toronto, ON, Canada | 2026-08-12 | [Apply Here](https://statestreet.wd1.myworkdayjobs.com/Global/job/Toronto-Ontario/Full-Stack-Software-Engineer--Officer_R-792060) |
 | PJT Partners | Business Intelligence Analyst - DealCloud | NYC | 2026-08-12 | [Apply Here](https://pjtpartners.wd1.myworkdayjobs.com/Careers/job/New-York/Analyst---Park-Hill-Corporate--DealCloud-_R0003386) |
 | PathAI | Software Engineer 1 - Fullstack | Boston, MA | 2026-08-11 | [Apply Here](https://www.pathai.com/careers/8696764002?gh_jid=8696764002) |
 | Genetec | Software Developer - Physical Access Control - SaaS | Montreal, QC, Canada | 2026-08-11 | [Apply Here](https://apply.workable.com/genetec-inc/j/46C9414CC4/apply) |
@@ -2695,6 +2690,7 @@ Anyone can contribute by submitting a pull request to add new new grad job oppor
 | Susquehanna International Group (SIG) | Graduate Quantitative Trader | London, UK | 2026-07-15 | [Apply Here](https://careers-sig.icims.com/jobs/11031/job?mobile=true&needsRedirect=false) |
 | Susquehanna International Group (SIG) | Graduate Quantitative Systematic Trader | London, UK | 2026-07-15 | [Apply Here](https://careers-sig.icims.com/jobs/11032/job?mobile=true&needsRedirect=false) |
 | Faros AI | Software Engineer New Grad | San Mateo, CA | 2026-07-15 | [Apply Here](https://jobs.ashbyhq.com/faros-ai/622e1f1e-4a39-4e7c-8526-1189ca588066/application?embed=true) |
+| Microsoft | Software Engineer | Redmond, WA | 2026-07-15 | [Apply Here](https://apply.careers.microsoft.com/careers/job/1970393556932425) |
 | Omnicom Group | Business Analyst - Data and Analytics | NYC | 2026-07-15 | [Apply Here](https://interpublic.wd5.myworkdayjobs.com/omc/job/New-York-New-York-United-States-of-America/Analyst--Business-Analytics_12235-SL) |
 | Semtech | Associate Analog Design Engineer | Ottawa, ON, Canada | 2026-07-15 | [Apply Here](https://semtech.wd1.myworkdayjobs.com/SemtechCareers/job/CAN---Ottawa-ON/Associate-Analog-Design-Engineer_REQ3486) |
 | InstaLILY | Software Engineer 1 - General | SF, NYC | 2026-07-14 | [Apply Here](https://job-boards.greenhouse.io/instalilyai/jobs/4271757009) |
@@ -3017,7 +3013,6 @@ Anyone can contribute by submitting a pull request to add new new grad job oppor
 | TextNow | Software Developer - Backend | SF | 2026-05-08 | [Apply Here](https://job-boards.greenhouse.io/textnowinc/jobs/4221596009) |
 | Icon | Founding Engineer | NYC | 2026-05-07 | [Apply Here](https://jobs.ashbyhq.com/icon/8de569c7-814f-4ffe-9c21-a92d7b806be2/application) |
 | Synergy ECP | Software Engineer | Annapolis Junction, MD | 2026-05-07 | [Apply Here](https://jobs.lever.co/synergyecp/9937b3dd-fa2f-40ae-995b-3a896a0e3bd9/apply) |
-| Amazon | Software Development Engineer - AWS Data Services | Seattle, WA | 2026-05-07 | [Apply Here](https://amazon.jobs/en/jobs/10414316/software-development-engineer-aws-data-services-2026-us) |
 | Apple | Emulation Engineer | London, UK | 2026-05-06 | [Apply Here](https://jobs.apple.com/en-us/details/200641377) |
 | Apple | SoC Physical Design Engineer - Top Level | San Jose, CA | 2026-05-06 | [Apply Here](https://jobs.apple.com/en-us/details/200645433) |
 | Apple | ASIC Design and Integration Engineer – Silicon Security | Cupertino, CA | 2026-05-06 | [Apply Here](https://jobs.apple.com/en-us/details/200652710) |
@@ -3047,6 +3042,7 @@ Anyone can contribute by submitting a pull request to add new new grad job oppor
 | Apple | Mixed-Signal Behavioral Modeling Engineer | Austin, TX | 2026-05-06 | [Apply Here](https://jobs.apple.com/en-us/details/200658821) |
 | Apple | Software Engineer Silicon Engineering Documentation Tools | Lafayette, KS | 2026-05-06 | [Apply Here](https://jobs.apple.com/en-us/details/200661584) |
 | Cogent Security | AI Fellow - Member of Technical Staff | SF | 2026-05-05 | [Apply Here](https://jobs.ashbyhq.com/cogent-security/96b36c74-096a-4ec6-a71e-84a43385cc4f/application) |
+| Virtu Financial | Software Engineer - Desktop Frontend Developer - C#/Winforms | NYC | 2026-05-04 | [Apply Here](https://job-boards.greenhouse.io/virtu/jobs/8516902002) |
 | BAE Systems | Entry Level Software Engineer | Totowa, NJ | 2026-05-04 | [Apply Here](https://jobs.baesystems.com/global/en/job/BAE1US124432BREXTERNAL/Entry-Level-Software-Engineer) |
 | Path Robotics | Machine Builder | Columbus, OH | 2026-05-01 | [Apply Here](https://boards.greenhouse.io/pathrobotics/jobs/8533161002) |
 | VAST | Battery Electronics Engineer 2 - Battery | Long Beach, CA | 2026-05-01 | [Apply Here](https://boards.greenhouse.io/vast/jobs/4678064006) |
