@@ -6280,7 +6280,7 @@
         "company_name": "Icon",
         "id": "c4aec780-61d3-46a3-a8db-211c9eced1f4",
         "title": "Founding Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1778191741,
         "date_posted": 1778191721,
         "url": "https://jobs.ashbyhq.com/icon/8de569c7-814f-4ffe-9c21-a92d7b806be2/application",
@@ -617151,10 +617151,10 @@
         "category": "AI/ML/Data",
         "company_name": "TikTok",
         "id": "ce48ddb5-e8b7-4b5f-a82f-62cc7945f2b7",
-        "title": "Research Scientist - Tiktok Recommendation - Nextgen LLM",
+        "title": "Research Scientist - Tiktok Recommendation, Nextgen LLM, Global Frontier Tech Recruitment Program, 2027 Start, PhD",
         "active": true,
-        "date_updated": 1777622221,
-        "date_posted": 1777425028,
+        "date_updated": 1796976362,
+        "date_posted": 1781503903,
         "url": "https://lifeattiktok.com/search/7633605978976520453",
         "locations": [
             "San Jose, CA"
@@ -1011117,7 +1011117,7 @@
         "company_name": "Sia Partners",
         "id": "c6721899-e0b6-43b7-8cc4-c3cbfe9c05d5",
         "title": "Associate Consultant - Generative AI",
-        "active": true,
+        "active": false,
         "date_updated": 1788905189,
         "date_posted": 1788905157,
         "url": "https://jobs.smartrecruiters.com/Sia/744000148302879",
@@ -1036866,7 +1036866,7 @@
         "company_name": "Clearwater Analytics",
         "id": "8f6a487c-2595-4031-bb70-4c1600e2c57b",
         "title": "Associate Software Development Engineer",
-        "active": false,
+        "active": true,
         "date_updated": 1790030341,
         "date_posted": 1789948800,
         "url": "https://clearwateranalytics.wd1.myworkdayjobs.com/Clearwater_Analytics_Careers/job/Office---London/Associate-Software-Development-Engineer_R12353",
@@ -1095690,7 +1095690,7 @@
         "company_name": "Tesco",
         "id": "5ae67d5f-b5b5-4ec4-8216-2ef58e65de57",
         "title": "Technology Graduate Scheme - Tech Product and Programme Management",
-        "active": true,
+        "active": false,
         "date_updated": 1792189275,
         "date_posted": 1790040044,
         "url": "https://tesco.avature.net/en_GB/careers/JobDetail/209108",
@@ -1095842,7 +1095842,7 @@
         "company_name": "Onto Innovation",
         "id": "a84a0eb7-6576-4dab-8682-9aeecf0da406",
         "title": "Senior Applications Scientist",
-        "active": true,
+        "active": false,
         "date_updated": 1792190883,
         "date_posted": 1792108800,
         "url": "https://onto.wd1.myworkdayjobs.com/onto_careers/job/Hillsboro-OR/Senior-Applications-Scientist_R-6626",
@@ -1101422,7 +1101422,7 @@
         "company_name": "Magna",
         "id": "a864bebf-e087-4574-860e-29229283a0fd",
         "title": "Junior AI Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1792505920,
         "date_posted": 1792454400,
         "url": "https://wd3.myworkdaysite.com/recruiting/magna/Magna/job/Troy-Michigan-US/Junior-AI-Enigneer_R00266828-1",
@@ -1102992,7 +1102992,7 @@
         "company_name": "Quora",
         "id": "1fac2631-0a51-44d0-9af9-209c670e1742",
         "title": "Full Stack Software Engineer New Grad",
-        "active": true,
+        "active": false,
         "date_updated": 1792535142,
         "date_posted": 1792535027,
         "url": "https://jobs.ashbyhq.com/quora/5494e6a1-a973-46af-b9f3-57208eb91b52/application?embed=true",
@@ -1122851,7 +1122851,7 @@
         "company_name": "Amazon",
         "id": "0e95c4d8-4cf7-4cd4-b75a-f3de798448de",
         "title": "Senior Applied Scientist - Amazon Cryptographic Libraries",
-        "active": true,
+        "active": false,
         "date_updated": 1792762838,
         "date_posted": 1789884361,
         "url": "https://amazon.jobs/en/jobs/10524925/sr-applied-scientist-amazon-cryptographic-libraries",
@@ -1123811,7 +1123811,7 @@
         "company_name": "Ema",
         "id": "119fc4cb-f9b7-4e2f-b40e-0a1885e0aa33",
         "title": "AI Resident",
-        "active": true,
+        "active": false,
         "date_updated": 1792766470,
         "date_posted": 1790893309,
         "url": "https://jobs.ashbyhq.com/ema/c6ec72b0-dce1-422c-895f-9f22c4762a76/application?embed=true",
@@ -1127826,7 +1127826,7 @@
         "company_name": "Internet Brands",
         "id": "5c53901d-0c0e-4372-b4d5-891e090adcf1",
         "title": "Associate AI Research & Operations Analyst",
-        "active": true,
+        "active": false,
         "date_updated": 1792995174,
         "date_posted": 1792994964,
         "url": "https://jobs.jobvite.com/internetbrands/job/oChZAfwc?nl=1&nl=1&fr=false",
@@ -1148378,7 +1148378,7 @@
         "company_name": "Broadcom",
         "id": "ae6baad0-3a12-4b53-b36b-6945784eaa54",
         "title": "Physical Design Engineer New Grad - ASIC Products Division (APD)",
-        "active": true,
+        "active": false,
         "date_updated": 1793408825,
         "date_posted": 1793318400,
         "url": "https://broadcom.wd1.myworkdayjobs.com/external_career/job/USA-CA-San-Jose-Innovation-Drive/Physical-Design-Engineer_R027516",
@@ -1169281,7 +1169281,7 @@
         "company_name": "Shield AI",
         "id": "a30d1d5c-8782-400c-b224-073781eec8ae",
         "title": "Engineer 1 New Grad - Electrical Integration & Test",
-        "active": false,
+        "active": true,
         "date_updated": 1794362946,
         "date_posted": 1792540800,
         "url": "https://jobs.ashbyhq.com/shield/278bdf33-85f0-49ab-a448-567e7e362ca2/application?embed=true",
@@ -1169723,7 +1169723,7 @@
         "company_name": "Shield AI",
         "id": "0c74a352-4296-467a-9bcb-81c9ed7c8465",
         "title": "Engineer 1 New Grad - Software Integration",
-        "active": true,
+        "active": false,
         "date_updated": 1794362890,
         "date_posted": 1793750400,
         "url": "https://jobs.ashbyhq.com/shield/bffebf59-65b7-4f4f-805e-a9cdf0d2b252/application?embed=true",
@@ -1176391,7 +1176391,7 @@
         "company_name": "Shield AI",
         "id": "dcad63ca-676a-4159-a102-8c42f2d872c5",
         "title": "Software Engineer 1 New Grad",
-        "active": false,
+        "active": true,
         "date_updated": 1794565125,
         "date_posted": 1794528000,
         "url": "https://jobs.ashbyhq.com/shield/7e0ae8a3-4872-431c-a04a-2f2b8988b527/application?embed=true",
@@ -1185116,7 +1185116,7 @@
         "company_name": "E.ON Next",
         "id": "8894cd4e-a3f7-4c90-a0ae-9e561bec531d",
         "title": "Technical Development Technician",
-        "active": false,
+        "active": true,
         "date_updated": 1795074306,
         "date_posted": 1794960000,
         "url": "https://eonnext.wd3.myworkdayjobs.com/EON_Next_Careers/job/Wednesbury-Depot/Technical-Development-Technician_JR104291-2",
@@ -1188298,7 +1188298,7 @@
         "company_name": "Apple",
         "id": "eeb8a3d8-a05a-4abf-b269-e5682537a216",
         "title": "Engineer New Grad - Evolve - An Apple Services Rotation Program",
-        "active": true,
+        "active": false,
         "date_updated": 1795216391,
         "date_posted": 1795216305,
         "url": "https://jobs.apple.com/en-us/details/200695965",
@@ -1192924,7 +1192924,7 @@
         "company_name": "Shield AI",
         "id": "fc715e2c-6fea-4801-9eac-1b9b6f433b3e",
         "title": "Software Engineer 1 - Hardware Test",
-        "active": true,
+        "active": false,
         "date_updated": 1795478275,
         "date_posted": 1787616000,
         "url": "https://jobs.ashbyhq.com/shield/f4f24ca8-3345-4078-bdfb-f4da4dbd30cc/application?embed=true",
@@ -1212242,7 +1212242,7 @@
         "company_name": "Etched",
         "id": "a514620e-895d-4d1e-82ac-dc7b3541f517",
         "title": "Lab Technician",
-        "active": true,
+        "active": false,
         "date_updated": 1796380562,
         "date_posted": 1785979133,
         "url": "https://jobs.ashbyhq.com/etched/7349bab7-ab3a-4943-8e78-645148304b0e/application?embed=true",
@@ -1218239,7 +1218239,7 @@
         "company_name": "Quantum Space",
         "id": "59ab30d4-aa03-4792-91e7-fae29394a4ed",
         "title": "Flight Software Engineer 1",
-        "active": true,
+        "active": false,
         "date_updated": 1796772268,
         "date_posted": 1796762922,
         "url": "https://job-boards.greenhouse.io/quantumspacellc/jobs/4538878009",
@@ -1220026,7 +1220026,7 @@
         "company_name": "MetroStar",
         "id": "16d15172-a33e-465c-8d23-095d0910da42",
         "title": "Associate Software Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1796772601,
         "date_posted": 1796759063,
         "url": "https://metrostar.com/job-post/?gh_jid=8228702003",
@@ -1222846,7 +1222846,7 @@
         "company_name": "AgentDynamics",
         "id": "7a807123-bbcf-4525-8db3-a33cf5d241fc",
         "title": "Forward Deployed Software Engineer – Early Career",
-        "active": true,
+        "active": false,
         "date_updated": 1796901662,
         "date_posted": 1796860800,
         "url": "https://jobs.ashbyhq.com/agentdynamics/b96f5d3b-7c7d-4715-b2c5-bddc32e9f346/application?embed=true",
@@ -1227755,7 +1227755,7 @@
         "company_name": "Boskalis",
         "id": "c84653b9-1f84-41a8-8a97-13ced87bec67",
         "title": "Workshop Technician - Electronics",
-        "active": true,
+        "active": false,
         "date_updated": 1797262742,
         "date_posted": 1797260112,
         "url": "https://jobs.smartrecruiters.com/Boskalis/744000166969579",
@@ -1235548,7 +1235548,7 @@
         "company_name": "Milliman",
         "id": "874b9b4a-9169-4fed-bdb7-adc74277c155",
         "title": "Product Analyst",
-        "active": true,
+        "active": false,
         "date_updated": 1797451220,
         "date_posted": 1797451053,
         "url": "https://recruiting2.ultipro.com/MIL1017/JobBoard/f54234e9-dfde-b183-fd20-4fbdb19cba7a/OpportunityDetail?opportunityId=8091571a-beb5-4212-a893-b26177f3af7f",
@@ -1238430,7 +1238430,7 @@
         "company_name": "Nike",
         "id": "70f915b6-6bbc-41e0-b080-0c87d71f27b3",
         "title": "Software Engineer 1",
-        "active": true,
+        "active": false,
         "date_updated": 1797537652,
         "date_posted": 1797465600,
         "url": "https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Software-Engineer-I_R-99041",
@@ -1238645,7 +1238645,7 @@
         "company_name": "Northwestern Medicine",
         "id": "ded1e354-2f79-4b61-8ca7-9b119715431d",
         "title": "Solutions Engineer Associate",
-        "active": true,
+        "active": false,
         "date_updated": 1797548761,
         "date_posted": 1797544633,
         "url": "https://jobs.smartrecruiters.com/NorthwesternMedicine/744000167762919",
@@ -1238873,7 +1238873,7 @@
         "company_name": "Wawa",
         "id": "6bffde57-eadd-479a-a932-d6e0d43430e1",
         "title": "Associate Data Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1797550921,
         "date_posted": 1797465600,
         "url": "https://wawa.wd1.myworkdayjobs.com/careers/job/WAWA---Wawa-Inc---Corporate-Office/Associate-Data-Engineer_JR123072",
@@ -1239803,7 +1239803,7 @@
         "company_name": "BNY",
         "id": "ae9dd466-2e6b-4902-a67b-c2ff7e7b75c4",
         "title": "Associate Full-Stack Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1797610193,
         "date_posted": 1797610123,
         "url": "https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/84367",
@@ -1244991,7 +1244991,7 @@
         "company_name": "PNC Financial Services",
         "id": "24489238-a3f5-4f65-8bc0-159951e35c2d",
         "title": "Software Engineer Associate - Multiple Teams",
-        "active": true,
+        "active": false,
         "date_updated": 1797967884,
         "date_posted": 1797897600,
         "url": "https://pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh-15222/Software-Engineer-Associate--Python--APIs--OCP-Kubernetes--Nvidia-GPUs-_R244868",
@@ -1247743,6 +1247743,1349 @@
         ],
         "degrees": [
             "Bachelor's"
+        ]
+    },
+    {
+        "category": "Software",
+        "company_name": "Lilac Solutions",
+        "id": "17ab38bf-40f6-40f0-be3f-313e9c8c4654",
+        "title": "Applied AI Engineer",
+        "active": true,
+        "date_updated": 1798106993,
+        "date_posted": 1798106801,
+        "url": "https://ats.rippling.com/lilac-solutions/jobs/818033be-b363-4a68-ba6a-701dba8b5c56",
+        "locations": [
+            "Berkeley, CA"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Berkeley, CA",
+                "normalized": {
+                    "city": "Berkeley",
+                    "region": "California",
+                    "region_code": "CA",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "category": "Software",
+        "company_name": "Amazon",
+        "id": "9b2f86a1-f316-46c9-a13f-5878390ee0e0",
+        "title": "Software Engineer 1 - Commerce",
+        "active": true,
+        "date_updated": 1798107870,
+        "date_posted": 1794365327,
+        "url": "https://amazon.jobs/en/jobs/10599912/software-engineer-i-commerce",
+        "locations": [
+            "Seattle, WA",
+            "SF"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Seattle, WA",
+                "normalized": {
+                    "city": "Seattle",
+                    "region": "Washington",
+                    "region_code": "WA",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            },
+            {
+                "raw": "SF",
+                "normalized": {
+                    "city": "San Francisco",
+                    "region": null,
+                    "region_code": null,
+                    "country": null,
+                    "country_code": null
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 0.7
+            }
+        ],
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "category": "Hardware",
+        "company_name": "Amazon",
+        "id": "8878ddd1-1e49-42ed-bfb2-82a00cd15970",
+        "title": "ASIC Engineer 1",
+        "active": true,
+        "date_updated": 1798107326,
+        "date_posted": 1792720222,
+        "url": "https://amazon.jobs/en/jobs/10558918/asic-engineer-i-annapurna-labs-early-career-2027",
+        "locations": [
+            "Seattle, WA",
+            "Austin, TX",
+            "Cupertino, CA"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Seattle, WA",
+                "normalized": {
+                    "city": "Seattle",
+                    "region": "Washington",
+                    "region_code": "WA",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            },
+            {
+                "raw": "Austin, TX",
+                "normalized": {
+                    "city": "Austin",
+                    "region": "Texas",
+                    "region_code": "TX",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            },
+            {
+                "raw": "Cupertino, CA",
+                "normalized": {
+                    "city": "Cupertino",
+                    "region": "California",
+                    "region_code": "CA",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "category": "AI/ML/Data",
+        "company_name": "Nimble Robotics",
+        "id": "6c797693-8552-44a6-9b4b-f5c7b9ac34f9",
+        "title": "Forward Deployed Robotics Engineer",
+        "active": true,
+        "date_updated": 1798106434,
+        "date_posted": 1792101854,
+        "url": "https://nimble.ai/careers?gh_jid=4453394009",
+        "locations": [
+            "Cypress, TX"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Cypress, TX",
+                "normalized": {
+                    "city": "Cypress",
+                    "region": "Texas",
+                    "region_code": "TX",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "category": "Software",
+        "company_name": "Amazon",
+        "id": "b0151780-3626-4e59-8346-81bd39748cda",
+        "title": "Systems Development Engineer",
+        "active": true,
+        "date_updated": 1798108410,
+        "date_posted": 1797030792,
+        "url": "https://amazon.jobs/en/jobs/10627336/systems-development-engineer-early-career-2027-us",
+        "locations": [
+            "Seattle, WA",
+            "Arlington County, Arlington, VA"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Seattle, WA",
+                "normalized": {
+                    "city": "Seattle",
+                    "region": "Washington",
+                    "region_code": "WA",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            },
+            {
+                "raw": "Arlington County, Arlington, VA",
+                "normalized": {
+                    "city": "Arlington County",
+                    "region": "Arlington",
+                    "region_code": null,
+                    "country": null,
+                    "country_code": null
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 0.7
+            }
+        ],
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "category": "Hardware",
+        "company_name": "ClearSpace",
+        "id": "b3bd372a-d89e-445a-80f6-3ecdc12ef078",
+        "title": "Associate Electrical System Engineer",
+        "active": true,
+        "date_updated": 1798108741,
+        "date_posted": 1796122931,
+        "url": "https://clearspace.bamboohr.com/careers/109/",
+        "locations": [
+            "Luxembourg",
+            "Switzerland",
+            "United Kingdom"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Luxembourg",
+                "normalized": {
+                    "city": "Luxembourg",
+                    "region": null,
+                    "region_code": null,
+                    "country": null,
+                    "country_code": null
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 0.7
+            },
+            {
+                "raw": "Switzerland",
+                "normalized": {
+                    "city": "Switzerland",
+                    "region": null,
+                    "region_code": null,
+                    "country": null,
+                    "country_code": null
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 0.7
+            },
+            {
+                "raw": "United Kingdom",
+                "normalized": {
+                    "city": null,
+                    "region": null,
+                    "region_code": null,
+                    "country": "United Kingdom",
+                    "country_code": "GB"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "category": "Software",
+        "company_name": "General Dynamics Information Technology",
+        "id": "0c071038-d579-49bb-b55c-ab016f9cf005",
+        "title": "Software Engineer Junior",
+        "active": true,
+        "date_updated": 1798113263,
+        "date_posted": 1798070400,
+        "url": "https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-FL-Tampa/Software-Engineer-Jr_RQ234379-1",
+        "locations": [
+            "Tampa, FL"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Tampa, FL",
+                "normalized": {
+                    "city": "Tampa",
+                    "region": "Florida",
+                    "region_code": "FL",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "category": "AI/ML/Data",
+        "company_name": "Deluxe Media",
+        "id": "2810c644-a759-4d73-83c3-e04f2baf4ea1",
+        "title": "Junior Data Scientist",
+        "active": true,
+        "date_updated": 1798115064,
+        "date_posted": 1798070400,
+        "url": "https://bydeluxe.wd5.myworkdayjobs.com/en-US/Deluxe_External/job/UK-GB-London/Junior-Data-Scientist_R0016580",
+        "locations": [
+            "London, UK",
+            "Germany",
+            "United Kingdom"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "London, UK",
+                "normalized": {
+                    "city": "London",
+                    "region": null,
+                    "region_code": null,
+                    "country": "United Kingdom",
+                    "country_code": "GB"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            },
+            {
+                "raw": "Germany",
+                "normalized": {
+                    "city": null,
+                    "region": null,
+                    "region_code": null,
+                    "country": "Germany",
+                    "country_code": "DE"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            },
+            {
+                "raw": "United Kingdom",
+                "normalized": {
+                    "city": null,
+                    "region": null,
+                    "region_code": null,
+                    "country": "United Kingdom",
+                    "country_code": "GB"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "category": "Hardware",
+        "company_name": "Micron Technology",
+        "id": "f97c26b5-b723-4fbb-b602-917e105569cf",
+        "title": "Engineer New Grad - Advanced Packaging Development, Design Enablement & Layout",
+        "active": true,
+        "date_updated": 1798118299,
+        "date_posted": 1796256000,
+        "url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Engineer--Advanced-Packaging-Development---Design-Enablement---Layout_JR119541-1",
+        "locations": [
+            "Boise, ID"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Boise, ID",
+                "normalized": {
+                    "city": "Boise",
+                    "region": "Idaho",
+                    "region_code": "ID",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "category": "Software",
+        "company_name": "Q2",
+        "id": "cf7f0af9-72b1-4a8f-92de-4ae2cf082a07",
+        "title": "Software Engineer - Fraud Detection",
+        "active": false,
+        "date_updated": 1798126022,
+        "date_posted": 1798070400,
+        "url": "https://q2ebanking.wd5.myworkdayjobs.com/Q2/job/Cary-North-Carolina/Software-Engineer---Fraud-Detection_REQ-13161",
+        "locations": [
+            "Cary, NC"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Cary, NC",
+                "normalized": {
+                    "city": "Cary",
+                    "region": "North Carolina",
+                    "region_code": "NC",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "category": "Software",
+        "company_name": "GlobalFoundries",
+        "id": "399b3b34-cbc2-43dc-9cbf-c538919f2868",
+        "title": "Data Systems and Automation Analyst",
+        "active": true,
+        "date_updated": 1798139905,
+        "date_posted": 1798070400,
+        "url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Austin/Analyst--Data-Systems-and-Automation--2027-New-College-Graduate--_JR-2604457",
+        "locations": [
+            "Austin, TX"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Austin, TX",
+                "normalized": {
+                    "city": "Austin",
+                    "region": "Texas",
+                    "region_code": "TX",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "category": "Software",
+        "company_name": "Brixmor Property Group",
+        "id": "4d50ab84-2e27-449b-92e4-a7f9c6de56a2",
+        "title": "AI Automation Engineer",
+        "active": true,
+        "date_updated": 1798139784,
+        "date_posted": 1795392000,
+        "url": "https://brixmor.wd504.myworkdayjobs.com/External_Career/job/Conshohocken-PA/AI-Automation-Engineer_JR100001",
+        "locations": [
+            "Conshohocken, PA"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Conshohocken, PA",
+                "normalized": {
+                    "city": "Conshohocken",
+                    "region": "Pennsylvania",
+                    "region_code": "PA",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": []
+    },
+    {
+        "category": "AI/ML/Data",
+        "company_name": "North Mississippi Health Services",
+        "id": "144aa142-28be-49d2-8eb8-00423dab0aab",
+        "title": "Data Analyst",
+        "active": true,
+        "date_updated": 1798139750,
+        "date_posted": 1796688000,
+        "url": "https://nmhs.wd108.myworkdayjobs.com/NMHS/job/NMMC---Tupelo/ANALYST--DATA_JR101430-1",
+        "locations": [
+            "Tupelo, MS"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Tupelo, MS",
+                "normalized": {
+                    "city": "Tupelo",
+                    "region": "Mississippi",
+                    "region_code": "MS",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": []
+    },
+    {
+        "category": "Software",
+        "company_name": "PL Marketing",
+        "id": "303c1941-f966-4e5d-9703-a4b909e05680",
+        "title": "Software Engineer",
+        "active": true,
+        "date_updated": 1798139341,
+        "date_posted": 1795564800,
+        "url": "https://plmarketing.wd12.myworkdayjobs.com/plm/job/Corporate-Office-Newport/Software-Engineer_JR104830",
+        "locations": [
+            "Newport, RI"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Newport, RI",
+                "normalized": {
+                    "city": "Newport",
+                    "region": "Rhode Island",
+                    "region_code": "RI",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "category": "AI/ML/Data",
+        "company_name": "Becton Dickinson",
+        "id": "e9c53504-1955-4eb3-8a88-a5d2ff408aad",
+        "title": "Senior Engineer - Applied ML/AI Algorithms R&D for Advanced Patient Monitoring",
+        "active": true,
+        "date_updated": 1798139341,
+        "date_posted": 1798070400,
+        "url": "https://bdx.wd1.myworkdayjobs.com/EXTERNAL_CAREER_SITE_USA/job/USA-CA---Irvine-Laguna-Canyon/Senior-Engineer---Applied-ML-AI-Algorithms-R-D-for-Advanced-Patient-Monitoring_R-562322-1",
+        "locations": [
+            "Irvine, CA"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Irvine, CA",
+                "normalized": {
+                    "city": "Irvine",
+                    "region": "California",
+                    "region_code": "CA",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "category": "Software",
+        "company_name": "Hewlett Packard Enterprise",
+        "id": "f6d54aca-6632-406e-abdf-4a81a54b7b22",
+        "title": "Software Engineer 1",
+        "active": true,
+        "date_updated": 1798142276,
+        "date_posted": 1798070400,
+        "url": "https://hpe.wd5.myworkdayjobs.com/WFMathpe/job/Sunnyvale-California-United-States-of-America/Software-Engineer-I_1220543-3",
+        "locations": [
+            "Sunnyvale, CA"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Sunnyvale, CA",
+                "normalized": {
+                    "city": "Sunnyvale",
+                    "region": "California",
+                    "region_code": "CA",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "category": "Software",
+        "company_name": "CareBridge",
+        "id": "94e7c647-34b8-4895-aaf0-ee2f377d3673",
+        "title": "Engineer 1",
+        "active": true,
+        "date_updated": 1798142258,
+        "date_posted": 1798070400,
+        "url": "https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/VA-NORFOLK-5800-NORTHAMPTON-BLVD/Engineer-I--US-_JR213326",
+        "locations": [
+            "Norfolk, VA"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Norfolk, VA",
+                "normalized": {
+                    "city": "Norfolk",
+                    "region": "Virginia",
+                    "region_code": "VA",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "category": "Software",
+        "company_name": "Hewlett Packard Enterprise",
+        "id": "b4eb3690-1952-4c20-aa5d-0a7c9598b57c",
+        "title": "Software Engineer 1",
+        "active": true,
+        "date_updated": 1798142078,
+        "date_posted": 1798070400,
+        "url": "https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Sunnyvale-California-United-States-of-America/Software-Engineer-I_1220543-2",
+        "locations": [
+            "Sunnyvale, CA"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Sunnyvale, CA",
+                "normalized": {
+                    "city": "Sunnyvale",
+                    "region": "California",
+                    "region_code": "CA",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "category": "AI/ML/Data",
+        "company_name": "Norfolk State University",
+        "id": "9314b138-5e35-4d26-bd38-19706295697b",
+        "title": "Utility Data Analysis - Energy & Sustainability, Work-Study",
+        "active": true,
+        "date_updated": 1798142041,
+        "date_posted": 1789689600,
+        "url": "https://nsu.wd501.myworkdayjobs.com/nsu/job/Main-Campus/Utility-Data-Analysis---Energy---Sustainability---Work-Study_JR100302",
+        "locations": [
+            "Norfolk, VA"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Norfolk, VA",
+                "normalized": {
+                    "city": "Norfolk",
+                    "region": "Virginia",
+                    "region_code": "VA",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": []
+    },
+    {
+        "category": "Software",
+        "company_name": "Hewlett Packard Enterprise",
+        "id": "0914b43b-29c6-489d-848f-3782886769c3",
+        "title": "Software Engineer 1",
+        "active": true,
+        "date_updated": 1798141200,
+        "date_posted": 1798070400,
+        "url": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Sunnyvale-California-United-States-of-America/Software-Engineer-I_1220543",
+        "locations": [
+            "Sunnyvale, CA"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Sunnyvale, CA",
+                "normalized": {
+                    "city": "Sunnyvale",
+                    "region": "California",
+                    "region_code": "CA",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "category": "Software",
+        "company_name": "Amazon",
+        "id": "f6654a77-b51c-496f-b98b-f9864688b6a7",
+        "title": "Software Development Engineer - Machine Learning/Automated Reasoning",
+        "active": true,
+        "date_updated": 1798140827,
+        "date_posted": 1798140723,
+        "url": "https://amazon.jobs/en/jobs/10637561/software-development-engineer-machine-learning-automated-reasoning-early-career-2027-us",
+        "locations": [
+            "Seattle, WA",
+            "Arlington County, Arlington, VA",
+            "NYC",
+            "Bellevue, WA",
+            "Sunnyvale, CA"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Seattle, WA",
+                "normalized": {
+                    "city": "Seattle",
+                    "region": "Washington",
+                    "region_code": "WA",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            },
+            {
+                "raw": "Arlington County, Arlington, VA",
+                "normalized": {
+                    "city": "Arlington County",
+                    "region": "Arlington",
+                    "region_code": null,
+                    "country": null,
+                    "country_code": null
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 0.7
+            },
+            {
+                "raw": "NYC",
+                "normalized": {
+                    "city": "New York",
+                    "region": null,
+                    "region_code": null,
+                    "country": null,
+                    "country_code": null
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 0.7
+            },
+            {
+                "raw": "Bellevue, WA",
+                "normalized": {
+                    "city": "Bellevue",
+                    "region": "Washington",
+                    "region_code": "WA",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            },
+            {
+                "raw": "Sunnyvale, CA",
+                "normalized": {
+                    "city": "Sunnyvale",
+                    "region": "California",
+                    "region_code": "CA",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "category": "Software",
+        "company_name": "Gainwell Technologies",
+        "id": "7df3ba23-2ac5-42a3-ba7d-cba1d73cec41",
+        "title": "Associate Professional Application Designer",
+        "active": true,
+        "date_updated": 1798140781,
+        "date_posted": 1798140609,
+        "url": "https://jobs.gainwelltechnologies.com/job/Any-city-Associate-Professional-Application-Designer-(Hybrid-Gold-River,-CA)-CA-99999/1447619000/?ats=successfactors",
+        "locations": [
+            "Gold River, CA"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Gold River, CA",
+                "normalized": {
+                    "city": "Gold River",
+                    "region": "California",
+                    "region_code": "CA",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": []
+    },
+    {
+        "category": "Software",
+        "company_name": "Electronic Arts",
+        "id": "3abd3bd5-083c-4dc3-86b1-e1af174f33f1",
+        "title": "Software Engineer Academy",
+        "active": true,
+        "date_updated": 1798140817,
+        "date_posted": 1798140768,
+        "url": "https://jobs.ea.com/en_US/careers/JobDetail/Software-Engineer-EA-SPORTS-Academy/216981",
+        "locations": [
+            "Vancouver, BC, Canada"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Vancouver, BC, Canada",
+                "normalized": {
+                    "city": "Vancouver",
+                    "region": "British Columbia",
+                    "region_code": "BC",
+                    "country": "Canada",
+                    "country_code": "CA"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "category": "AI/ML/Data",
+        "company_name": "Gainwell Technologies",
+        "id": "d1a1fbb9-6a31-4696-a611-118747c6cc36",
+        "title": "Early Career Business Analyst",
+        "active": true,
+        "date_updated": 1798140601,
+        "date_posted": 1798140595,
+        "url": "https://jobs.gainwelltechnologies.com/job/Any-city-Early-Career-Business-Analyst-NY-99999/1455777800/?ats=successfactors",
+        "locations": [
+            "Remote in USA"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Remote in USA",
+                "normalized": {
+                    "city": "Remote In Usa",
+                    "region": null,
+                    "region_code": null,
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "remote",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Associate's"
+        ]
+    },
+    {
+        "category": "Software",
+        "company_name": "Gainwell Technologies",
+        "id": "42a06841-fb86-40b0-8e14-39d18fd989ca",
+        "title": "Associate Software Developer",
+        "active": true,
+        "date_updated": 1798140601,
+        "date_posted": 1798140599,
+        "url": "https://jobs.gainwelltechnologies.com/job/Any-city-Associate-Software-Developer-TX-99999/1460540200/?ats=successfactors",
+        "locations": [
+            "Remote in USA"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Remote in USA",
+                "normalized": {
+                    "city": "Remote In Usa",
+                    "region": null,
+                    "region_code": null,
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "remote",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": []
+    },
+    {
+        "category": "Software",
+        "company_name": "Gainwell Technologies",
+        "id": "2d9efac5-2cba-499c-88a8-94d66e3665cd",
+        "title": "Associate Professional Programmer Analyst",
+        "active": true,
+        "date_updated": 1798140601,
+        "date_posted": 1798140578,
+        "url": "https://jobs.gainwelltechnologies.com/job/Any-city-Associate-Professional-Programmer-Analyst-TX-99999/1459296800/?ats=successfactors",
+        "locations": [
+            "Texas"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Texas",
+                "normalized": {
+                    "city": null,
+                    "region": "Texas",
+                    "region_code": "TX",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "category": "Product",
+        "company_name": "Onni Group",
+        "id": "d7839e11-929e-483d-8c28-436736e0c9b5",
+        "title": "Innovation Analyst",
+        "active": true,
+        "date_updated": 1798143133,
+        "date_posted": 1797292800,
+        "url": "https://onni.wd10.myworkdayjobs.com/Onni_External_Careers/job/Vancouver/Innovation-Analyst_R-102612",
+        "locations": [
+            "Vancouver, BC, Canada"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Vancouver, BC, Canada",
+                "normalized": {
+                    "city": "Vancouver",
+                    "region": "British Columbia",
+                    "region_code": "BC",
+                    "country": "Canada",
+                    "country_code": "CA"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": []
+    },
+    {
+        "category": "Software",
+        "company_name": "Derex Technologies",
+        "id": "9bb6de6a-b21e-4db2-bf00-bf515d122b99",
+        "title": "Hyland OnBase Developer",
+        "active": true,
+        "date_updated": 1798143153,
+        "date_posted": 1798135886,
+        "url": "https://jobs.smartrecruiters.com/DerexTechnologiesInc/744000168914502",
+        "locations": [
+            "Erie, PA"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Erie, PA",
+                "normalized": {
+                    "city": "Erie",
+                    "region": "Pennsylvania",
+                    "region_code": "PA",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": []
+    },
+    {
+        "category": "AI/ML/Data",
+        "company_name": "Luther Seminary",
+        "id": "d5e28ecd-9c69-4b25-a50d-6e1fdaa0b9a2",
+        "title": "Institutional Research Analyst",
+        "active": true,
+        "date_updated": 1798154675,
+        "date_posted": 1798154603,
+        "url": "https://ats.rippling.com/luther-seminary-job-board/jobs/f254d252-0b86-4a62-8e92-ba5e12ec41f3",
+        "locations": [
+            "St Paul, MN"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "St Paul, MN",
+                "normalized": {
+                    "city": "St Paul",
+                    "region": "Minnesota",
+                    "region_code": "MN",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "category": "AI/ML/Data",
+        "company_name": "Welocalize",
+        "id": "8a5f28f3-5805-4926-a38d-c8343643d7b5",
+        "title": "Robotics Teleoperator",
+        "active": true,
+        "date_updated": 1798153779,
+        "date_posted": 1798070400,
+        "url": "https://welocalize.wd1.myworkdayjobs.com/welocalize/job/CA-Client-Field-Office-San-Fran-Bay-Area/Project-Dorado---Robotics-Teleoperator_R0008165",
+        "locations": [
+            "California"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "California",
+                "normalized": {
+                    "city": null,
+                    "region": "California",
+                    "region_code": "CA",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "category": "Software",
+        "company_name": "Nova Biomedical",
+        "id": "508b2abd-c90b-447f-8804-f3826e073ed2",
+        "title": "Software Engineer 1",
+        "active": true,
+        "date_updated": 1798156126,
+        "date_posted": 1797957037,
+        "url": "https://job-boards.greenhouse.io/novabiomedical/jobs/4562784009",
+        "locations": [
+            "Waltham, MA"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Waltham, MA",
+                "normalized": {
+                    "city": "Waltham",
+                    "region": "Massachusetts",
+                    "region_code": "MA",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "category": "Software",
+        "company_name": "Tepa",
+        "id": "cb14e7cf-055b-4eff-9e10-ec0e6f3ef684",
+        "title": "Application Developer",
+        "active": true,
+        "date_updated": 1798155902,
+        "date_posted": 1797379200,
+        "url": "https://wd108.myworkdaysite.com/recruiting/tepa/Tepa/job/Alexandria-VA---Office/Application-Developer_R-00340",
+        "locations": [
+            "Alexandria, VA"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Alexandria, VA",
+                "normalized": {
+                    "city": "Alexandria",
+                    "region": "Virginia",
+                    "region_code": "VA",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "category": "Software",
+        "company_name": "Decision Technologies",
+        "id": "c09a7d6a-caaa-4820-98b7-82469a8a1b19",
+        "title": "Junior Software Engineer",
+        "active": true,
+        "date_updated": 1798155925,
+        "date_posted": 1798155822,
+        "url": "https://ats.rippling.com/decision-technologies-inc/jobs/a3255405-deb3-4488-8063-1df9b02758ca",
+        "locations": [
+            "Washington, DC"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Washington, DC",
+                "normalized": {
+                    "city": "Washington",
+                    "region": "District of Columbia",
+                    "region_code": "DC",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "category": "Hardware",
+        "company_name": "Skyeton",
+        "id": "7de77e2e-f66a-4c7d-b1b9-55f9dd376d67",
+        "title": "Software Engineer",
+        "active": true,
+        "date_updated": 1798157193,
+        "date_posted": 1798157080,
+        "url": "https://ats.rippling.com/skyeton-inc/jobs/e15ed58f-43d0-4db7-93ee-fbcddb80af6c",
+        "locations": [
+            "Fayetteville, NC"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Fayetteville, NC",
+                "normalized": {
+                    "city": "Fayetteville",
+                    "region": "North Carolina",
+                    "region_code": "NC",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "category": "AI/ML/Data",
+        "company_name": "Robertson, Anschutz, Schneid, Crane & Partners",
+        "id": "b5cf47bb-c128-4437-ba97-5f20a61c250f",
+        "title": "Entry Level Operations Support",
+        "active": true,
+        "date_updated": 1798157175,
+        "date_posted": 1798156995,
+        "url": "https://ats.rippling.com/raslegalgroup/jobs/4a31e9e5-93fa-41aa-831d-07a188939df0",
+        "locations": [
+            "Westbury, NY"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Westbury, NY",
+                "normalized": {
+                    "city": "Westbury",
+                    "region": "New York",
+                    "region_code": "NY",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "category": "Hardware",
+        "company_name": "Inovonics",
+        "id": "e59971d5-7451-4672-95e6-6ff02e0dece8",
+        "title": "Manufacturing Test Engineer",
+        "active": true,
+        "date_updated": 1798164958,
+        "date_posted": 1798164818,
+        "url": "https://recruiting.ultipro.com/rop1001roper/JobBoard/c816fd0e-4c92-4fcf-bf2a-68a0fb087430/OpportunityDetail?opportunityId=6cbe35ce-442e-4d9d-93dc-77fd578d6c23",
+        "locations": [
+            "Westminster, CO"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Westminster, CO",
+                "normalized": {
+                    "city": "Westminster",
+                    "region": "Colorado",
+                    "region_code": "CO",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "category": "Product",
+        "company_name": "Hilco Vision",
+        "id": "39849732-de6e-4626-a82a-febc885cf4cb",
+        "title": "Associate Product Manager",
+        "active": true,
+        "date_updated": 1798167421,
+        "date_posted": 1798167378,
+        "url": "https://recruiting.ultipro.com/hil1002hilsi/JobBoard/f7653c37-e48e-46f2-a00f-3047f02f0932/OpportunityDetail?opportunityId=a0713054-7c77-467f-b366-12ae1e3871ad",
+        "locations": [
+            "Mansfield, MA"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Mansfield, MA",
+                "normalized": {
+                    "city": "Mansfield",
+                    "region": "Massachusetts",
+                    "region_code": "MA",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "category": "Hardware",
+        "company_name": "Cattron",
+        "id": "ba1f5719-7fd3-4cd2-a1e6-8dd46bd58c18",
+        "title": "Electronic Service Technician",
+        "active": true,
+        "date_updated": 1798168323,
+        "date_posted": 1798168205,
+        "url": "https://recruiting.ultipro.com/LAI1003LCHI/JobBoard/3be07688-9bb4-488e-8dea-28c399b45530/OpportunityDetail?opportunityId=5f7df86a-f359-49c6-8ee7-405407c502ac",
+        "locations": [
+            "Warren, OH"
+        ],
+        "normalized_locations": [
+            {
+                "raw": "Warren, OH",
+                "normalized": {
+                    "city": "Warren",
+                    "region": "Ohio",
+                    "region_code": "OH",
+                    "country": "United States",
+                    "country_code": "US"
+                },
+                "type": "onsite",
+                "unresolved": false,
+                "confidence": 1.0
+            }
+        ],
+        "degrees": [
+            "Associate's"
         ]
     }
 ]
